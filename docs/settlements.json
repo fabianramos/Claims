@@ -1,8 +1,8 @@
 {
- "generated": "2026-11-27 19:57 UTC",
+ "generated": "2026-11-28 18:56 UTC",
  "sources": {
   "classaction.org": 194,
-  "claimdepot.com": 204,
+  "claimdepot.com": 201,
   "theclassactionlawsuit.com": 4
  },
  "settlements": [
@@ -790,6 +790,23 @@
    "states": []
   },
   {
+   "name": "Mid Michigan Medical Billing Service Data Breach Settlement",
+   "deadline": "2027-01-18",
+   "payout_text": "Up to $4,500 plus credit monitoring",
+   "payout_min": 4500.0,
+   "payout_max": 4500.0,
+   "fund_size": null,
+   "proof_required": null,
+   "description": "Individuals whose information the Mid Michigan Medical Billing Service data breach compromised may qualify to claim up to $4,500 from a class action settlement.",
+   "category": "Data Breach",
+   "official_url": "",
+   "sources": {
+    "claimdepot.com": "https://www.claimdepot.com/settlements/mid-michigan-medical-data-settlement"
+   },
+   "topic": "privacy",
+   "states": []
+  },
+  {
    "name": "Hyundai, Kia - Vehicle Theft",
    "deadline": "2027-03-29",
    "payout_text": "$375 - $4,500 / Up to $150 - $350+ / Up to $4,500 / $375 \u2013 $4,500",
@@ -1216,24 +1233,6 @@
    "sources": {
     "classaction.org": "https://www.classaction.org/settlements#davita-data-breach",
     "claimdepot.com": "https://www.claimdepot.com/settlements/dva-cyber-attack-settlement"
-   },
-   "topic": "privacy",
-   "states": []
-  },
-  {
-   "name": "Finastra Technology - Data Breach",
-   "deadline": "2026-11-27",
-   "payout_text": "Up to $2,500 / Up to $2,500 plus credit monitoring",
-   "payout_min": 2500.0,
-   "payout_max": 2500.0,
-   "fund_size": 3130000.0,
-   "proof_required": false,
-   "description": "You may be able to claim a piece of this settlement if your private information was compromised in the October 2024 Finastra Technology data breach.",
-   "category": "Data Breach",
-   "official_url": "https://finastradatasettlement.com/",
-   "sources": {
-    "classaction.org": "https://www.classaction.org/settlements#finastra-technology-data-breach",
-    "claimdepot.com": "https://www.claimdepot.com/settlements/finastra-data-settlement"
    },
    "topic": "privacy",
    "states": []
@@ -1679,24 +1678,6 @@
    "sources": {
     "classaction.org": "https://www.classaction.org/settlements#equifax-inquiry-disputes",
     "claimdepot.com": "https://www.claimdepot.com/settlements/equifax-dispute-class-action"
-   },
-   "topic": "shopping",
-   "states": []
-  },
-  {
-   "name": "SeeEyeWear - Unwanted Texts",
-   "deadline": "2026-11-27",
-   "payout_text": "Up to $290 per text / Up to $290 per text message",
-   "payout_min": 290.0,
-   "payout_max": 290.0,
-   "fund_size": null,
-   "proof_required": false,
-   "description": "You may be included in this settlement if you received more than one text message from SeeEyeWear within a 12-month period between August 14, 2021 and August 14, 2025 after opting out or while your number was listed on the National Do Not Call Registry.",
-   "category": "Text Messages",
-   "official_url": "https://seeeyeweartcpasettlement.com/",
-   "sources": {
-    "classaction.org": "https://www.classaction.org/settlements#seeeyewear-unwanted-texts",
-    "claimdepot.com": "https://www.claimdepot.com/settlements/see-eyewear-tcpa-settlement"
    },
    "topic": "shopping",
    "states": []
@@ -2329,24 +2310,6 @@
    "states": []
   },
   {
-   "name": "Dr. Squatch - All Natural Claims",
-   "deadline": "2026-11-27",
-   "payout_text": "$0.50-$12.50",
-   "payout_min": 0.5,
-   "payout_max": 12.5,
-   "fund_size": 9000000.0,
-   "proof_required": false,
-   "description": "You may be able to claim a piece of this settlement if you bought certain Dr. Squatch products between November 1, 2018 and August 29, 2026.",
-   "category": "False Advertising",
-   "official_url": "https://www.personalcareproductssettlement.com/",
-   "sources": {
-    "classaction.org": "https://www.classaction.org/settlements#dr-squatch-all-natural-claims",
-    "claimdepot.com": "https://www.claimdepot.com/settlements/personal-care-products-settlement"
-   },
-   "topic": "shopping",
-   "states": []
-  },
-  {
    "name": "Mixbook - Discounts",
    "deadline": "2026-12-28",
    "payout_text": "$12",
@@ -2966,41 +2929,6 @@
     "classaction.org": "https://www.classaction.org/settlements#nyc-taxi-and-limousine-commission"
    },
    "topic": "vehicles",
-   "states": []
-  },
-  {
-   "name": "Fontaine Modification Company - Employee Wages",
-   "deadline": "2026-11-27",
-   "payout_text": "Pro rata payment",
-   "payout_min": null,
-   "payout_max": null,
-   "fund_size": 1600000.0,
-   "proof_required": null,
-   "description": "You may be included in this settlement if you were an hourly-paid, non-exempt worker employed by Fontaine Modification Company between May 1, 2022 and September 1, 2026.",
-   "category": "Labor",
-   "official_url": "https://www.fmcsettlement.com/",
-   "sources": {
-    "classaction.org": "https://www.classaction.org/settlements#fontaine-modification-company-employee-wages",
-    "claimdepot.com": "https://www.claimdepot.com/settlements/fmc-settlement"
-   },
-   "topic": "jobs",
-   "states": []
-  },
-  {
-   "name": "Bank of America - Unused Vacation",
-   "deadline": "2026-11-27",
-   "payout_text": "Varies",
-   "payout_min": null,
-   "payout_max": null,
-   "fund_size": null,
-   "proof_required": null,
-   "description": "You may be included in this settlement if you worked for Bank of America between September 28, 2013 and September 1, 2026.",
-   "category": "",
-   "official_url": "https://unusedvacationsettlement.com/",
-   "sources": {
-    "classaction.org": "https://www.classaction.org/settlements#bank-of-america-unused-vacation"
-   },
-   "topic": "jobs",
    "states": []
   },
   {
