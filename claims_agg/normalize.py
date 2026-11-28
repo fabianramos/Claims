@@ -54,10 +54,15 @@ def parse_deadline(text: str, today: date | None = None) -> date | None:
         except ValueError:
             pass
     for fmt in ("%b %d", "%B %d"):
+        # Parse with an explicit year: Python 3.15+ rejects year-less "%d" dates.
         try:
-            d = datetime.strptime(t, fmt).date().replace(year=today.year)
+            d = datetime.strptime(f"{t} {today.year}", f"{fmt} %Y").date()
         except ValueError:
-            continue
+            # "Feb 29" in a non-leap year: try the next year.
+            try:
+                d = datetime.strptime(f"{t} {today.year + 1}", f"{fmt} %Y").date()
+            except ValueError:
+                continue
         if d < today and (today - d).days > 31:
             d = d.replace(year=today.year + 1)
         return d
