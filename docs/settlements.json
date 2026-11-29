@@ -1,9 +1,9 @@
 {
- "generated": "2026-11-28 18:56 UTC",
+ "generated": "2026-11-29 19:14 UTC",
  "sources": {
   "classaction.org": 194,
   "claimdepot.com": 201,
-  "theclassactionlawsuit.com": 4
+  "theclassactionlawsuit.com": 0
  },
  "settlements": [
   {
@@ -809,7 +809,7 @@
   {
    "name": "Hyundai, Kia - Vehicle Theft",
    "deadline": "2027-03-29",
-   "payout_text": "$375 - $4,500 / Up to $150 - $350+ / Up to $4,500 / $375 \u2013 $4,500",
+   "payout_text": "$375 - $4,500 / Up to $150 - $350+ / Up to $4,500",
    "payout_min": 150.0,
    "payout_max": 4500.0,
    "fund_size": 4500000.0,
@@ -819,8 +819,7 @@
    "official_url": "https://www.hkmultistateimmobilizersettlement.com/home",
    "sources": {
     "classaction.org": "https://www.classaction.org/settlements#hyundai-kia-airbag-control-units",
-    "claimdepot.com": "https://www.claimdepot.com/settlements/hk-multistate-immobilizer-settlement",
-    "theclassactionlawsuit.com": "https://www.theclassactionlawsuit.com/settlement/hyundai-and-kia-multistate-immobilizer-class-action-settlement"
+    "claimdepot.com": "https://www.claimdepot.com/settlements/hk-multistate-immobilizer-settlement"
    },
    "topic": "vehicles",
    "states": []
@@ -1789,23 +1788,6 @@
    "states": []
   },
   {
-   "name": "Toyota Airbag Control Unit",
-   "deadline": "2028-12-11",
-   "payout_text": "Up to $250",
-   "payout_min": 250.0,
-   "payout_max": 250.0,
-   "fund_size": null,
-   "proof_required": null,
-   "description": "Current and former owners or lessees of certain 2011-2019 Toyota Corolla, Avalon, Tacoma, Tundra, and Sequoia vehicles.",
-   "category": "",
-   "official_url": "",
-   "sources": {
-    "theclassactionlawsuit.com": "https://www.theclassactionlawsuit.com/settlement/toyota-airbag-control-unit-class-action-settlement"
-   },
-   "topic": "vehicles",
-   "states": []
-  },
-  {
    "name": "Zumba Fitness - Data Privacy",
    "deadline": "2026-12-14",
    "payout_text": "$229.33",
@@ -1907,8 +1889,7 @@
    "official_url": "https://www.smartphoneaisettlement.com/",
    "sources": {
     "classaction.org": "https://www.classaction.org/settlements#iphone-siri-apple-intelligence",
-    "claimdepot.com": "https://www.claimdepot.com/settlements/smartphone-ai-settlement",
-    "theclassactionlawsuit.com": "https://www.theclassactionlawsuit.com/settlement/apple-iphone-siri-ai-class-action-settlement"
+    "claimdepot.com": "https://www.claimdepot.com/settlements/smartphone-ai-settlement"
    },
    "topic": "shopping",
    "states": []
@@ -2664,8 +2645,7 @@
    "official_url": "https://goodrxprivacysettlement.com/home",
    "sources": {
     "classaction.org": "https://www.classaction.org/settlements#goodrx-data-privacy",
-    "claimdepot.com": "https://www.claimdepot.com/settlements/goodrx-privacy-settlement",
-    "theclassactionlawsuit.com": "https://www.theclassactionlawsuit.com/settlement/goodrx-32m-data-privacy-class-action-settlement"
+    "claimdepot.com": "https://www.claimdepot.com/settlements/goodrx-privacy-settlement"
    },
    "topic": "privacy",
    "states": []
