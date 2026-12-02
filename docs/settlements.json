@@ -1,9 +1,9 @@
 {
- "generated": "2026-12-01 00:04 UTC",
+ "generated": "2026-12-02 09:01 UTC",
  "sources": {
-  "classaction.org": 194,
-  "claimdepot.com": 203,
-  "theclassactionlawsuit.com": 27
+  "classaction.org": 181,
+  "claimdepot.com": 199,
+  "theclassactionlawsuit.com": 64
  },
  "settlements": [
   {
@@ -90,7 +90,8 @@
    "official_url": "https://ffcudatasettlement.com/",
    "sources": {
     "classaction.org": "https://www.classaction.org/settlements#fairmont-federal-credit-union-data-breach",
-    "claimdepot.com": "https://www.claimdepot.com/settlements/ffcu-data-settlement"
+    "claimdepot.com": "https://www.claimdepot.com/settlements/ffcu-data-settlement",
+    "theclassactionlawsuit.com": "https://www.theclassactionlawsuit.com/settlement/fairmont-federal-credit-union-data-breach-class-action-settlement"
    },
    "topic": "privacy",
    "states": []
@@ -222,26 +223,9 @@
    "states": []
   },
   {
-   "name": "Okanogan Behavioral Healthcare Data Breach Settlement",
-   "deadline": "2026-12-01",
-   "payout_text": "Up to $5,300 plus credit monitoring",
-   "payout_min": 5300.0,
-   "payout_max": 5300.0,
-   "fund_size": null,
-   "proof_required": null,
-   "description": "Individuals who received a data breach notice from Okanogan Behavioral Healthcare may be eligible to claim up to $5,300 from a class action settlement.",
-   "category": "Data Breach",
-   "official_url": "",
-   "sources": {
-    "claimdepot.com": "https://www.claimdepot.com/settlements/okanogan-data-settlement"
-   },
-   "topic": "privacy",
-   "states": []
-  },
-  {
    "name": "McLean Mortgage Corporation - Data Breach",
    "deadline": "2026-12-10",
-   "payout_text": "$45 - $4,000 / Up to $5,100 / Up to $4,000",
+   "payout_text": "$45 - $4,000 / Up to $5,100",
    "payout_min": 45.0,
    "payout_max": 5100.0,
    "fund_size": null,
@@ -278,7 +262,7 @@
   {
    "name": "CBIZ - Data Breach",
    "deadline": "2026-12-24",
-   "payout_text": "$100 - $5,100 / Up to $5,000",
+   "payout_text": "$100 - $5,100",
    "payout_min": 100.0,
    "payout_max": 5100.0,
    "fund_size": 485000.0,
@@ -313,24 +297,6 @@
    "states": []
   },
   {
-   "name": "Holt Group - Data Breach",
-   "deadline": "2026-12-01",
-   "payout_text": "$50 - $5,000 / $1,292.77 (estimated) / Up to $5,080 plus credit monitoring",
-   "payout_min": 50.0,
-   "payout_max": 5080.0,
-   "fund_size": 1650000.0,
-   "proof_required": false,
-   "description": "You may be included in this settlement if your personal information was potentially exposed in the December 2024 Holt Group data breach.",
-   "category": "Labor",
-   "official_url": "https://holtgroupdatasettlement.com/",
-   "sources": {
-    "classaction.org": "https://www.classaction.org/settlements#holt-group-data-breach",
-    "claimdepot.com": "https://www.claimdepot.com/settlements/holt-group-data-settlement"
-   },
-   "topic": "jobs",
-   "states": []
-  },
-  {
    "name": "TRC Staffing Services - Data Breach",
    "deadline": "2026-12-22",
    "payout_text": "$200 - $5,000 / Up to $5,080",
@@ -343,7 +309,8 @@
    "official_url": "https://trcdatasettlement.com/",
    "sources": {
     "classaction.org": "https://www.classaction.org/settlements#trc-staffing-services-data-breach",
-    "claimdepot.com": "https://www.claimdepot.com/settlements/trc-data-settlement"
+    "claimdepot.com": "https://www.claimdepot.com/settlements/trc-data-settlement",
+    "theclassactionlawsuit.com": "https://www.theclassactionlawsuit.com/settlement/trc-staffing-data-breach-class-action-settlement"
    },
    "topic": "privacy",
    "states": []
@@ -366,24 +333,6 @@
    "states": []
   },
   {
-   "name": "Steel Warehouse Company - Data Breach",
-   "deadline": "2026-12-01",
-   "payout_text": "$40 - $5,060 / Up to $5,060 plus credit monitoring",
-   "payout_min": 40.0,
-   "payout_max": 5060.0,
-   "fund_size": null,
-   "proof_required": false,
-   "description": "If your private information was compromised in the January 2025 Steel Warehouse Company data breach, you may be able to claim a piece of this settlement.",
-   "category": "Data Breach",
-   "official_url": "https://steelwarehousedatasettlement.com/",
-   "sources": {
-    "classaction.org": "https://www.classaction.org/settlements#steel-warehouse-company-data-breach",
-    "claimdepot.com": "https://www.claimdepot.com/settlements/steel-warehouse-data-settlement"
-   },
-   "topic": "privacy",
-   "states": []
-  },
-  {
    "name": "Roseland Community Hospital Association - Data Breach",
    "deadline": "2026-12-31",
    "payout_text": "$50 - $5,050 / Up to $5,000 plus medical records monitoring",
@@ -396,22 +345,23 @@
    "official_url": "https://roselandsettlement.com/",
    "sources": {
     "classaction.org": "https://www.classaction.org/settlements#roseland-community-hospital-association-data-breach",
-    "claimdepot.com": "https://www.claimdepot.com/settlements/roseland-data-settlement"
+    "claimdepot.com": "https://www.claimdepot.com/settlements/roseland-data-settlement",
+    "theclassactionlawsuit.com": "https://www.theclassactionlawsuit.com/settlement/roseland-community-hospital-data-incident-class-action-settlement"
    },
    "topic": "privacy",
    "states": []
   },
   {
-   "name": "Assa Abloy Entrance Systems - Job Postings (Washington)",
+   "name": "Belcan Engineering - Job Postings (Washington)",
    "deadline": "2026-12-02",
    "payout_text": "Up to $5,000",
    "payout_min": 5000.0,
    "payout_max": 5000.0,
    "fund_size": 395000.0,
    "proof_required": false,
-   "description": "You may be included in this settlement if you applied for a job opening with Assa Abloy in Washington between January 1, 2023 and July 26, 2025.",
+   "description": "You may be included in this settlement if you applied for a job opening with Belcan Engineering in Washington between January 1, 2023 and August 21, 2026.",
    "category": "Labor",
-   "official_url": "https://epoasettlementaa.com/",
+   "official_url": "https://epoasettlementbeg.com/",
    "sources": {
     "classaction.org": "https://www.classaction.org/settlements#nordstrom-job-postings-washington",
     "claimdepot.com": "https://www.claimdepot.com/settlements/epoa-settlement-aa"
@@ -424,7 +374,7 @@
   {
    "name": "Wayne Memorial Hospital - Data Breach",
    "deadline": "2026-12-07",
-   "payout_text": "$25 - $5,000 / Up to $5,000 plus credit monitoring / Up to $5,000",
+   "payout_text": "$25 - $5,000 / Up to $5,000 plus credit monitoring",
    "payout_min": 25.0,
    "payout_max": 5000.0,
    "fund_size": null,
@@ -453,7 +403,8 @@
    "official_url": "https://kimcodatasettlement.com/",
    "sources": {
     "classaction.org": "https://www.classaction.org/settlements#kimco-staffing-data-breach",
-    "claimdepot.com": "https://www.claimdepot.com/settlements/kimco-data-settlement"
+    "claimdepot.com": "https://www.claimdepot.com/settlements/kimco-data-settlement",
+    "theclassactionlawsuit.com": "https://www.theclassactionlawsuit.com/settlement/kimco-staffing-data-breach-class-action-settlement"
    },
    "topic": "privacy",
    "states": []
@@ -461,7 +412,7 @@
   {
    "name": "Jefferson-Blount-St. Clair Mental Health - Data Breach",
    "deadline": "2026-12-20",
-   "payout_text": "$100 - $5,000 / $75 - $4,500 / Up to $5,000 plus credit monitoring / Up to $4,500 and/or credit monitoring / Up to $4,500",
+   "payout_text": "$100 - $5,000 / $75 - $4,500 / $150 - $300 / Up to $5,000 plus credit monitoring / Up to $4,500 and/or credit monitoring",
    "payout_min": 75.0,
    "payout_max": 5000.0,
    "fund_size": 700000.0,
@@ -470,9 +421,9 @@
    "category": "Data Breach",
    "official_url": "https://www.jbssettlement.com/",
    "sources": {
-    "classaction.org": "https://www.classaction.org/settlements#etairos-health-data-breach",
+    "classaction.org": "https://www.classaction.org/settlements#clay-county-public-health-center-data-privacy",
     "claimdepot.com": "https://www.claimdepot.com/settlements/etairos-health-settlement",
-    "theclassactionlawsuit.com": "https://www.theclassactionlawsuit.com/settlement/etairos-health-data-breach-class-action-settlement"
+    "theclassactionlawsuit.com": "https://www.theclassactionlawsuit.com/settlement/jefferson-blount-st-clair-data-breach-class-action-settlement"
    },
    "topic": "privacy",
    "states": []
@@ -490,7 +441,8 @@
    "official_url": "https://benworthdatasettlement.com/",
    "sources": {
     "classaction.org": "https://www.classaction.org/settlements#benworth-capital-partners-data-breach",
-    "claimdepot.com": "https://www.claimdepot.com/settlements/benworth-data-settlement"
+    "claimdepot.com": "https://www.claimdepot.com/settlements/benworth-data-settlement",
+    "theclassactionlawsuit.com": "https://www.theclassactionlawsuit.com/settlement/benworth-data-breach-class-action-settlement"
    },
    "topic": "privacy",
    "states": []
@@ -531,23 +483,6 @@
    "states": []
   },
   {
-   "name": "Innovative Renal Care Data Breach",
-   "deadline": "2026-12-21",
-   "payout_text": "Up to $5,000",
-   "payout_min": 5000.0,
-   "payout_max": 5000.0,
-   "fund_size": null,
-   "proof_required": false,
-   "description": "Had data in the Innovative Renal Care breach of February and March 2024",
-   "category": "",
-   "official_url": "",
-   "sources": {
-    "theclassactionlawsuit.com": "https://www.theclassactionlawsuit.com/settlement/innovative-renal-care-data-breach-class-action-settlement"
-   },
-   "topic": "privacy",
-   "states": []
-  },
-  {
    "name": "Grayback Forestry - Data Breach",
    "deadline": "2026-12-28",
    "payout_text": "$65 - $5,000 / Up to $5,000 plus credit monitoring",
@@ -560,7 +495,8 @@
    "official_url": "https://graybackforestrydatasettlement.com/",
    "sources": {
     "classaction.org": "https://www.classaction.org/settlements#grayback-forestry-data-breach",
-    "claimdepot.com": "https://www.claimdepot.com/settlements/grayback-forestry-data-settlement"
+    "claimdepot.com": "https://www.claimdepot.com/settlements/grayback-forestry-data-settlement",
+    "theclassactionlawsuit.com": "https://www.theclassactionlawsuit.com/settlement/grayback-forestry-data-breach-class-action-settlement"
    },
    "topic": "privacy",
    "states": []
@@ -674,6 +610,24 @@
    "states": []
   },
   {
+   "name": "Gateway Community Services - Data Breach",
+   "deadline": "2027-01-25",
+   "payout_text": "$75 - $5,000 / Up to $5,000 plus credit monitoring",
+   "payout_min": 75.0,
+   "payout_max": 5000.0,
+   "fund_size": null,
+   "proof_required": false,
+   "description": "If your private information was affected by the April 2025 Gateway Community Services data breach, you may be covered by this settlement.",
+   "category": "Data Breach",
+   "official_url": "https://gatewaydataincidentsettlement.com/",
+   "sources": {
+    "classaction.org": "https://www.classaction.org/settlements#gateway-community-services-data-breach",
+    "claimdepot.com": "https://www.claimdepot.com/settlements/gateway-data-incident-settlement"
+   },
+   "topic": "privacy",
+   "states": []
+  },
+  {
    "name": "Johnson Controls - Data Breach",
    "deadline": "2027-02-01",
    "payout_text": "$50 - $5,000 / Up to $5,000 plus credit monitoring",
@@ -710,52 +664,36 @@
    "states": []
   },
   {
-   "name": "ECSI Data Breach",
+   "name": "Telmate Data Breach",
    "deadline": "2026-12-21",
-   "payout_text": "Up to $5,000",
+   "payout_text": "Cash share plus up to $5,000 for losses",
    "payout_min": 5000.0,
    "payout_max": 5000.0,
-   "fund_size": null,
+   "fund_size": 4230000.0,
    "proof_required": null,
-   "description": "Had data in the ECSI cyberattack between October 29, 2023 and February 12, 2024",
-   "category": "",
+   "description": "Individuals whose personal information the 2020 Telmate data breach impacted may be eligible to claim a cash payment from a class action settlement.",
+   "category": "Data Breach",
    "official_url": "",
    "sources": {
-    "theclassactionlawsuit.com": "https://www.theclassactionlawsuit.com/settlement/ecsi-data-breach-class-action-settlement"
+    "claimdepot.com": "https://www.claimdepot.com/settlements/telmate-data-breach-settlement",
+    "theclassactionlawsuit.com": "https://www.theclassactionlawsuit.com/settlement/telmate-data-breach-class-action-settlement"
    },
    "topic": "privacy",
    "states": []
   },
   {
-   "name": "EFI Data Breach",
-   "deadline": "2026-12-22",
-   "payout_text": "Up to $5,000",
-   "payout_min": 5000.0,
-   "payout_max": 5000.0,
-   "fund_size": null,
-   "proof_required": null,
-   "description": "Had personal information in the Electronics for Imaging cyberattack of September 2024",
-   "category": "",
-   "official_url": "",
-   "sources": {
-    "theclassactionlawsuit.com": "https://www.theclassactionlawsuit.com/settlement/efi-data-breach-class-action-settlement"
-   },
-   "topic": "privacy",
-   "states": []
-  },
-  {
-   "name": "NYSID Data Breach",
+   "name": "Legacy Professionals $3.3 Million Data Breach Settlement",
    "deadline": "2027-01-12",
-   "payout_text": "Up to $5,000",
+   "payout_text": "Up to $5,000 plus a pro rata payment and credit monitoring",
    "payout_min": 5000.0,
    "payout_max": 5000.0,
-   "fund_size": null,
+   "fund_size": 3300000.0,
    "proof_required": null,
-   "description": "Had personal information in the New York School of Interior Design data breach of November 2023",
-   "category": "",
+   "description": "Individuals who received notice of the Legacy Professionals data breach may qualify for a cash payment and credit monitoring from a class action settlement.",
+   "category": "Data Breach",
    "official_url": "",
    "sources": {
-    "theclassactionlawsuit.com": "https://www.theclassactionlawsuit.com/settlement/nysid-data-breach-class-action-settlement"
+    "claimdepot.com": "https://www.claimdepot.com/settlements/lp-data-incident"
    },
    "topic": "privacy",
    "states": []
@@ -778,23 +716,6 @@
    "states": []
   },
   {
-   "name": "Gateway Community Services Data Breach Settlement",
-   "deadline": "2027-01-25",
-   "payout_text": "Up to $5,000 plus credit monitoring",
-   "payout_min": 5000.0,
-   "payout_max": 5000.0,
-   "fund_size": null,
-   "proof_required": null,
-   "description": "Individuals who received notice from Gateway Community Services about an April 2025 data breach may qualify to receive up to $5,000 from a settlement.",
-   "category": "Data Breach",
-   "official_url": "",
-   "sources": {
-    "claimdepot.com": "https://www.claimdepot.com/settlements/gateway-data-incident-settlement"
-   },
-   "topic": "privacy",
-   "states": []
-  },
-  {
    "name": "Covenant Health $2M Data Breach Class Action Settlement",
    "deadline": "2027-02-11",
    "payout_text": "Up to $5,000 plus credit monitoring",
@@ -809,25 +730,6 @@
     "claimdepot.com": "https://www.claimdepot.com/settlements/covenant-health-data-settlement"
    },
    "topic": "privacy",
-   "states": []
-  },
-  {
-   "name": "SPS Technologies Fire",
-   "deadline": "2026-12-03",
-   "payout_text": "Up to $5,000",
-   "payout_min": 5000.0,
-   "payout_max": 5000.0,
-   "fund_size": 5000000.0,
-   "proof_required": true,
-   "description": "You may be included in this settlement if you were impacted by the February 2025 SPS Technologies fire.",
-   "category": "Environmental",
-   "official_url": "https://www.sps-settlement.com/",
-   "sources": {
-    "classaction.org": "https://www.classaction.org/settlements#sps-technologies-fire",
-    "claimdepot.com": "https://www.claimdepot.com/settlements/sps-settlement",
-    "theclassactionlawsuit.com": "https://www.theclassactionlawsuit.com/settlement/sps-technologies-fire-class-action-settlement"
-   },
-   "topic": "other",
    "states": []
   },
   {
@@ -878,23 +780,25 @@
    "official_url": "https://sirvadatasettlement.com/",
    "sources": {
     "classaction.org": "https://www.classaction.org/settlements#sirva-relocation-data-breach",
-    "claimdepot.com": "https://www.claimdepot.com/settlements/sirva-data-settlement"
+    "claimdepot.com": "https://www.claimdepot.com/settlements/sirva-data-settlement",
+    "theclassactionlawsuit.com": "https://www.theclassactionlawsuit.com/settlement/sirva-data-breach-class-action-settlement"
    },
    "topic": "privacy",
    "states": []
   },
   {
-   "name": "Mid Michigan Medical Billing Service Data Breach Settlement",
+   "name": "Mid Michigan Medical Billing Service - Data Breach",
    "deadline": "2027-01-18",
-   "payout_text": "Up to $4,500 plus credit monitoring",
-   "payout_min": 4500.0,
+   "payout_text": "$50 - $4,500 / Up to $4,500 plus credit monitoring",
+   "payout_min": 50.0,
    "payout_max": 4500.0,
    "fund_size": null,
-   "proof_required": null,
-   "description": "Individuals whose information the Mid Michigan Medical Billing Service data breach compromised may qualify to claim up to $4,500 from a class action settlement.",
+   "proof_required": false,
+   "description": "You may be covered by this settlement if your personal information was exposed in the March 2025 Mid Michigan Medical Billing Service data breach.",
    "category": "Data Breach",
-   "official_url": "",
+   "official_url": "https://midmichiganmedicaldatasettlement.com/",
    "sources": {
+    "classaction.org": "https://www.classaction.org/settlements#mid-michigan-medical-billing-service-data-breach",
     "claimdepot.com": "https://www.claimdepot.com/settlements/mid-michigan-medical-data-settlement"
    },
    "topic": "privacy",
@@ -920,20 +824,37 @@
    "states": []
   },
   {
-   "name": "Brockton Neighborhood Health Center - Data Breach",
+   "name": "Baptist Health - Data Breach",
    "deadline": "2026-12-08",
-   "payout_text": "$50 - $2,500 / $20 - $4,080 / Up to $4,480 plus credit monitoring / Up to $2,500 plus credit monitoring / Up to $4,000",
+   "payout_text": "$20 - $4,080 / Up to $4,480 plus credit monitoring / Up to $2,500 plus credit monitoring",
    "payout_min": 20.0,
    "payout_max": 4480.0,
    "fund_size": 825000.0,
    "proof_required": false,
-   "description": "You may be included in this settlement if your personal information was impacted by the November 2024 Brockton Neighborhood Health Center data breach.",
+   "description": "You may be included in this settlement if your personal information was compromised in a data breach affecting Baptist Health between April and July 2024.",
    "category": "Data Breach",
-   "official_url": "https://bnhdatasettlement.com/",
+   "official_url": "https://bhsettlement.com/",
    "sources": {
     "classaction.org": "https://www.classaction.org/settlements#baptist-health-data-breach",
     "claimdepot.com": "https://www.claimdepot.com/settlements/bnh-data-settlement",
     "theclassactionlawsuit.com": "https://www.theclassactionlawsuit.com/settlement/baptist-health-data-incident-class-action-settlement"
+   },
+   "topic": "privacy",
+   "states": []
+  },
+  {
+   "name": "Bath Fitter Data Breach Class Action Settlement",
+   "deadline": "2026-12-09",
+   "payout_text": "Up to $4,450 plus credit monitoring",
+   "payout_min": 4450.0,
+   "payout_max": 4450.0,
+   "fund_size": null,
+   "proof_required": null,
+   "description": "Individuals who worked for Bath Fitter or its affiliates before May 13, 2026, and received a notice may qualify to claim up to $4,450 from a settlement.",
+   "category": "Data Breach",
+   "official_url": "",
+   "sources": {
+    "claimdepot.com": "https://www.claimdepot.com/settlements/nbs-data-settlement"
    },
    "topic": "privacy",
    "states": []
@@ -1005,7 +926,8 @@
    "official_url": "https://brandtequitiessettlement.com/",
    "sources": {
     "classaction.org": "https://www.classaction.org/settlements#brandt-equities-data-breach",
-    "claimdepot.com": "https://www.claimdepot.com/settlements/brandt-equities-settlement"
+    "claimdepot.com": "https://www.claimdepot.com/settlements/brandt-equities-settlement",
+    "theclassactionlawsuit.com": "https://www.theclassactionlawsuit.com/settlement/brandt-equities-data-breach-class-action-settlement"
    },
    "topic": "privacy",
    "states": []
@@ -1066,7 +988,7 @@
   {
    "name": "AdaptHealth Debt Collection",
    "deadline": "2026-12-08",
-   "payout_text": "$47 or $3,500 (depending on class membership) / Up to $3,500",
+   "payout_text": "$47 or $3,500 (depending on class membership)",
    "payout_min": 47.0,
    "payout_max": 3500.0,
    "fund_size": 14300000.0,
@@ -1118,7 +1040,7 @@
    "states": []
   },
   {
-   "name": "UFCW Local 7 $345,000 Data Breach Class Action Settlement",
+   "name": "UFCW Local 7 Data Breach",
    "deadline": "2026-12-14",
    "payout_text": "Up to $3,075 plus credit monitoring",
    "payout_min": 3075.0,
@@ -1129,7 +1051,8 @@
    "category": "Data Breach",
    "official_url": "",
    "sources": {
-    "claimdepot.com": "https://www.claimdepot.com/settlements/ufcw-7-data-settlement"
+    "claimdepot.com": "https://www.claimdepot.com/settlements/ufcw-7-data-settlement",
+    "theclassactionlawsuit.com": "https://www.theclassactionlawsuit.com/settlement/ufcw-local-7-data-breach-class-action-settlement"
    },
    "topic": "privacy",
    "states": []
@@ -1147,7 +1070,8 @@
    "official_url": "https://www.antigodatabreachsettlement.com/",
    "sources": {
     "classaction.org": "https://www.classaction.org/settlements#antigo-construction-data-breach",
-    "claimdepot.com": "https://www.claimdepot.com/settlements/antigo-data-breach-settlement"
+    "claimdepot.com": "https://www.claimdepot.com/settlements/antigo-data-breach-settlement",
+    "theclassactionlawsuit.com": "https://www.theclassactionlawsuit.com/settlement/antigo-construction-data-breach-class-action-settlement"
    },
    "topic": "privacy",
    "states": []
@@ -1155,7 +1079,7 @@
   {
    "name": "Riverside Resort & Casino - Data Breach",
    "deadline": "2027-01-04",
-   "payout_text": "$50 - $3,000 / Up to $3,000",
+   "payout_text": "$50 - $3,000",
    "payout_min": 50.0,
    "payout_max": 3000.0,
    "fund_size": 1500000.0,
@@ -1244,7 +1168,7 @@
    ]
   },
   {
-   "name": "Asure Timeclock $644,105 BIPA Class Action Settlement",
+   "name": "Asure Timeclock Biometric Privacy",
    "deadline": "2026-12-21",
    "payout_text": "$950-$2,800 (estimated)",
    "payout_min": 950.0,
@@ -1255,12 +1179,32 @@
    "category": "BIPA",
    "official_url": "",
    "sources": {
-    "claimdepot.com": "https://www.claimdepot.com/settlements/asure-bipa-settlement"
+    "claimdepot.com": "https://www.claimdepot.com/settlements/asure-bipa-settlement",
+    "theclassactionlawsuit.com": "https://www.theclassactionlawsuit.com/settlement/asure-software-biometric-privacy-class-action-settlement"
    },
    "topic": "privacy",
    "states": [
     "Illinois"
    ]
+  },
+  {
+   "name": "Nevro Corp - Data Breach",
+   "deadline": "2026-12-22",
+   "payout_text": "$35 - $2,560 / Up to $2,560 plus credit monitoring",
+   "payout_min": 35.0,
+   "payout_max": 2560.0,
+   "fund_size": null,
+   "proof_required": false,
+   "description": "You may be included in this settlement if your personal information was exposed in a data breach that affected Nevro Corp. between November 21, 2024 and December 1, 2024.",
+   "category": "Data Breach",
+   "official_url": "https://nevrocorpdataincidentsettlement.com/",
+   "sources": {
+    "classaction.org": "https://www.classaction.org/settlements#nevro-corp-data-breach",
+    "claimdepot.com": "https://www.claimdepot.com/settlements/nevro-corp-data-incident-settlement",
+    "theclassactionlawsuit.com": "https://www.theclassactionlawsuit.com/settlement/nevro-data-incident-class-action-settlement"
+   },
+   "topic": "privacy",
+   "states": []
   },
   {
    "name": "Park Dental - Data Breach",
@@ -1275,24 +1219,8 @@
    "official_url": "https://www.parkdentaldatasecuritysettlement.com/",
    "sources": {
     "classaction.org": "https://www.classaction.org/settlements#park-dental-data-breach",
-    "claimdepot.com": "https://www.claimdepot.com/settlements/park-dental-data-security-settlement"
-   },
-   "topic": "privacy",
-   "states": []
-  },
-  {
-   "name": "Nevro Corp. Data Breach Class Action Settlement",
-   "deadline": "2026-12-22",
-   "payout_text": "Up to $2,560 plus credit monitoring",
-   "payout_min": 2560.0,
-   "payout_max": 2560.0,
-   "fund_size": null,
-   "proof_required": null,
-   "description": "Individuals whose private information a Nevro Corp. data breach compromised may be eligible to claim a settlement payment and credit monitoring.",
-   "category": "Data Breach",
-   "official_url": "",
-   "sources": {
-    "claimdepot.com": "https://www.claimdepot.com/settlements/nevro-corp-data-incident-settlement"
+    "claimdepot.com": "https://www.claimdepot.com/settlements/park-dental-data-security-settlement",
+    "theclassactionlawsuit.com": "https://www.theclassactionlawsuit.com/settlement/park-dental-data-breach-class-action-settlement"
    },
    "topic": "privacy",
    "states": []
@@ -1334,6 +1262,24 @@
    "states": []
   },
   {
+   "name": "Brockton Neighborhood Health Center - Data Breach",
+   "deadline": "2026-12-16",
+   "payout_text": "$50 - $2,500",
+   "payout_min": 50.0,
+   "payout_max": 2500.0,
+   "fund_size": null,
+   "proof_required": false,
+   "description": "You may be included in this settlement if your personal information was impacted by the November 2024 Brockton Neighborhood Health Center data breach.",
+   "category": "",
+   "official_url": "https://bnhdatasettlement.com/",
+   "sources": {
+    "classaction.org": "https://www.classaction.org/settlements#brockton-neighborhood-health-center-data-breach",
+    "theclassactionlawsuit.com": "https://www.theclassactionlawsuit.com/settlement/brockton-neighborhood-health-center-data-breach-class-action-settlement"
+   },
+   "topic": "privacy",
+   "states": []
+  },
+  {
    "name": "Hospital Espa\u00f1ol Auxilio Mutuo de Puerto Rico",
    "deadline": "2026-12-21",
    "payout_text": "$25 - $2,500 / Up to $2,500 plus credit monitoring",
@@ -1346,7 +1292,8 @@
    "official_url": "https://www.hospitalespanolauxiliosettlement.com/",
    "sources": {
     "classaction.org": "https://www.classaction.org/settlements#hospital-espanol-auxilio-mutuo-de-puerto-rico",
-    "claimdepot.com": "https://www.claimdepot.com/settlements/hospital-espanola-auxilio-settlement"
+    "claimdepot.com": "https://www.claimdepot.com/settlements/hospital-espanola-auxilio-settlement",
+    "theclassactionlawsuit.com": "https://www.theclassactionlawsuit.com/settlement/auxilio-mutuo-data-breach-class-action-settlement"
    },
    "topic": "privacy",
    "states": []
@@ -1377,7 +1324,7 @@
    "payout_max": 2500.0,
    "fund_size": null,
    "proof_required": false,
-   "description": "You may be included in this settlement if your private information was exposed in the December 2025 Medstreaming data breach.",
+   "description": "You may be included in this settlement if your private information was potentially exposed in the data breach Medstreaming announced in December 2025.",
    "category": "Data Breach",
    "official_url": "https://www.pcsdatasettlement.com/",
    "sources": {
@@ -1408,12 +1355,12 @@
   {
    "name": "Doctors Imaging Group - Data Breach",
    "deadline": "2027-01-26",
-   "payout_text": "Up to $2,500 / Up to $2,500 plus medical data monitoring",
+   "payout_text": "Up to $2,500, Monitoring / Up to $2,500 plus medical data monitoring",
    "payout_min": 2500.0,
    "payout_max": 2500.0,
    "fund_size": null,
    "proof_required": false,
-   "description": "You may be included in this settlement if your personal information was exposed in the November 2024 Doctors Imaging Group data breach.",
+   "description": "You may be included in this settlement if your personal information was potentially exposed in the November 2024 Doctors Imaging Group data breach.",
    "category": "Data Breach",
    "official_url": "https://digdatasettlement.com/",
    "sources": {
@@ -1431,30 +1378,12 @@
    "payout_max": 2500.0,
    "fund_size": null,
    "proof_required": false,
-   "description": "This settlement covers those affected by the October 2024 Lakeside Pediatric data breach.",
+   "description": "This settlement covers those who were sent notice that their private information may have been compromised in an October 2024 Lakeside Pediatric data breach.",
    "category": "Data Breach",
    "official_url": "https://lakesidesettlement.com/",
    "sources": {
     "classaction.org": "https://www.classaction.org/settlements#pediatric-otolaryngology-head-and-neck-surgery-associates-data-breach",
     "claimdepot.com": "https://www.claimdepot.com/settlements/lakeside-settlement"
-   },
-   "topic": "privacy",
-   "states": []
-  },
-  {
-   "name": "GeoTek - Data Breach",
-   "deadline": "2026-12-01",
-   "payout_text": "$25 - $2,075 / Up to $2,000 plus other benefits",
-   "payout_min": 25.0,
-   "payout_max": 2075.0,
-   "fund_size": 150000.0,
-   "proof_required": false,
-   "description": "This settlement covers current and former GeoTek employees whose personal information was exposed in the September 2023 GeoTek data breach.",
-   "category": "Data Breach",
-   "official_url": "https://geotekcyberincident.com/",
-   "sources": {
-    "classaction.org": "https://www.classaction.org/settlements#geotek-data-breach",
-    "claimdepot.com": "https://www.claimdepot.com/settlements/geotek-cyber-incident"
    },
    "topic": "privacy",
    "states": []
@@ -1587,16 +1516,16 @@
    ]
   },
   {
-   "name": "The Shade Store - Job Postings (Washington)",
+   "name": "Vera Whole Health - Job Postings (Washington)",
    "deadline": "2026-12-18",
    "payout_text": "$1,573 / $1,572.99 (estimated)",
    "payout_min": 1572.99,
    "payout_max": 1573.0,
    "fund_size": 375000.0,
    "proof_required": false,
-   "description": "You may be included in this settlement if you applied for a job opening with The Shade Store in Washington between January 1, 2023 and August 25, 2026.",
+   "description": "You may be included in this settlement if you applied for a job with Vera Whole Health in Washington between January 1, 2023 and October 22, 2026.",
    "category": "Labor",
-   "official_url": "https://epoasettlementtssl.com/",
+   "official_url": "https://epoasettlementvwhi.com/",
    "sources": {
     "classaction.org": "https://www.classaction.org/settlements#the-shade-store-job-postings-washington",
     "claimdepot.com": "https://www.claimdepot.com/settlements/epoa-settlement-tssl"
@@ -1639,7 +1568,8 @@
    "official_url": "https://www.spaldataincident.com/",
    "sources": {
     "classaction.org": "https://www.classaction.org/settlements#sherr-puttmann-akins-lamb-data-breach",
-    "claimdepot.com": "https://www.claimdepot.com/settlements/spal-data-incident"
+    "claimdepot.com": "https://www.claimdepot.com/settlements/spal-data-incident",
+    "theclassactionlawsuit.com": "https://www.theclassactionlawsuit.com/settlement/sherr-puttmann-akins-lamb-data-breach-class-action-settlement"
    },
    "topic": "privacy",
    "states": []
@@ -1647,7 +1577,7 @@
   {
    "name": "ITS Technologies and Logistics - Biometric Privacy (Illinois)",
    "deadline": "2026-12-04",
-   "payout_text": "$964.48 / $964.48 (estimated) / Estimated $964.48",
+   "payout_text": "$964.48 / $964.48 (estimated)",
    "payout_min": 964.48,
    "payout_max": 964.48,
    "fund_size": 925000.0,
@@ -1685,7 +1615,7 @@
    ]
   },
   {
-   "name": "State Farm $8.8M Auto Insurance Class Action Settlement",
+   "name": "State Farm UMPD Diminished Value",
    "deadline": "2026-12-14",
    "payout_text": "Estimated average $625 per claim; varies by repair cost",
    "payout_min": 625.0,
@@ -1696,31 +1626,12 @@
    "category": "Text Messages",
    "official_url": "",
    "sources": {
-    "claimdepot.com": "https://www.claimdepot.com/settlements/washington-umpd-settlement"
+    "claimdepot.com": "https://www.claimdepot.com/settlements/washington-umpd-settlement",
+    "theclassactionlawsuit.com": "https://www.theclassactionlawsuit.com/settlement/state-farm-washington-umpd-class-action-settlement"
    },
    "topic": "shopping",
    "states": [
     "Washington"
-   ]
-  },
-  {
-   "name": "Meridian Security Insurance - Structural Loss Claims (Texas)",
-   "deadline": "2027-03-17",
-   "payout_text": "$25 - $500",
-   "payout_min": 25.0,
-   "payout_max": 500.0,
-   "fund_size": null,
-   "proof_required": false,
-   "description": "You may be covered by this settlement if your Texas home or property was insured by Meridian Security Insurance and you made a claim for structural loss between November 15, 2020 and November 22, 2022.",
-   "category": "Insurance",
-   "official_url": "https://meridiandepreciationsettlement.com/",
-   "sources": {
-    "classaction.org": "https://www.classaction.org/settlements#meridian-security-insurance-structural-loss-claims-texas",
-    "claimdepot.com": "https://www.claimdepot.com/settlements/meridian-depreciation-settlement"
-   },
-   "topic": "insurance",
-   "states": [
-    "Texas"
    ]
   },
   {
@@ -1753,7 +1664,8 @@
    "official_url": "https://equifaxfaircreditreportingsettlement.com/",
    "sources": {
     "classaction.org": "https://www.classaction.org/settlements#equifax-credit-report",
-    "claimdepot.com": "https://www.claimdepot.com/settlements/equifax-fair-credit-reporting-settlement"
+    "claimdepot.com": "https://www.claimdepot.com/settlements/equifax-fair-credit-reporting-settlement",
+    "theclassactionlawsuit.com": "https://www.theclassactionlawsuit.com/settlement/equifax-credit-score-coding-error-class-action-settlement"
    },
    "topic": "shopping",
    "states": []
@@ -1771,7 +1683,8 @@
    "official_url": "https://cdstcpasettlement.com/",
    "sources": {
     "classaction.org": "https://www.classaction.org/settlements#connectamerica-unwanted-calls",
-    "claimdepot.com": "https://www.claimdepot.com/settlements/cds-tcpa-settlement"
+    "claimdepot.com": "https://www.claimdepot.com/settlements/cds-tcpa-settlement",
+    "theclassactionlawsuit.com": "https://www.theclassactionlawsuit.com/settlement/connectamerica-com-prerecorded-call-class-action-settlement"
    },
    "topic": "shopping",
    "states": []
@@ -1806,26 +1719,10 @@
    "official_url": "https://indegenetcpasettlement.com/",
    "sources": {
     "classaction.org": "https://www.classaction.org/settlements#indegene-unwanted-faxes",
-    "claimdepot.com": "https://www.claimdepot.com/settlements/indegene-tcpa-settlement"
+    "claimdepot.com": "https://www.claimdepot.com/settlements/indegene-tcpa-settlement",
+    "theclassactionlawsuit.com": "https://www.theclassactionlawsuit.com/settlement/indegene-fax-class-action-settlement"
    },
    "topic": "shopping",
-   "states": []
-  },
-  {
-   "name": "Toyota Airbag Control Unit",
-   "deadline": "2028-12-11",
-   "payout_text": "Up to $250",
-   "payout_min": 250.0,
-   "payout_max": 250.0,
-   "fund_size": null,
-   "proof_required": null,
-   "description": "Current and former owners or lessees of certain 2011-2019 Toyota Corolla, Avalon, Tacoma, Tundra, and Sequoia vehicles.",
-   "category": "",
-   "official_url": "",
-   "sources": {
-    "theclassactionlawsuit.com": "https://www.theclassactionlawsuit.com/settlement/toyota-airbag-control-unit-class-action-settlement"
-   },
-   "topic": "vehicles",
    "states": []
   },
   {
@@ -1846,17 +1743,18 @@
    "states": []
   },
   {
-   "name": "7Tabz Product Liability Class Action Settlement",
+   "name": "7Tabz",
    "deadline": "2027-01-22",
-   "payout_text": "Up to $185",
-   "payout_min": 185.0,
+   "payout_text": "$40 - $185 / Up to $185",
+   "payout_min": 40.0,
    "payout_max": 185.0,
    "fund_size": null,
-   "proof_required": null,
-   "description": "Individuals who bought 7Tabz products for personal use between Jan. 1, 2024, and Oct. 23, 2026, may be eligible for a payment from a class action settlement.",
+   "proof_required": false,
+   "description": "You may be included in this settlement if you bought one or more 7Tabz product between January 1, 2024 and October 23, 2026.",
    "category": "Product Liability",
-   "official_url": "",
+   "official_url": "https://www.7tabzsettlement.com/",
    "sources": {
+    "classaction.org": "https://www.classaction.org/settlements#7tabz",
     "claimdepot.com": "https://www.claimdepot.com/settlements/7-tabz-settlement"
    },
    "topic": "shopping",
@@ -1983,7 +1881,8 @@
    "official_url": "https://www.tcssettlement.com/",
    "sources": {
     "classaction.org": "https://www.classaction.org/settlements#the-container-store-massachusetts",
-    "claimdepot.com": "https://www.claimdepot.com/settlements/tcs-settlement"
+    "claimdepot.com": "https://www.claimdepot.com/settlements/tcs-settlement",
+    "theclassactionlawsuit.com": "https://www.theclassactionlawsuit.com/settlement/container-store-kiosk-class-action-settlement"
    },
    "topic": "other",
    "states": [
@@ -2010,7 +1909,7 @@
   {
    "name": "Fertility Centers of Illinois - Data Privacy",
    "deadline": "2026-12-03",
-   "payout_text": "$30 - $60 / $30-$60 (estimated) / Estimated $30 \u2013 $60",
+   "payout_text": "$30 - $60 / $30-$60 (estimated)",
    "payout_min": 30.0,
    "payout_max": 60.0,
    "fund_size": 375000.0,
@@ -2040,7 +1939,8 @@
    "category": "",
    "official_url": "https://www.creditexterminatorsclassaction.com/",
    "sources": {
-    "classaction.org": "https://www.classaction.org/settlements#earn-company-fees"
+    "classaction.org": "https://www.classaction.org/settlements#earn-company-fees",
+    "theclassactionlawsuit.com": "https://www.theclassactionlawsuit.com/settlement/howard-and-company-data-incident-class-action-settlement"
    },
    "topic": "shopping",
    "states": []
@@ -2059,23 +1959,6 @@
    "sources": {
     "classaction.org": "https://www.classaction.org/settlements#ciox-health-medical-record-fees",
     "claimdepot.com": "https://www.claimdepot.com/settlements/ciox-settlement-maryland"
-   },
-   "topic": "shopping",
-   "states": []
-  },
-  {
-   "name": "CIOX Health Medical Records Fees",
-   "deadline": "2027-05-22",
-   "payout_text": "Estimated $45.76 per invoice",
-   "payout_min": 45.76,
-   "payout_max": 45.76,
-   "fund_size": null,
-   "proof_required": null,
-   "description": "Paid CIOX a listed fee for copies of medical records between October 1, 2016 and July 11, 2025",
-   "category": "",
-   "official_url": "",
-   "sources": {
-    "theclassactionlawsuit.com": "https://www.theclassactionlawsuit.com/settlement/ciox-health-records-fee-class-action-settlement"
    },
    "topic": "shopping",
    "states": []
@@ -2183,7 +2066,8 @@
    "official_url": "https://azlaborforcesettlement.com/",
    "sources": {
     "classaction.org": "https://www.classaction.org/settlements#arizona-labor-force-data-breach",
-    "claimdepot.com": "https://www.claimdepot.com/settlements/az-labor-force-settlement"
+    "claimdepot.com": "https://www.claimdepot.com/settlements/az-labor-force-settlement",
+    "theclassactionlawsuit.com": "https://www.theclassactionlawsuit.com/settlement/arizona-labor-force-data-breach-class-action-settlement"
    },
    "topic": "privacy",
    "states": []
@@ -2196,7 +2080,7 @@
    "payout_max": 25.0,
    "fund_size": null,
    "proof_required": false,
-   "description": "You may be included in this settlement if you were a Lake Regional Health System in Missouri and logged into its patient portal between January 9, 2020 and November 2, 2022.",
+   "description": "You may be included in this settlement if you are or were a Lake Regional Health System patient in Missouri and logged into its patient portal between January 9, 2020 and November 2, 2022.",
    "category": "Privacy",
    "official_url": "https://www.lakeregionalsettlement.com/",
    "sources": {
@@ -2257,7 +2141,8 @@
    "official_url": "https://www.mdmcpixelsettlement.com/",
    "sources": {
     "classaction.org": "https://www.classaction.org/settlements#missouri-delta-medical-center-data-privacy",
-    "claimdepot.com": "https://www.claimdepot.com/settlements/mdmc-pixel-settlement"
+    "claimdepot.com": "https://www.claimdepot.com/settlements/mdmc-pixel-settlement",
+    "theclassactionlawsuit.com": "https://www.theclassactionlawsuit.com/settlement/missouri-delta-medical-center-portal-class-action-settlement"
    },
    "topic": "privacy",
    "states": [
@@ -2319,26 +2204,9 @@
    "states": []
   },
   {
-   "name": "MDLIVE - Data Privacy",
-   "deadline": "2026-12-01",
-   "payout_text": "$15",
-   "payout_min": 15.0,
-   "payout_max": 15.0,
-   "fund_size": null,
-   "proof_required": false,
-   "description": "You may be able to claim a piece of this settlement if you accessed MDLIVE's patient portal between May 30, 2023 and August 11, 2025.",
-   "category": "",
-   "official_url": "https://ehisettlement.com/",
-   "sources": {
-    "classaction.org": "https://www.classaction.org/settlements#mdlive-data-privacy"
-   },
-   "topic": "privacy",
-   "states": []
-  },
-  {
    "name": "Hyundai Sonata Plug-In Hybrid Vehicles",
    "deadline": "2026-12-28",
-   "payout_text": "$10-$15 per day",
+   "payout_text": "$10-$15 per day / $10 \u2013 $15 per day",
    "payout_min": 10.0,
    "payout_max": 15.0,
    "fund_size": 1400000.0,
@@ -2348,26 +2216,10 @@
    "official_url": "https://www.hvbatteryrepairsettlement.com/",
    "sources": {
     "classaction.org": "https://www.classaction.org/settlements#hyundai-sonata-plug-in-hybrid-vehicles",
-    "claimdepot.com": "https://www.claimdepot.com/settlements/hv-battery-repair-settlement"
+    "claimdepot.com": "https://www.claimdepot.com/settlements/hv-battery-repair-settlement",
+    "theclassactionlawsuit.com": "https://www.theclassactionlawsuit.com/settlement/hyundai-sonata-plug-in-hybrid-battery-delays-class-action-settlement"
    },
    "topic": "vehicles",
-   "states": []
-  },
-  {
-   "name": "MD Live, Evernorth $3.5M Privacy Class Action Settlement",
-   "deadline": "2026-12-01",
-   "payout_text": "Up to $15",
-   "payout_min": 15.0,
-   "payout_max": 15.0,
-   "fund_size": 3500000.0,
-   "proof_required": null,
-   "description": "Individuals who used the MD Live portal between May 30, 2023, and Aug. 11, 2025, may be eligible to claim up to $15 from a class action settlement.",
-   "category": "Privacy",
-   "official_url": "",
-   "sources": {
-    "claimdepot.com": "https://www.claimdepot.com/settlements/ehi-settlement"
-   },
-   "topic": "privacy",
    "states": []
   },
   {
@@ -2425,17 +2277,18 @@
    ]
   },
   {
-   "name": "Winix Air Purifier HEPA Filter Class Action Settlement",
+   "name": "Winix - Air Purifiers",
    "deadline": "2027-02-04",
    "payout_text": "Up to $12",
    "payout_min": 12.0,
    "payout_max": 12.0,
    "fund_size": null,
-   "proof_required": null,
-   "description": "Individuals who bought a Winix air purifier or filter between 2020 and 2026 may be eligible to claim up to $12 from a class action settlement.",
+   "proof_required": true,
+   "description": "You may be included in this settlement if you bought a Winix air purifier or a replacement filter marketed with \u201cTrue HEPA\u201d or \u201cHEPA\u201d language between September 19, 2020 and October 7, 2026.",
    "category": "False Advertising",
-   "official_url": "",
+   "official_url": "https://hepaairfiltersettlement.com/",
    "sources": {
+    "classaction.org": "https://www.classaction.org/settlements#winix-air-purifiers",
     "claimdepot.com": "https://www.claimdepot.com/settlements/hepa-air-filter-settlement"
    },
    "topic": "shopping",
@@ -2633,7 +2486,8 @@
    "official_url": "https://www.twcamerasettlement.com/",
    "sources": {
     "classaction.org": "https://www.classaction.org/settlements#thinkware-systems-dashcams",
-    "claimdepot.com": "https://www.claimdepot.com/settlements/tw-camera-settlement"
+    "claimdepot.com": "https://www.claimdepot.com/settlements/tw-camera-settlement",
+    "theclassactionlawsuit.com": "https://www.theclassactionlawsuit.com/settlement/thinkware-dash-cam-night-vision-class-action-settlement"
    },
    "topic": "shopping",
    "states": []
@@ -2651,7 +2505,8 @@
    "official_url": "https://simplilearnprivacysettlement.com/",
    "sources": {
     "classaction.org": "https://www.classaction.org/settlements#simplilearn-data-privacy",
-    "claimdepot.com": "https://www.claimdepot.com/settlements/simplilearn-privacy-settlement"
+    "claimdepot.com": "https://www.claimdepot.com/settlements/simplilearn-privacy-settlement",
+    "theclassactionlawsuit.com": "https://www.theclassactionlawsuit.com/settlement/simplilearn-privacy-class-action-settlement"
    },
    "topic": "privacy",
    "states": []
@@ -2669,7 +2524,8 @@
    "official_url": "https://servicespotsettlement.com/",
    "sources": {
     "classaction.org": "https://www.classaction.org/settlements#service-spot-parking-reservation-fees",
-    "claimdepot.com": "https://www.claimdepot.com/settlements/service-spot-settlement"
+    "claimdepot.com": "https://www.claimdepot.com/settlements/service-spot-settlement",
+    "theclassactionlawsuit.com": "https://www.theclassactionlawsuit.com/settlement/service-spot-class-action-settlement"
    },
    "topic": "shopping",
    "states": [
@@ -2706,9 +2562,27 @@
    "official_url": "https://www.krogersavingsclubsettlement.com/",
    "sources": {
     "classaction.org": "https://www.classaction.org/settlements#kroger-prescription-drug-prices",
-    "claimdepot.com": "https://www.claimdepot.com/settlements/kroger-savings-club-settlement"
+    "claimdepot.com": "https://www.claimdepot.com/settlements/kroger-savings-club-settlement",
+    "theclassactionlawsuit.com": "https://www.theclassactionlawsuit.com/settlement/kroger-savings-club-prescription-price-class-action-settlement"
    },
    "topic": "shopping",
+   "states": []
+  },
+  {
+   "name": "Innovative Renal Care Data Breach",
+   "deadline": "2026-12-21",
+   "payout_text": "",
+   "payout_min": null,
+   "payout_max": null,
+   "fund_size": null,
+   "proof_required": false,
+   "description": "Had data in the Innovative Renal Care breach of February and March 2024",
+   "category": "",
+   "official_url": "",
+   "sources": {
+    "theclassactionlawsuit.com": "https://www.theclassactionlawsuit.com/settlement/innovative-renal-care-data-breach-class-action-settlement"
+   },
+   "topic": "privacy",
    "states": []
   },
   {
@@ -2730,24 +2604,6 @@
    "states": []
   },
   {
-   "name": "John Deere - Large Agricultural Equipment Repairs",
-   "deadline": "2026-12-31",
-   "payout_text": "Varies based on repair hours claimed",
-   "payout_min": null,
-   "payout_max": null,
-   "fund_size": 99000000.0,
-   "proof_required": false,
-   "description": "You may be covered by this settlement if you paid for repair services for John Deere large agricultural equipment from John Deere or a Deere authorized dealer between January 10, 2018 and May 18, 2026.",
-   "category": "ERISA",
-   "official_url": "https://www.deererepairsettlement.com/",
-   "sources": {
-    "classaction.org": "https://www.classaction.org/settlements#john-deere-large-agricultural-equipment-repairs",
-    "claimdepot.com": "https://www.claimdepot.com/settlements/deere-repair-settlement"
-   },
-   "topic": "jobs",
-   "states": []
-  },
-  {
    "name": "HealthPort Technologies - Medical Records",
    "deadline": "2026-12-31",
    "payout_text": "67.5% of alleged overpayment",
@@ -2763,6 +2619,25 @@
     "claimdepot.com": "https://www.claimdepot.com/settlements/health-port-pit-settlement-pa"
    },
    "topic": "shopping",
+   "states": []
+  },
+  {
+   "name": "John Deere - Large Agricultural Equipment Repairs",
+   "deadline": "2026-12-31",
+   "payout_text": "Varies based on repair hours claimed",
+   "payout_min": null,
+   "payout_max": null,
+   "fund_size": 99000000.0,
+   "proof_required": false,
+   "description": "You may be covered by this settlement if you paid for repair services for John Deere large agricultural equipment from John Deere or a Deere authorized dealer between January 10, 2018 and May 18, 2026.",
+   "category": "ERISA",
+   "official_url": "https://www.deererepairsettlement.com/",
+   "sources": {
+    "classaction.org": "https://www.classaction.org/settlements#john-deere-large-agricultural-equipment-repairs",
+    "claimdepot.com": "https://www.claimdepot.com/settlements/deere-repair-settlement",
+    "theclassactionlawsuit.com": "https://www.theclassactionlawsuit.com/settlement/john-deere-repair-class-action-settlement"
+   },
+   "topic": "jobs",
    "states": []
   },
   {
@@ -2844,6 +2719,42 @@
    ]
   },
   {
+   "name": "RTR Financial Services - Unwanted Calls",
+   "deadline": "2027-01-19",
+   "payout_text": "Pro rata payment",
+   "payout_min": null,
+   "payout_max": null,
+   "fund_size": 2920000.0,
+   "proof_required": false,
+   "description": "You may be included in this settlement if you received a prerecorded or artificial voice call from RTR Financial Services between September 4, 2021 and October 8, 2026.",
+   "category": "Text Messages",
+   "official_url": "https://rtrtcpasettlement.com/",
+   "sources": {
+    "classaction.org": "https://www.classaction.org/settlements#rtr-financial-services-unwanted-calls",
+    "claimdepot.com": "https://www.claimdepot.com/settlements/rtr-tcpa-settlement"
+   },
+   "topic": "shopping",
+   "states": []
+  },
+  {
+   "name": "Unique on the Go, Hertz - Employee Wages",
+   "deadline": "2027-01-20",
+   "payout_text": "Varies based on weeks worked",
+   "payout_min": null,
+   "payout_max": null,
+   "fund_size": 275000.0,
+   "proof_required": false,
+   "description": "You may be included in this settlement if you worked for Hertz at its Logan Airport location through Unique on the Go between June 24, 2022 and July 29, 2026.",
+   "category": "Labor",
+   "official_url": "https://perezsettlement.com/",
+   "sources": {
+    "classaction.org": "https://www.classaction.org/settlements#unique-on-the-go-hertz-employee-wages",
+    "claimdepot.com": "https://www.claimdepot.com/settlements/perez-settlement"
+   },
+   "topic": "jobs",
+   "states": []
+  },
+  {
    "name": "MarBrisa Hotel - Fees (California)",
    "deadline": "2027-01-21",
    "payout_text": "Pro rata payment",
@@ -2879,6 +2790,24 @@
     "claimdepot.com": "https://www.claimdepot.com/settlements/di-settlement"
    },
    "topic": "privacy",
+   "states": []
+  },
+  {
+   "name": "The Philly Pops - Canceled Shows",
+   "deadline": "2027-02-09",
+   "payout_text": "Pro rata share up to the amount paid for tickets",
+   "payout_min": null,
+   "payout_max": null,
+   "fund_size": null,
+   "proof_required": false,
+   "description": "You may be included in this settlement if you bought a ticket to a show to be performed by The Philly Pops in 2023 and the show did not go on as scheduled.",
+   "category": "Consumer Protection",
+   "official_url": "https://www.phillypopsclassaction.com/default.aspx",
+   "sources": {
+    "classaction.org": "https://www.classaction.org/settlements#the-philly-pops-canceled-shows",
+    "claimdepot.com": "https://www.claimdepot.com/settlements/philly-pops-class-action"
+   },
+   "topic": "shopping",
    "states": []
   },
   {
@@ -2988,23 +2917,6 @@
     "classaction.org": "https://www.classaction.org/settlements#nyc-taxi-and-limousine-commission"
    },
    "topic": "vehicles",
-   "states": []
-  },
-  {
-   "name": "Public Agency Retirement Services - Data Breach",
-   "deadline": "2026-12-01",
-   "payout_text": "Varies",
-   "payout_min": null,
-   "payout_max": null,
-   "fund_size": null,
-   "proof_required": null,
-   "description": "You may be included in this settlement if your personal information was exposed in the March 2024 Public Agency Retirement Services data breach.",
-   "category": "",
-   "official_url": "https://phaseiidatasettlement.com/",
-   "sources": {
-    "classaction.org": "https://www.classaction.org/settlements#public-agency-retirement-services-data-breach"
-   },
-   "topic": "privacy",
    "states": []
   },
   {
@@ -3131,23 +3043,6 @@
    "states": []
   },
   {
-   "name": "Long Island Community Hospital - Retirement Plan",
-   "deadline": "2026-12-09",
-   "payout_text": "Varies",
-   "payout_min": null,
-   "payout_max": null,
-   "fund_size": null,
-   "proof_required": null,
-   "description": "You may be included in this settlement if you participated in the Brookhaven Memorial Hospital Medical Center d/b/a Long Island Community Hospital retirement savings plan between January 18, 2018 and September 24, 2026.",
-   "category": "",
-   "official_url": "https://www.licherisasettlement.com/index.html",
-   "sources": {
-    "classaction.org": "https://www.classaction.org/settlements#long-island-community-hospital-retirement-plan"
-   },
-   "topic": "jobs",
-   "states": []
-  },
-  {
    "name": "Kornit Digital $19.5M Securities Class Action Settlement",
    "deadline": "2026-12-10",
    "payout_text": "$0.40 per share (estimated)",
@@ -3267,18 +3162,52 @@
    "states": []
   },
   {
-   "name": "Telmate $4.23 Million Data Breach Class Action Settlement",
-   "deadline": "2026-12-21",
+   "name": "Ardent Kronos Outage Wages",
+   "deadline": "2026-12-18",
    "payout_text": "Varies",
    "payout_min": null,
    "payout_max": null,
-   "fund_size": 4230000.0,
+   "fund_size": null,
    "proof_required": null,
-   "description": "Individuals whose personal information the 2020 Telmate data breach impacted may be eligible to claim a cash payment from a class action settlement.",
-   "category": "Data Breach",
+   "description": "Worked a non-exempt Ardent job tracked in Kronos Private Cloud, or that would have been, Dec. 11, 2021 to Feb. 17, 2022",
+   "category": "",
    "official_url": "",
    "sources": {
-    "claimdepot.com": "https://www.claimdepot.com/settlements/telmate-data-breach-settlement"
+    "theclassactionlawsuit.com": "https://www.theclassactionlawsuit.com/settlement/ardent-kronos-wage-class-action-settlement"
+   },
+   "topic": "jobs",
+   "states": []
+  },
+  {
+   "name": "ECSI Data Breach",
+   "deadline": "2026-12-21",
+   "payout_text": "",
+   "payout_min": null,
+   "payout_max": null,
+   "fund_size": null,
+   "proof_required": null,
+   "description": "Had data in the ECSI cyberattack between October 29, 2023 and February 12, 2024",
+   "category": "",
+   "official_url": "",
+   "sources": {
+    "theclassactionlawsuit.com": "https://www.theclassactionlawsuit.com/settlement/ecsi-data-breach-class-action-settlement"
+   },
+   "topic": "privacy",
+   "states": []
+  },
+  {
+   "name": "EFI Data Breach",
+   "deadline": "2026-12-22",
+   "payout_text": "",
+   "payout_min": null,
+   "payout_max": null,
+   "fund_size": null,
+   "proof_required": null,
+   "description": "Had personal information in the Electronics for Imaging cyberattack of September 2024",
+   "category": "",
+   "official_url": "",
+   "sources": {
+    "theclassactionlawsuit.com": "https://www.theclassactionlawsuit.com/settlement/efi-data-breach-class-action-settlement"
    },
    "topic": "privacy",
    "states": []
@@ -3301,7 +3230,24 @@
    "states": []
   },
   {
-   "name": "Kelly Benefits $5M Data Breach Class Action Settlement",
+   "name": "Long Island Community Hospital - Retirement Plan",
+   "deadline": "2026-12-25",
+   "payout_text": "Varies",
+   "payout_min": null,
+   "payout_max": null,
+   "fund_size": null,
+   "proof_required": null,
+   "description": "You may be included in this settlement if you participated in the Brookhaven Memorial Hospital Medical Center d/b/a Long Island Community Hospital retirement savings plan between January 18, 2018 and September 24, 2026.",
+   "category": "",
+   "official_url": "https://www.licherisasettlement.com/index.html",
+   "sources": {
+    "classaction.org": "https://www.classaction.org/settlements#long-island-community-hospital-retirement-plan"
+   },
+   "topic": "jobs",
+   "states": []
+  },
+  {
+   "name": "Kelly Benefits Data Breach",
    "deadline": "2026-12-28",
    "payout_text": "Varies",
    "payout_min": null,
@@ -3312,9 +3258,27 @@
    "category": "Data Breach",
    "official_url": "",
    "sources": {
-    "claimdepot.com": "https://www.claimdepot.com/settlements/kelly-benefits-settlement"
+    "claimdepot.com": "https://www.claimdepot.com/settlements/kelly-benefits-settlement",
+    "theclassactionlawsuit.com": "https://www.theclassactionlawsuit.com/settlement/kelly-benefits-data-breach-class-action-settlement"
    },
    "topic": "privacy",
+   "states": []
+  },
+  {
+   "name": "Aetna Lumbar Disc Replacement",
+   "deadline": "2026-12-28",
+   "payout_text": "Varies",
+   "payout_min": null,
+   "payout_max": null,
+   "fund_size": null,
+   "proof_required": null,
+   "description": "Had Aetna deny single-level lumbar disc replacement as experimental between August 7, 2016 and February 8, 2023",
+   "category": "",
+   "official_url": "",
+   "sources": {
+    "theclassactionlawsuit.com": "https://www.theclassactionlawsuit.com/settlement/aetna-disc-replacement-class-action-settlement"
+   },
+   "topic": "other",
    "states": []
   },
   {
@@ -3352,6 +3316,23 @@
    "states": [
     "Alabama"
    ]
+  },
+  {
+   "name": "MVB Bank - Overdraft Fees",
+   "deadline": "2027-01-02",
+   "payout_text": "Varies",
+   "payout_min": null,
+   "payout_max": null,
+   "fund_size": null,
+   "proof_required": null,
+   "description": "You may be included in this settlement if you were charged certain overdraft or NSF fees by MVB Bank between January 1, 2018 and March 31, 2026.",
+   "category": "",
+   "official_url": "https://giffordfeessettlement.com/",
+   "sources": {
+    "classaction.org": "https://www.classaction.org/settlements#mvb-bank-overdraft-fees"
+   },
+   "topic": "shopping",
+   "states": []
   },
   {
    "name": "Avondale Apartments $2M Habitability Class Action Settlement",
@@ -3495,6 +3476,23 @@
    ]
   },
   {
+   "name": "NYSID Data Breach",
+   "deadline": "2027-01-12",
+   "payout_text": "",
+   "payout_min": null,
+   "payout_max": null,
+   "fund_size": null,
+   "proof_required": null,
+   "description": "Had personal information in the New York School of Interior Design data breach of November 2023",
+   "category": "",
+   "official_url": "",
+   "sources": {
+    "theclassactionlawsuit.com": "https://www.theclassactionlawsuit.com/settlement/nysid-data-breach-class-action-settlement"
+   },
+   "topic": "privacy",
+   "states": []
+  },
+  {
    "name": "National Instruments $28M Securities Class Action Settlement",
    "deadline": "2027-01-14",
    "payout_text": "$3.01 per share (estimated)",
@@ -3526,23 +3524,6 @@
     "claimdepot.com": "https://www.claimdepot.com/settlements/retina-settlement"
    },
    "topic": "privacy",
-   "states": []
-  },
-  {
-   "name": "RTR Financial Services $2.92M TCPA Class Action Settlement",
-   "deadline": "2027-01-19",
-   "payout_text": "Pro rata payment",
-   "payout_min": null,
-   "payout_max": null,
-   "fund_size": 2920000.0,
-   "proof_required": null,
-   "description": "Individuals who received a prerecorded or artificial voice call from RTR Financial Services may qualify to claim a cash payment from a class action settlement.",
-   "category": "Text Messages",
-   "official_url": "",
-   "sources": {
-    "claimdepot.com": "https://www.claimdepot.com/settlements/rtr-tcpa-settlement"
-   },
-   "topic": "shopping",
    "states": []
   },
   {
@@ -3579,6 +3560,25 @@
    "topic": "insurance",
    "states": [
     "Texas"
+   ]
+  },
+  {
+   "name": "DoorDash Delivery Workers (NYC)",
+   "deadline": "2027-01-27",
+   "payout_text": "Varies",
+   "payout_min": null,
+   "payout_max": null,
+   "fund_size": null,
+   "proof_required": null,
+   "description": "You may be included in this settlement if you worked as a delivery worker for DoorDash in New York City between April 22, 2022 and June 28, 2026.",
+   "category": "",
+   "official_url": "https://www.nycdoordashsettlement.com/?lang=en",
+   "sources": {
+    "classaction.org": "https://www.classaction.org/settlements#doordash-delivery-workers-nyc"
+   },
+   "topic": "other",
+   "states": [
+    "New York"
    ]
   },
   {
@@ -3632,23 +3632,6 @@
     "claimdepot.com": "https://www.claimdepot.com/settlements/sports-ed-tv-settlement"
    },
    "topic": "privacy",
-   "states": []
-  },
-  {
-   "name": "Philly Pops Cancelled Concerts Class Action Settlement",
-   "deadline": "2027-02-09",
-   "payout_text": "Pro rata share up to the amount paid for tickets",
-   "payout_min": null,
-   "payout_max": null,
-   "fund_size": null,
-   "proof_required": null,
-   "description": "Individuals who paid for tickets to a canceled 2023 Philly Pops concert may be eligible to claim a cash payment from a class action settlement.",
-   "category": "Consumer Protection",
-   "official_url": "",
-   "sources": {
-    "claimdepot.com": "https://www.claimdepot.com/settlements/philly-pops-class-action"
-   },
-   "topic": "shopping",
    "states": []
   },
   {
@@ -3771,6 +3754,23 @@
    "states": []
   },
   {
+   "name": "CIOX Health Medical Records Fees",
+   "deadline": "2027-05-22",
+   "payout_text": "",
+   "payout_min": null,
+   "payout_max": null,
+   "fund_size": null,
+   "proof_required": null,
+   "description": "Paid CIOX a listed fee for copies of medical records between October 1, 2016 and July 11, 2025",
+   "category": "",
+   "official_url": "",
+   "sources": {
+    "theclassactionlawsuit.com": "https://www.theclassactionlawsuit.com/settlement/ciox-health-records-fee-class-action-settlement"
+   },
+   "topic": "shopping",
+   "states": []
+  },
+  {
    "name": "ACCT Holdings $8.75 Million ESOP Class Action Settlement",
    "deadline": "2027-06-01",
    "payout_text": "Varies",
@@ -3805,6 +3805,23 @@
    "states": []
   },
   {
+   "name": "Toyota Airbag Control Unit",
+   "deadline": "2028-12-11",
+   "payout_text": "",
+   "payout_min": null,
+   "payout_max": null,
+   "fund_size": null,
+   "proof_required": null,
+   "description": "Current and former owners or lessees of certain 2011-2019 Toyota Corolla, Avalon, Tacoma, Tundra, and Sequoia vehicles.",
+   "category": "",
+   "official_url": "",
+   "sources": {
+    "theclassactionlawsuit.com": "https://www.theclassactionlawsuit.com/settlement/toyota-airbag-control-unit-class-action-settlement"
+   },
+   "topic": "vehicles",
+   "states": []
+  },
+  {
    "name": "Domestic Flight Antitrust",
    "deadline": null,
    "payout_text": "Varies",
@@ -3822,23 +3839,6 @@
    "states": []
   },
   {
-   "name": "FirstCash - Military Lending Act",
-   "deadline": null,
-   "payout_text": "Varies",
-   "payout_min": null,
-   "payout_max": null,
-   "fund_size": null,
-   "proof_required": null,
-   "description": "You may be able to claim a piece of this settlement if you took out a pawn loan with FirstCash between October 3, 2016 and six months after July 11, 2025.",
-   "category": "",
-   "official_url": "https://www.firstcashsettlement.com/",
-   "sources": {
-    "classaction.org": "https://www.classaction.org/settlements#firstcash-military-lending-act"
-   },
-   "topic": "shopping",
-   "states": []
-  },
-  {
    "name": "Huuuge Casino - Mobile Games",
    "deadline": null,
    "payout_text": "Varies",
@@ -3851,6 +3851,23 @@
    "official_url": "https://huuugesettlement.com/home",
    "sources": {
     "classaction.org": "https://www.classaction.org/settlements#huuuge-casino-mobile-games"
+   },
+   "topic": "shopping",
+   "states": []
+  },
+  {
+   "name": "FirstCash - Military Lending Act",
+   "deadline": null,
+   "payout_text": "Varies",
+   "payout_min": null,
+   "payout_max": null,
+   "fund_size": null,
+   "proof_required": null,
+   "description": "You may be able to claim a piece of this settlement if you took out a pawn loan with FirstCash between October 3, 2016 and six months after July 11, 2025.",
+   "category": "",
+   "official_url": "https://www.firstcashsettlement.com/",
+   "sources": {
+    "classaction.org": "https://www.classaction.org/settlements#firstcash-military-lending-act"
    },
    "topic": "shopping",
    "states": []
@@ -4062,21 +4079,22 @@
    "states": []
   },
   {
-   "name": "Amazon - Return Policy",
-   "deadline": "2026-12-01",
-   "payout_text": "Pro rata payment",
+   "name": "SPS Technologies Fire",
+   "deadline": "2026-12-03",
+   "payout_text": "Varies",
    "payout_min": null,
    "payout_max": null,
-   "fund_size": 309500000.0,
+   "fund_size": 5000000.0,
    "proof_required": true,
-   "description": "You may be included in this settlement if you initiated a return to Amazon or requested a refund regarding a physical product purchased between September 5, 2017 and February 12, 2026.",
-   "category": "Consumer Protection",
-   "official_url": "https://www.returnsettlement.com/",
+   "description": "You may be included in this settlement if you were impacted by the February 2025 SPS Technologies fire.",
+   "category": "Environmental",
+   "official_url": "https://www.sps-settlement.com/",
    "sources": {
-    "classaction.org": "https://www.classaction.org/settlements#amazon-return-policy",
-    "claimdepot.com": "https://www.claimdepot.com/settlements/amazon-return-settlement"
+    "classaction.org": "https://www.classaction.org/settlements#sps-technologies-fire",
+    "claimdepot.com": "https://www.claimdepot.com/settlements/sps-settlement",
+    "theclassactionlawsuit.com": "https://www.theclassactionlawsuit.com/settlement/sps-technologies-fire-class-action-settlement"
    },
-   "topic": "shopping",
+   "topic": "other",
    "states": []
   },
   {
@@ -4092,7 +4110,8 @@
    "official_url": "https://harvardmorguesettlement.com/",
    "sources": {
     "classaction.org": "https://www.classaction.org/settlements#harvard-morgue",
-    "claimdepot.com": "https://www.claimdepot.com/settlements/harvard-morgue-settlement"
+    "claimdepot.com": "https://www.claimdepot.com/settlements/harvard-morgue-settlement",
+    "theclassactionlawsuit.com": "https://www.theclassactionlawsuit.com/settlement/harvard-morgue-class-action-settlement"
    },
    "topic": "housing",
    "states": []
@@ -4110,7 +4129,8 @@
    "official_url": "https://camcbariatricsettlement.com/",
    "sources": {
     "classaction.org": "https://www.classaction.org/settlements#charleston-area-medical-center-hernia-surgery",
-    "claimdepot.com": "https://www.claimdepot.com/settlements/camc-bariatric-settlement"
+    "claimdepot.com": "https://www.claimdepot.com/settlements/camc-bariatric-settlement",
+    "theclassactionlawsuit.com": "https://www.theclassactionlawsuit.com/settlement/camc-hiatal-hernia-surgery-class-action-settlement"
    },
    "topic": "privacy",
    "states": []
@@ -4130,24 +4150,6 @@
     "classaction.org": "https://www.classaction.org/settlements#toyota-airbag-control-units"
    },
    "topic": "vehicles",
-   "states": []
-  },
-  {
-   "name": "Unique on the Go, Hertz - Employee Wages",
-   "deadline": "2027-01-20",
-   "payout_text": "Varies based on weeks worked",
-   "payout_min": null,
-   "payout_max": null,
-   "fund_size": 275000.0,
-   "proof_required": true,
-   "description": "You may be included in this settlement if you worked for Hertz at its Logan Airport location through Unique on the Go between June 24, 2022 and July 29, 2026.",
-   "category": "Labor",
-   "official_url": "https://perezsettlement.com/",
-   "sources": {
-    "classaction.org": "https://www.classaction.org/settlements#unique-on-the-go-hertz-employee-wages",
-    "claimdepot.com": "https://www.claimdepot.com/settlements/perez-settlement"
-   },
-   "topic": "jobs",
    "states": []
   },
   {
@@ -4225,21 +4227,60 @@
    "states": []
   },
   {
-   "name": "CertainTeed Organic Shingles",
+   "name": "Meridian Security Insurance - Structural Loss Claims (Texas)",
+   "deadline": "2027-03-17",
+   "payout_text": "Varies",
+   "payout_min": null,
+   "payout_max": null,
+   "fund_size": null,
+   "proof_required": true,
+   "description": "You may be covered by this settlement if your Texas home or property was insured by Meridian Security Insurance and you made a claim for structural loss between November 15, 2020 and November 22, 2022.",
+   "category": "Insurance",
+   "official_url": "https://meridiandepreciationsettlement.com/",
+   "sources": {
+    "classaction.org": "https://www.classaction.org/settlements#meridian-security-insurance-structural-loss-claims-texas",
+    "claimdepot.com": "https://www.claimdepot.com/settlements/meridian-depreciation-settlement"
+   },
+   "topic": "insurance",
+   "states": [
+    "Texas"
+   ]
+  },
+  {
+   "name": "Toyota, Lexus - Connectors",
+   "deadline": "2028-03-28",
+   "payout_text": "Varies",
+   "payout_min": null,
+   "payout_max": null,
+   "fund_size": null,
+   "proof_required": true,
+   "description": "You may be included in this settlement if you owned, bought or leased certain Toyota or Lexus vehicles equipped with connectors that affix the hybrid system power cables to the vehicles\u2019 rear motor generators.",
+   "category": "",
+   "official_url": "https://toyotaconnectorsettlement.com/",
+   "sources": {
+    "classaction.org": "https://www.classaction.org/settlements#toyota-lexus-connectors"
+   },
+   "topic": "vehicles",
+   "states": []
+  },
+  {
+   "name": "Kaiser Permanente - Out-of-Network Claims (California)",
    "deadline": null,
    "payout_text": "Varies",
    "payout_min": null,
    "payout_max": null,
    "fund_size": null,
    "proof_required": true,
-   "description": "Class members are defined as owners of buildings with CertainTeed Organic Shingles manufactured after July 1, 1987. The settlement provides compensation for the cost of replacing the roof, dependent upon damage.",
+   "description": "You may be included in this settlement if you were a Kaiser Permanente member and paid for out-of-network mental health/substance use disorder care because you attempted but couldn\u2019t access in-network care after January 1, 2021.",
    "category": "",
-   "official_url": "http://www.certainteedshinglesettlement.com/index.cfm",
+   "official_url": "https://www.outofnetworkhealthclaims.com/home",
    "sources": {
-    "classaction.org": "https://www.classaction.org/settlements#teedsh"
+    "classaction.org": "https://www.classaction.org/settlements#kaiser-permanente-out-of-network-claims"
    },
-   "topic": "shopping",
-   "states": []
+   "topic": "other",
+   "states": [
+    "California"
+   ]
   },
   {
    "name": "NIBCO",
@@ -4307,6 +4348,23 @@
     "classaction.org": "https://www.classaction.org/settlements#my-little-steamer"
    },
    "topic": "other",
+   "states": []
+  },
+  {
+   "name": "CertainTeed Organic Shingles",
+   "deadline": null,
+   "payout_text": "Varies",
+   "payout_min": null,
+   "payout_max": null,
+   "fund_size": null,
+   "proof_required": true,
+   "description": "Class members are defined as owners of buildings with CertainTeed Organic Shingles manufactured after July 1, 1987. The settlement provides compensation for the cost of replacing the roof, dependent upon damage.",
+   "category": "",
+   "official_url": "http://www.certainteedshinglesettlement.com/index.cfm",
+   "sources": {
+    "classaction.org": "https://www.classaction.org/settlements#teedsh"
+   },
+   "topic": "shopping",
    "states": []
   },
   {
@@ -4414,25 +4472,6 @@
    },
    "topic": "vehicles",
    "states": []
-  },
-  {
-   "name": "Kaiser Permanente - Out-of-Network Claims (California)",
-   "deadline": null,
-   "payout_text": "Varies",
-   "payout_min": null,
-   "payout_max": null,
-   "fund_size": null,
-   "proof_required": true,
-   "description": "You may be included in this settlement if you were a Kaiser Permanente member and paid for out-of-network mental health/substance use disorder care because you attempted but couldn\u2019t access in-network care after January 1, 2021.",
-   "category": "",
-   "official_url": "https://www.outofnetworkhealthclaims.com/home",
-   "sources": {
-    "classaction.org": "https://www.classaction.org/settlements#kaiser-permanente-out-of-network-claims"
-   },
-   "topic": "other",
-   "states": [
-    "California"
-   ]
   }
  ]
 }
