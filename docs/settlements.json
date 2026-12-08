@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-06 19:16 UTC",
+ "generated": "2026-12-08 00:30 UTC",
  "sources": {
   "classaction.org": 181,
-  "claimdepot.com": 188,
+  "claimdepot.com": 191,
   "theclassactionlawsuit.com": 24
  },
  "settlements": [
@@ -310,6 +310,23 @@
    "states": []
   },
   {
+   "name": "Central Falls Detention Facility Class Action Settlement",
+   "deadline": "2027-02-05",
+   "payout_text": "Up to $5,080 plus credit monitoring",
+   "payout_min": 5080.0,
+   "payout_max": 5080.0,
+   "fund_size": null,
+   "proof_required": null,
+   "description": "Individuals whose private information the Central Falls Detention Facility data breach exposed may qualify to receive a cash settlement payment.",
+   "category": "Data Breach",
+   "official_url": "",
+   "sources": {
+    "claimdepot.com": "https://www.claimdepot.com/settlements/detention-facility-settlement"
+   },
+   "topic": "privacy",
+   "states": []
+  },
+  {
    "name": "The Coffee Bean & Tea Leaf - Data Breach",
    "deadline": "2027-02-10",
    "payout_text": "$25 - $5,075",
@@ -340,25 +357,6 @@
    "sources": {
     "classaction.org": "https://www.classaction.org/settlements#roseland-community-hospital-association-data-breach",
     "claimdepot.com": "https://www.claimdepot.com/settlements/roseland-data-settlement"
-   },
-   "topic": "privacy",
-   "states": []
-  },
-  {
-   "name": "Wayne Memorial Hospital - Data Breach",
-   "deadline": "2026-12-07",
-   "payout_text": "$25 - $5,000 / Up to $5,000 plus credit monitoring",
-   "payout_min": 25.0,
-   "payout_max": 5000.0,
-   "fund_size": null,
-   "proof_required": false,
-   "description": "You may be included in this settlement if your private information was potentially involved in the June 2024 Wayne Memorial Hospital data breach.",
-   "category": "Data Breach",
-   "official_url": "https://www.wmhdatasettlement.com/",
-   "sources": {
-    "classaction.org": "https://www.classaction.org/settlements#wayne-memorial-hospital-data-breach",
-    "claimdepot.com": "https://www.claimdepot.com/settlements/wmh-data-settlement",
-    "theclassactionlawsuit.com": "https://www.theclassactionlawsuit.com/settlement/wayne-memorial-hospital-data-breach-class-action-settlement"
    },
    "topic": "privacy",
    "states": []
@@ -702,12 +700,12 @@
   {
    "name": "Heritage Holdings Data Breach Class Action Settlement",
    "deadline": "2027-02-16",
-   "payout_text": "Up to $5,000, plus medical data monitoring",
+   "payout_text": "Up to $5,000 plus medical data monitoring",
    "payout_min": 5000.0,
    "payout_max": 5000.0,
    "fund_size": null,
    "proof_required": null,
-   "description": "Individuals whose sensitive information was impacted in the 2025 Heritage Holdings data breach may qualify to claim a cash payment from a settlement.",
+   "description": "Individuals whose sensitive information the 2025 Heritage Holdings data breach impacted may qualify to claim a cash payment from a class action settlement.",
    "category": "Data Breach",
    "official_url": "",
    "sources": {
@@ -875,6 +873,25 @@
    },
    "topic": "privacy",
    "states": []
+  },
+  {
+   "name": "VNA of Texas Data Breach Class Action Settlement",
+   "deadline": "2027-02-01",
+   "payout_text": "Up to $4,000 plus credit monitoring",
+   "payout_min": 4000.0,
+   "payout_max": 4000.0,
+   "fund_size": null,
+   "proof_required": null,
+   "description": "Individuals whom the VNA of Texas data breach affected may be eligible to claim up to $4,000 and credit monitoring from a class action settlement.",
+   "category": "Data Breach",
+   "official_url": "",
+   "sources": {
+    "claimdepot.com": "https://www.claimdepot.com/settlements/vna-of-texas-data-settlement"
+   },
+   "topic": "privacy",
+   "states": [
+    "Texas"
+   ]
   },
   {
    "name": "Brandt Equities - Data Breach",
@@ -2288,25 +2305,6 @@
    "states": []
   },
   {
-   "name": "USC Arcadia Hospital - Data Privacy",
-   "deadline": "2026-12-07",
-   "payout_text": "Pro rata payment and privacy monitoring",
-   "payout_min": null,
-   "payout_max": null,
-   "fund_size": null,
-   "proof_required": false,
-   "description": "You may be included in this settlement if you completed a form on the USC Arcadia Hospital website to sign up for email or event updates between February 1, 2022 and January 31, 2023.",
-   "category": "Privacy",
-   "official_url": "https://uscarcadiahospitalsettlement.com/",
-   "sources": {
-    "classaction.org": "https://www.classaction.org/settlements#usc-arcadia-hospital-data-privacy",
-    "claimdepot.com": "https://www.claimdepot.com/settlements/us-carcadia-hospital-settlement",
-    "theclassactionlawsuit.com": "https://www.theclassactionlawsuit.com/settlement/usc-arcadia-hospital-privacy-class-action-settlement"
-   },
-   "topic": "privacy",
-   "states": []
-  },
-  {
    "name": "Bank of America - Electronic Fund Transfers",
    "deadline": "2026-12-11",
    "payout_text": "Varies",
@@ -2749,40 +2747,6 @@
     "classaction.org": "https://www.classaction.org/settlements#nyc-taxi-and-limousine-commission"
    },
    "topic": "vehicles",
-   "states": []
-  },
-  {
-   "name": "Koppers Inc. $625,000 Odor Emissions Class Action Settlement",
-   "deadline": "2026-12-07",
-   "payout_text": "Pro rata payment",
-   "payout_min": null,
-   "payout_max": null,
-   "fund_size": 625000.0,
-   "proof_required": null,
-   "description": "Individuals who lived near the Koppers facility in Cicero, Illinois, between Aug. 6, 2019, and Sept. 22, 2026, may qualify to claim a class action settlement payment.",
-   "category": "Environmental",
-   "official_url": "",
-   "sources": {
-    "claimdepot.com": "https://www.claimdepot.com/settlements/koppers-facility"
-   },
-   "topic": "other",
-   "states": []
-  },
-  {
-   "name": "Pillsbury Winthrop Shaw Pittman $2.34M Data Breach Settlement",
-   "deadline": "2026-12-07",
-   "payout_text": "Varies",
-   "payout_min": null,
-   "payout_max": null,
-   "fund_size": 2340000.0,
-   "proof_required": null,
-   "description": "Individuals who received notification that the Pillsbury 2025 data breach compromised their information may qualify to claim a cash settlement payment.",
-   "category": "Data Breach",
-   "official_url": "",
-   "sources": {
-    "claimdepot.com": "https://www.claimdepot.com/settlements/pillsbury-data-settlement"
-   },
-   "topic": "privacy",
    "states": []
   },
   {
@@ -3261,7 +3225,7 @@
    "payout_max": null,
    "fund_size": null,
    "proof_required": null,
-   "description": "Florida tenants of Steelblock who lost their security deposit may be eligible to submit a claim for up to 50% back from a class action settlement.",
+   "description": "Florida Steelblock tenants who did not receive their security deposit back may be eligible to submit a claim for a cash payment from a class action settlement.",
    "category": "Housing",
    "official_url": "",
    "sources": {
@@ -3271,9 +3235,9 @@
    "states": []
   },
   {
-   "name": "Anadarko $114.5 Million Securities Class Action Settlement",
+   "name": "Biogen $18.9 Million Securities Class Action Settlement",
    "deadline": "2027-01-19",
-   "payout_text": "$0.41 per share before deductions",
+   "payout_text": "$0.41 per share before deductions / $1.36 per share before deductions",
    "payout_min": null,
    "payout_max": null,
    "fund_size": 18000000.0,
@@ -3282,7 +3246,7 @@
    "category": "Securities",
    "official_url": "",
    "sources": {
-    "claimdepot.com": "https://www.claimdepot.com/settlements/anadarko-securities-settlement"
+    "claimdepot.com": "https://www.claimdepot.com/settlements/biogen-securities-litigation"
    },
    "topic": "investing",
    "states": []
