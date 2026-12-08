@@ -1,11 +1,28 @@
 {
- "generated": "2026-12-08 00:30 UTC",
+ "generated": "2026-12-08 22:23 UTC",
  "sources": {
-  "classaction.org": 181,
+  "classaction.org": 180,
   "claimdepot.com": 191,
   "theclassactionlawsuit.com": 24
  },
  "settlements": [
+  {
+   "name": "TEC Power Grout $75 Million False Advertising Settlement",
+   "deadline": "2027-04-29",
+   "payout_text": "Up to $75,000",
+   "payout_min": 75000.0,
+   "payout_max": 75000.0,
+   "fund_size": 75000000.0,
+   "proof_required": null,
+   "description": "Individuals who own a home with TEC Power Grout installed from 2016-2026 may be eligible to submit a claim for up to $75,000 from a class action settlement.",
+   "category": "Product Liability",
+   "official_url": "",
+   "sources": {
+    "claimdepot.com": "https://www.claimdepot.com/settlements/power-grout-settlement"
+   },
+   "topic": "shopping",
+   "states": []
+  },
   {
    "name": "Aetna Life Insurance - Lumbar Artificial Disc Replacement",
    "deadline": "2026-12-09",
@@ -411,7 +428,8 @@
    "official_url": "https://benworthdatasettlement.com/",
    "sources": {
     "classaction.org": "https://www.classaction.org/settlements#benworth-capital-partners-data-breach",
-    "claimdepot.com": "https://www.claimdepot.com/settlements/benworth-data-settlement"
+    "claimdepot.com": "https://www.claimdepot.com/settlements/benworth-data-settlement",
+    "theclassactionlawsuit.com": "https://www.theclassactionlawsuit.com/settlement/benworth-data-breach-class-action-settlement"
    },
    "topic": "privacy",
    "states": []
@@ -558,24 +576,6 @@
    "states": []
   },
   {
-   "name": "The Cornwell Quality Tools Company - Data Breach",
-   "deadline": "2027-01-25",
-   "payout_text": "$50 - $5,000 / Up to $5,000 plus identity monitoring",
-   "payout_min": 50.0,
-   "payout_max": 5000.0,
-   "fund_size": null,
-   "proof_required": false,
-   "description": "If you were sent notice from The Cornwell Quality Tools Company stating that your private information was potentially impacted in the September 2025 data breach, you may be covered by this settlement.",
-   "category": "Data Breach",
-   "official_url": "https://cqtcybersettlement.com/",
-   "sources": {
-    "classaction.org": "https://www.classaction.org/settlements#the-cornwell-quality-tools-company-data-breach",
-    "claimdepot.com": "https://www.claimdepot.com/settlements/cqt-cyber-settlement"
-   },
-   "topic": "privacy",
-   "states": []
-  },
-  {
    "name": "Gateway Community Services - Data Breach",
    "deadline": "2027-01-25",
    "payout_text": "$75 - $5,000 / Up to $5,000 plus credit monitoring",
@@ -589,6 +589,24 @@
    "sources": {
     "classaction.org": "https://www.classaction.org/settlements#gateway-community-services-data-breach",
     "claimdepot.com": "https://www.claimdepot.com/settlements/gateway-data-incident-settlement"
+   },
+   "topic": "privacy",
+   "states": []
+  },
+  {
+   "name": "The Cornwell Quality Tools Company - Data Breach",
+   "deadline": "2027-01-25",
+   "payout_text": "$50 - $5,000 / Up to $5,000 plus identity monitoring",
+   "payout_min": 50.0,
+   "payout_max": 5000.0,
+   "fund_size": null,
+   "proof_required": false,
+   "description": "If you were sent notice from The Cornwell Quality Tools Company stating that your private information was potentially impacted in the September 2025 data breach, you may be covered by this settlement.",
+   "category": "Data Breach",
+   "official_url": "https://cqtcybersettlement.com/",
+   "sources": {
+    "classaction.org": "https://www.classaction.org/settlements#the-cornwell-quality-tools-company-data-breach",
+    "claimdepot.com": "https://www.claimdepot.com/settlements/cqt-cyber-settlement"
    },
    "topic": "privacy",
    "states": []
@@ -2039,6 +2057,25 @@
    "states": []
   },
   {
+   "name": "Bigelow Tea $2.5 Million New York Class Action Settlement",
+   "deadline": "2027-03-29",
+   "payout_text": "Up to $20",
+   "payout_min": 20.0,
+   "payout_max": 20.0,
+   "fund_size": 2500000.0,
+   "proof_required": null,
+   "description": "Individuals who bought select Bigelow tea products in New York from February 2020 to August 2021 may qualify to claim up to $20 from a class action settlement.",
+   "category": "False Advertising",
+   "official_url": "",
+   "sources": {
+    "claimdepot.com": "https://www.claimdepot.com/settlements/ny-tea-class-action"
+   },
+   "topic": "shopping",
+   "states": [
+    "New York"
+   ]
+  },
+  {
    "name": "Washington Nationals - Discount Tickets",
    "deadline": null,
    "payout_text": "$18+",
@@ -2411,7 +2448,8 @@
    "official_url": "https://www.krogersavingsclubsettlement.com/",
    "sources": {
     "classaction.org": "https://www.classaction.org/settlements#kroger-prescription-drug-prices",
-    "claimdepot.com": "https://www.claimdepot.com/settlements/kroger-savings-club-settlement"
+    "claimdepot.com": "https://www.claimdepot.com/settlements/kroger-savings-club-settlement",
+    "theclassactionlawsuit.com": "https://www.theclassactionlawsuit.com/settlement/kroger-savings-club-prescription-price-class-action-settlement"
    },
    "topic": "shopping",
    "states": []
@@ -2435,24 +2473,6 @@
    "states": []
   },
   {
-   "name": "HealthPort Technologies - Medical Records",
-   "deadline": "2026-12-31",
-   "payout_text": "67.5% of alleged overpayment",
-   "payout_min": null,
-   "payout_max": null,
-   "fund_size": null,
-   "proof_required": false,
-   "description": "You may be included in this settlement if you requested and paid for copies of certain medical records from HealthPort Technologies in connection with a patient's application for life and/or health insurance between December 17, 2009 and July 23, 2026.",
-   "category": "Deceptive Pricing",
-   "official_url": "https://www.healthportpitsettlementpa.com/",
-   "sources": {
-    "classaction.org": "https://www.classaction.org/settlements#healthport-technologies-medical-records",
-    "claimdepot.com": "https://www.claimdepot.com/settlements/health-port-pit-settlement-pa"
-   },
-   "topic": "shopping",
-   "states": []
-  },
-  {
    "name": "John Deere - Large Agricultural Equipment Repairs",
    "deadline": "2026-12-31",
    "payout_text": "Varies based on repair hours claimed",
@@ -2468,6 +2488,24 @@
     "claimdepot.com": "https://www.claimdepot.com/settlements/deere-repair-settlement"
    },
    "topic": "jobs",
+   "states": []
+  },
+  {
+   "name": "HealthPort Technologies - Medical Records",
+   "deadline": "2026-12-31",
+   "payout_text": "67.5% of alleged overpayment",
+   "payout_min": null,
+   "payout_max": null,
+   "fund_size": null,
+   "proof_required": false,
+   "description": "You may be included in this settlement if you requested and paid for copies of certain medical records from HealthPort Technologies in connection with a patient's application for life and/or health insurance between December 17, 2009 and July 23, 2026.",
+   "category": "Deceptive Pricing",
+   "official_url": "https://www.healthportpitsettlementpa.com/",
+   "sources": {
+    "classaction.org": "https://www.classaction.org/settlements#healthport-technologies-medical-records",
+    "claimdepot.com": "https://www.claimdepot.com/settlements/health-port-pit-settlement-pa"
+   },
+   "topic": "shopping",
    "states": []
   },
   {
@@ -3271,6 +3309,23 @@
    ]
   },
   {
+   "name": "Providence Health & Services $100M Spine Surgery Settlement",
+   "deadline": "2027-01-21",
+   "payout_text": "Varies",
+   "payout_min": null,
+   "payout_max": null,
+   "fund_size": 100000000.0,
+   "proof_required": null,
+   "description": "Individuals whom certain doctors at Providence St. Mary Medical Center performed spine surgery on between 2012 and 2018 may qualify for a settlement payment.",
+   "category": "Health",
+   "official_url": "",
+   "sources": {
+    "claimdepot.com": "https://www.claimdepot.com/settlements/providence-spine-settlement"
+   },
+   "topic": "privacy",
+   "states": []
+  },
+  {
    "name": "Consolidated Edison Co. of New York $615,000 Settlement",
    "deadline": "2027-01-25",
    "payout_text": "Varies based on workweeks",
@@ -3323,6 +3378,23 @@
     "claimdepot.com": "https://www.claimdepot.com/settlements/realpage-rental-settlement"
    },
    "topic": "shopping",
+   "states": []
+  },
+  {
+   "name": "Denny\u2019s $440,000 Unpaid Wages Class Action Settlement",
+   "deadline": "2027-01-31",
+   "payout_text": "Varies",
+   "payout_min": null,
+   "payout_max": null,
+   "fund_size": 440000.0,
+   "proof_required": null,
+   "description": "Individuals who worked at a New York Denny\u2019s between January 2019 and April 2026 may be eligible to claim a cash payment from a class action settlement.",
+   "category": "Labor",
+   "official_url": "",
+   "sources": {
+    "claimdepot.com": "https://www.claimdepot.com/settlements/ny-dennys-settlement"
+   },
+   "topic": "jobs",
    "states": []
   },
   {
@@ -3551,18 +3623,18 @@
    "states": []
   },
   {
-   "name": "Domestic Flight Antitrust",
+   "name": "FirstCash - Military Lending Act",
    "deadline": null,
    "payout_text": "Varies",
    "payout_min": null,
    "payout_max": null,
    "fund_size": null,
    "proof_required": null,
-   "description": "This settlement covers those who bought domestic airline tickets from Delta, Southwest, United, Continental, or US Airways between July 1, 2011 and December 2017 and between July 1, 2011 and June 14, 2018 from American Airlines.",
+   "description": "You may be able to claim a piece of this settlement if you took out a pawn loan with FirstCash between October 3, 2016 and six months after July 11, 2025.",
    "category": "",
-   "official_url": "https://domesticairclass.com/",
+   "official_url": "https://www.firstcashsettlement.com/",
    "sources": {
-    "classaction.org": "https://www.classaction.org/settlements#domestic-flight-antitrust"
+    "classaction.org": "https://www.classaction.org/settlements#firstcash-military-lending-act"
    },
    "topic": "shopping",
    "states": []
@@ -3585,18 +3657,18 @@
    "states": []
   },
   {
-   "name": "FirstCash - Military Lending Act",
+   "name": "Domestic Flight Antitrust",
    "deadline": null,
    "payout_text": "Varies",
    "payout_min": null,
    "payout_max": null,
    "fund_size": null,
    "proof_required": null,
-   "description": "You may be able to claim a piece of this settlement if you took out a pawn loan with FirstCash between October 3, 2016 and six months after July 11, 2025.",
+   "description": "This settlement covers those who bought domestic airline tickets from Delta, Southwest, United, Continental, or US Airways between July 1, 2011 and December 2017 and between July 1, 2011 and June 14, 2018 from American Airlines.",
    "category": "",
-   "official_url": "https://www.firstcashsettlement.com/",
+   "official_url": "https://domesticairclass.com/",
    "sources": {
-    "classaction.org": "https://www.classaction.org/settlements#firstcash-military-lending-act"
+    "classaction.org": "https://www.classaction.org/settlements#domestic-flight-antitrust"
    },
    "topic": "shopping",
    "states": []
@@ -3863,6 +3935,23 @@
    "states": []
   },
   {
+   "name": "RealPage - Rent Price-Fixing",
+   "deadline": "2027-01-29",
+   "payout_text": "Varies",
+   "payout_min": null,
+   "payout_max": null,
+   "fund_size": null,
+   "proof_required": true,
+   "description": "This settlement covers those who paid rent on a lease for at least one multifamily property subject to a license for certain RealPage software between October 18, 2018 and November 21, 2025.",
+   "category": "",
+   "official_url": "https://www.realpagerentalsettlement.com/",
+   "sources": {
+    "classaction.org": "https://www.classaction.org/settlements#realpage-rent-price-fixing"
+   },
+   "topic": "shopping",
+   "states": []
+  },
+  {
    "name": "Allstate Insurance - Structural Damage (Arizona)",
    "deadline": "2027-01-29",
    "payout_text": "Varies",
@@ -3881,23 +3970,6 @@
    "states": [
     "Arizona"
    ]
-  },
-  {
-   "name": "RealPage - Rent Price-Fixing",
-   "deadline": "2027-01-29",
-   "payout_text": "Varies",
-   "payout_min": null,
-   "payout_max": null,
-   "fund_size": null,
-   "proof_required": true,
-   "description": "This settlement covers those who paid rent on a lease for at least one multifamily property subject to a license for certain RealPage software between October 18, 2018 and November 21, 2025.",
-   "category": "",
-   "official_url": "https://www.realpagerentalsettlement.com/",
-   "sources": {
-    "classaction.org": "https://www.classaction.org/settlements#realpage-rent-price-fixing"
-   },
-   "topic": "shopping",
-   "states": []
   },
   {
    "name": "Progressive Direct - Total Loss Payments (Colorado)",
@@ -4010,6 +4082,23 @@
    ]
   },
   {
+   "name": "CertainTeed Organic Shingles",
+   "deadline": null,
+   "payout_text": "Varies",
+   "payout_min": null,
+   "payout_max": null,
+   "fund_size": null,
+   "proof_required": true,
+   "description": "Class members are defined as owners of buildings with CertainTeed Organic Shingles manufactured after July 1, 1987. The settlement provides compensation for the cost of replacing the roof, dependent upon damage.",
+   "category": "",
+   "official_url": "http://www.certainteedshinglesettlement.com/index.cfm",
+   "sources": {
+    "classaction.org": "https://www.classaction.org/settlements#teedsh"
+   },
+   "topic": "shopping",
+   "states": []
+  },
+  {
    "name": "NIBCO",
    "deadline": null,
    "payout_text": "Varies",
@@ -4075,23 +4164,6 @@
     "classaction.org": "https://www.classaction.org/settlements#my-little-steamer"
    },
    "topic": "other",
-   "states": []
-  },
-  {
-   "name": "CertainTeed Organic Shingles",
-   "deadline": null,
-   "payout_text": "Varies",
-   "payout_min": null,
-   "payout_max": null,
-   "fund_size": null,
-   "proof_required": true,
-   "description": "Class members are defined as owners of buildings with CertainTeed Organic Shingles manufactured after July 1, 1987. The settlement provides compensation for the cost of replacing the roof, dependent upon damage.",
-   "category": "",
-   "official_url": "http://www.certainteedshinglesettlement.com/index.cfm",
-   "sources": {
-    "classaction.org": "https://www.classaction.org/settlements#teedsh"
-   },
-   "topic": "shopping",
    "states": []
   },
   {
