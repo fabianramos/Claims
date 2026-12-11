@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-10 01:30 UTC",
+ "generated": "2026-12-11 04:24 UTC",
  "sources": {
   "classaction.org": 174,
-  "claimdepot.com": 188,
+  "claimdepot.com": 189,
   "theclassactionlawsuit.com": 24
  },
  "settlements": [
@@ -198,25 +198,6 @@
    "sources": {
     "classaction.org": "https://www.classaction.org/settlements#electronics-for-imaging-data-breach",
     "claimdepot.com": "https://www.claimdepot.com/settlements/efi-data-settlement"
-   },
-   "topic": "privacy",
-   "states": []
-  },
-  {
-   "name": "McLean Mortgage Corporation - Data Breach",
-   "deadline": "2026-12-10",
-   "payout_text": "$45 - $4,000 / Up to $5,100",
-   "payout_min": 45.0,
-   "payout_max": 5100.0,
-   "fund_size": null,
-   "proof_required": false,
-   "description": "If your private information was compromised in the October 2024 McLean Mortgage Corporation data breach, you may be able to claim a piece of this settlement.",
-   "category": "Data Breach",
-   "official_url": "https://mcleandatasettlement.com/",
-   "sources": {
-    "classaction.org": "https://www.classaction.org/settlements#mclean-mortgage-corporation-data-breach",
-    "claimdepot.com": "https://www.claimdepot.com/settlements/mclean-data-settlement",
-    "theclassactionlawsuit.com": "https://www.theclassactionlawsuit.com/settlement/mclean-mortgage-data-breach-class-action-settlement"
    },
    "topic": "privacy",
    "states": []
@@ -1266,7 +1247,7 @@
   {
    "name": "Bigfork Valley Hospital - Data Breach",
    "deadline": "2027-02-01",
-   "payout_text": "Up to $2,500 / Up to $2,500, plus credit monitoring",
+   "payout_text": "Up to $2,500 / Up to $2,500 plus credit monitoring",
    "payout_min": 2500.0,
    "payout_max": 2500.0,
    "fund_size": null,
@@ -2400,6 +2381,23 @@
    "states": []
   },
   {
+   "name": "Innovative Renal Care Data Breach",
+   "deadline": "2026-12-21",
+   "payout_text": "",
+   "payout_min": null,
+   "payout_max": null,
+   "fund_size": null,
+   "proof_required": false,
+   "description": "Had data in the Innovative Renal Care breach of February and March 2024",
+   "category": "",
+   "official_url": "",
+   "sources": {
+    "theclassactionlawsuit.com": "https://www.theclassactionlawsuit.com/settlement/innovative-renal-care-data-breach-class-action-settlement"
+   },
+   "topic": "privacy",
+   "states": []
+  },
+  {
    "name": "GoodRx - Data Privacy",
    "deadline": "2026-12-29",
    "payout_text": "Pro rata payment",
@@ -2773,23 +2771,6 @@
    "states": []
   },
   {
-   "name": "Kornit Digital $19.5M Securities Class Action Settlement",
-   "deadline": "2026-12-10",
-   "payout_text": "$0.40 per share (estimated)",
-   "payout_min": null,
-   "payout_max": null,
-   "fund_size": 19500000.0,
-   "proof_required": null,
-   "description": "Investors who bought Kornit Digital ordinary shares between Feb. 17, 2021, and July 5, 2022, may be eligible for a cash payment from a $19.5 million settlement.",
-   "category": "Securities",
-   "official_url": "",
-   "sources": {
-    "claimdepot.com": "https://www.claimdepot.com/settlements/kornit-securities-litigation"
-   },
-   "topic": "investing",
-   "states": []
-  },
-  {
    "name": "Bank of America $2M Denied Debit Card Claims Settlement",
    "deadline": "2026-12-11",
    "payout_text": "Pro rata payment",
@@ -2927,6 +2908,23 @@
    "states": []
   },
   {
+   "name": "ECSI Data Breach",
+   "deadline": "2026-12-21",
+   "payout_text": "",
+   "payout_min": null,
+   "payout_max": null,
+   "fund_size": null,
+   "proof_required": null,
+   "description": "Had data in the ECSI cyberattack between October 29, 2023 and February 12, 2024",
+   "category": "",
+   "official_url": "",
+   "sources": {
+    "theclassactionlawsuit.com": "https://www.theclassactionlawsuit.com/settlement/ecsi-data-breach-class-action-settlement"
+   },
+   "topic": "privacy",
+   "states": []
+  },
+  {
    "name": "Brighthouse Life Insurance Company",
    "deadline": "2026-12-23",
    "payout_text": "Varies",
@@ -2976,6 +2974,25 @@
    },
    "topic": "privacy",
    "states": []
+  },
+  {
+   "name": "Mariner Finance Tennessee Loan Add-On Settlement",
+   "deadline": "2026-12-30",
+   "payout_text": "Cash payment and/or debt cancellation",
+   "payout_min": null,
+   "payout_max": null,
+   "fund_size": null,
+   "proof_required": null,
+   "description": "Consumers who had a Mariner Finance loan in Tennessee with five or more add-ons from 2018-2022 may be eligible to claim a cash payment from a settlement.",
+   "category": "Deceptive Pricing",
+   "official_url": "",
+   "sources": {
+    "claimdepot.com": "https://www.claimdepot.com/settlements/tennessee-mariner-restitution"
+   },
+   "topic": "shopping",
+   "states": [
+    "Tennessee"
+   ]
   },
   {
    "name": "Western Union $586 Million Consumer Fraud Remission",
@@ -3349,6 +3366,23 @@
    ]
   },
   {
+   "name": "Disa Global Solutions $5 Million Class Action Settlement",
+   "deadline": "2027-01-25",
+   "payout_text": "Varies plus credit monitoring",
+   "payout_min": null,
+   "payout_max": null,
+   "fund_size": 5000000.0,
+   "proof_required": null,
+   "description": "Individuals whose personal information the Disa data breach impacted may qualify for a cash payment plus credit monitoring from a class action settlement.",
+   "category": "Data Breach",
+   "official_url": "",
+   "sources": {
+    "claimdepot.com": "https://www.claimdepot.com/settlements/disa-settlement"
+   },
+   "topic": "privacy",
+   "states": []
+  },
+  {
    "name": "DoorDash Delivery Workers (NYC)",
    "deadline": "2027-01-27",
    "payout_text": "Varies",
@@ -3419,6 +3453,23 @@
    "states": [
     "Colorado"
    ]
+  },
+  {
+   "name": "Designed Receivable Solutions $1.2M Data Breach Settlement",
+   "deadline": "2027-02-08",
+   "payout_text": "Varied cash payment plus credit monitoring",
+   "payout_min": null,
+   "payout_max": null,
+   "fund_size": 1200000.0,
+   "proof_required": null,
+   "description": "Individuals whose personal information the DRSI data incident exposed may qualify to claim a cash payment and/or credit monitoring from a settlement.",
+   "category": "Data Breach",
+   "official_url": "",
+   "sources": {
+    "claimdepot.com": "https://www.claimdepot.com/settlements/designed-receivable-settlement"
+   },
+   "topic": "privacy",
+   "states": []
   },
   {
    "name": "SportsEdTV $500,000 Privacy Class Action Settlement",
@@ -3576,14 +3627,31 @@
    "states": []
   },
   {
-   "name": "Honda & Acura Defective Fuel Pump Class Action Settlement",
+   "name": "MindGeek $120M Child Sex Abuse Class Action Settlement",
+   "deadline": "2027-04-05",
+   "payout_text": "Pro rata payment",
+   "payout_min": null,
+   "payout_max": null,
+   "fund_size": 120000000.0,
+   "proof_required": null,
+   "description": "Individuals who were underage in a sexually explicit video or image on a MindGeek website may qualify to claim a cash payment from a class action settlement.",
+   "category": "Civil rights",
+   "official_url": "",
+   "sources": {
+    "claimdepot.com": "https://www.claimdepot.com/settlements/mind-geek-class-action-litigation"
+   },
+   "topic": "other",
+   "states": []
+  },
+  {
+   "name": "Honda and Acura Defective Fuel Pump Class Action Settlement",
    "deadline": "2027-05-19",
-   "payout_text": "Varies: reimbursement for repair, towing, and rental costs",
+   "payout_text": "Reimbursement for repair, towing and rental costs",
    "payout_min": null,
    "payout_max": null,
    "fund_size": null,
    "proof_required": null,
-   "description": "Individuals who owned or leased certain Honda or Acura vehicles, may be eligible to submit a claim for a cash payment from a class action settlement.",
+   "description": "Individuals who owned or leased certain Honda or Acura vehicles may be eligible to submit a claim for a cash payment from a class action settlement.",
    "category": "Automotive",
    "official_url": "",
    "sources": {
