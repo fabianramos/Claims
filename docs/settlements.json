@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-11 04:24 UTC",
+ "generated": "2026-12-12 04:11 UTC",
  "sources": {
   "classaction.org": 174,
-  "claimdepot.com": 189,
+  "claimdepot.com": 177,
   "theclassactionlawsuit.com": 24
  },
  "settlements": [
@@ -651,6 +651,23 @@
    "states": []
   },
   {
+   "name": "Millcreek Pediatrics Data Breach Class Action Settlement",
+   "deadline": "2027-02-08",
+   "payout_text": "Up to $5,000 plus credit monitoring",
+   "payout_min": 5000.0,
+   "payout_max": 5000.0,
+   "fund_size": null,
+   "proof_required": null,
+   "description": "Patients who received notice that the Millcreek Pediatrics 2025 data breach compromised their private information may qualify to claim a settlement payment.",
+   "category": "Data Breach",
+   "official_url": "",
+   "sources": {
+    "claimdepot.com": "https://www.claimdepot.com/settlements/millcreek-data-settlement"
+   },
+   "topic": "privacy",
+   "states": []
+  },
+  {
    "name": "Covenant Health $2M Data Breach Class Action Settlement",
    "deadline": "2027-02-11",
    "payout_text": "Up to $5,000 plus credit monitoring",
@@ -1025,6 +1042,23 @@
    "states": []
   },
   {
+   "name": "Mosquito Squad $765,000 TCPA Class Action Settlement",
+   "deadline": "2027-01-27",
+   "payout_text": "$300-$3,000 (estimated)",
+   "payout_min": 300.0,
+   "payout_max": 3000.0,
+   "fund_size": 765000.0,
+   "proof_required": null,
+   "description": "Individuals who received a prerecorded call from Mosquito Squad between April 1, 2019, and Nov. 5, 2026, may qualify to claim up to $3,000 from a settlement.",
+   "category": "Text Messages",
+   "official_url": "",
+   "sources": {
+    "claimdepot.com": "https://www.claimdepot.com/settlements/mosquito-squad-tcpa-settlement"
+   },
+   "topic": "shopping",
+   "states": []
+  },
+  {
    "name": "Packer Station Service Facility - Biometric Privacy (Illinois)",
    "deadline": "2026-12-21",
    "payout_text": "$950 - $2,800",
@@ -1370,6 +1404,23 @@
    "states": []
   },
   {
+   "name": "Baltimore Medical System Data Breach Class Action Settlement",
+   "deadline": "2027-02-11",
+   "payout_text": "Up to $2,000",
+   "payout_min": 2000.0,
+   "payout_max": 2000.0,
+   "fund_size": null,
+   "proof_required": null,
+   "description": "Individuals who received notification that the Baltimore Medical System data breach impacted them may qualify to claim up to $2,000 from a settlement.",
+   "category": "Data Breach",
+   "official_url": "",
+   "sources": {
+    "claimdepot.com": "https://www.claimdepot.com/settlements/bms-data-incident-settlement"
+   },
+   "topic": "privacy",
+   "states": []
+  },
+  {
    "name": "USA Waste of California $1 Million Class Action Settlement",
    "deadline": "2027-01-26",
    "payout_text": "$500-$1,750 (estimated)",
@@ -1502,23 +1553,6 @@
    "states": [
     "Illinois"
    ]
-  },
-  {
-   "name": "The Money Source Inc. $1.5M TCPA Class Action Settlement",
-   "deadline": null,
-   "payout_text": "Up to $286 per call (estimated)",
-   "payout_min": 286.0,
-   "payout_max": 286.0,
-   "fund_size": 1500000.0,
-   "proof_required": null,
-   "description": "Individuals who received prerecorded calls from The Money Source after asking it to stop may qualify to get up to $286 per call from a class action settlement.",
-   "category": "Text Messages",
-   "official_url": "",
-   "sources": {
-    "claimdepot.com": "https://www.claimdepot.com/settlements/money-source-tcpa-class-action"
-   },
-   "topic": "shopping",
-   "states": []
   },
   {
    "name": "Equifax - Credit Report",
@@ -1731,7 +1765,8 @@
    "official_url": "https://www.smartphoneaisettlement.com/",
    "sources": {
     "classaction.org": "https://www.classaction.org/settlements#iphone-siri-apple-intelligence",
-    "claimdepot.com": "https://www.claimdepot.com/settlements/smartphone-ai-settlement"
+    "claimdepot.com": "https://www.claimdepot.com/settlements/smartphone-ai-settlement",
+    "theclassactionlawsuit.com": "https://www.theclassactionlawsuit.com/settlement/apple-iphone-siri-ai-class-action-settlement"
    },
    "topic": "shopping",
    "states": []
@@ -1756,6 +1791,23 @@
    "states": [
     "Massachusetts"
    ]
+  },
+  {
+   "name": "Tofurky $4.6M False Advertising Class Action Settlement",
+   "deadline": "2027-03-12",
+   "payout_text": "Up to $65",
+   "payout_min": 65.0,
+   "payout_max": 65.0,
+   "fund_size": 4600000.0,
+   "proof_required": null,
+   "description": "Individuals who bought Tofurky products with certain protein claims between 2020 and 2026 may qualify to claim up to $65 from a class action settlement.",
+   "category": "False Advertising",
+   "official_url": "",
+   "sources": {
+    "claimdepot.com": "https://www.claimdepot.com/settlements/turtle-island-foods-settlement"
+   },
+   "topic": "shopping",
+   "states": []
   },
   {
    "name": "Earn Company - Fees",
@@ -1885,23 +1937,21 @@
    ]
   },
   {
-   "name": "Cambly $393,000 California Tutor Misclassification Settlement",
-   "deadline": null,
-   "payout_text": "$25 and up",
-   "payout_min": 25.0,
-   "payout_max": 25.0,
-   "fund_size": 393000.0,
+   "name": "North Memorial Healthcare Pixel Tracking Settlement",
+   "deadline": "2027-02-10",
+   "payout_text": "$21 plus privacy monitoring",
+   "payout_min": 21.0,
+   "payout_max": 21.0,
+   "fund_size": null,
    "proof_required": null,
-   "description": "Individuals who tutored for Cambly in California between November 2020 and May 2022 may be eligible to claim a cash payment from a class action settlement.",
-   "category": "Labor",
+   "description": "Individuals who logged into their North Memorial MyChart account between 2017 and 2026 may be eligible to claim a cash payment from a class action settlement.",
+   "category": "Privacy",
    "official_url": "",
    "sources": {
-    "claimdepot.com": "https://www.claimdepot.com/settlements/cambly-settlement-administration"
+    "claimdepot.com": "https://www.claimdepot.com/settlements/north-memorial-settlement"
    },
-   "topic": "jobs",
-   "states": [
-    "California"
-   ]
+   "topic": "privacy",
+   "states": []
   },
   {
    "name": "Prime Healthcare - Data Privacy",
@@ -1992,27 +2042,6 @@
    },
    "topic": "shopping",
    "states": []
-  },
-  {
-   "name": "Quadrant Technologies - Job Postings (Washington)",
-   "deadline": "2026-12-11",
-   "payout_text": "$17.93 (estimated)",
-   "payout_min": 17.93,
-   "payout_max": 17.93,
-   "fund_size": 900000.0,
-   "proof_required": false,
-   "description": "You may be included in this settlement if you applied for a job opening with Quadrant Technologies in Washington between January 1, 2023 and July 26, 2025.",
-   "category": "Labor",
-   "official_url": "https://epoasettlementqtl.com/",
-   "sources": {
-    "classaction.org": "https://www.classaction.org/settlements#groundlight-job-postings-washington",
-    "claimdepot.com": "https://www.claimdepot.com/settlements/epoa-settlement-qtl",
-    "theclassactionlawsuit.com": "https://www.theclassactionlawsuit.com/settlement/quadrant-technologies-pay-transparency-class-action-settlement"
-   },
-   "topic": "jobs",
-   "states": [
-    "Washington"
-   ]
   },
   {
    "name": "Tenet Healthcare - Data Privacy",
@@ -2251,6 +2280,23 @@
    ]
   },
   {
+   "name": "United Natural Foods $39M Securities Class Action Settlement",
+   "deadline": "2027-03-16",
+   "payout_text": "$1.88 per security (before deductions)",
+   "payout_min": 1.88,
+   "payout_max": 1.88,
+   "fund_size": 39000000.0,
+   "proof_required": null,
+   "description": "Investors who bought UNFI stock or options between Dec. 8, 2021, and Sept. 25, 2023, may be eligible to claim a cash payment from a class action settlement.",
+   "category": "Securities",
+   "official_url": "",
+   "sources": {
+    "claimdepot.com": "https://www.claimdepot.com/settlements/unfi-securities-settlement"
+   },
+   "topic": "investing",
+   "states": []
+  },
+  {
    "name": "Napco $20 Million Securities Class Action Settlement",
    "deadline": "2026-12-28",
    "payout_text": "$0.11 per security (estimated) / $1.23 per share before deductions",
@@ -2265,24 +2311,6 @@
     "claimdepot.com": "https://www.claimdepot.com/settlements/napco-securities-settlement"
    },
    "topic": "investing",
-   "states": []
-  },
-  {
-   "name": "Bank of America - Electronic Fund Transfers",
-   "deadline": "2026-12-11",
-   "payout_text": "Varies",
-   "payout_min": null,
-   "payout_max": null,
-   "fund_size": null,
-   "proof_required": false,
-   "description": "You may be included in this settlement if you submitted a dispute to Bank of America of an unauthorized electronic fund transfer related to an ATM or debit card transaction and Bank of America denied that claim between May 6, 2023 and July 14, 2026.",
-   "category": "",
-   "official_url": "https://www.eftabankingsettlement.com/",
-   "sources": {
-    "classaction.org": "https://www.classaction.org/settlements#bank-of-america-electronic-fund-transfers",
-    "theclassactionlawsuit.com": "https://www.theclassactionlawsuit.com/settlement/bank-of-america-unauthorized-transaction-class-action-settlement"
-   },
-   "topic": "shopping",
    "states": []
   },
   {
@@ -2326,17 +2354,16 @@
   {
    "name": "Service Spot - Parking Reservation Fees (California)",
    "deadline": "2026-12-17",
-   "payout_text": "Pro rata payment based on reservation fees paid",
+   "payout_text": "Varies",
    "payout_min": null,
    "payout_max": null,
-   "fund_size": 500000.0,
+   "fund_size": null,
    "proof_required": false,
    "description": "If you made a booking on ParkOn.com or CheapAirportParking.org between July 1, 2024 and June 9, 2025 and paid a mandatory reservation fee as a California resident, you may be included in this settlement.",
-   "category": "Deceptive Pricing",
+   "category": "",
    "official_url": "https://servicespotsettlement.com/",
    "sources": {
     "classaction.org": "https://www.classaction.org/settlements#service-spot-parking-reservation-fees",
-    "claimdepot.com": "https://www.claimdepot.com/settlements/service-spot-settlement",
     "theclassactionlawsuit.com": "https://www.theclassactionlawsuit.com/settlement/service-spot-class-action-settlement"
    },
    "topic": "shopping",
@@ -2771,23 +2798,6 @@
    "states": []
   },
   {
-   "name": "Bank of America $2M Denied Debit Card Claims Settlement",
-   "deadline": "2026-12-11",
-   "payout_text": "Pro rata payment",
-   "payout_min": null,
-   "payout_max": null,
-   "fund_size": 2000000.0,
-   "proof_required": null,
-   "description": "Individuals who had a denied unauthorized debit card or ATM claim with Bank of America may be eligible for a cash payment from a class action settlement.",
-   "category": "Banking",
-   "official_url": "",
-   "sources": {
-    "claimdepot.com": "https://www.claimdepot.com/settlements/efta-banking-settlement"
-   },
-   "topic": "shopping",
-   "states": []
-  },
-  {
    "name": "Florence Bank - Overdraft Fees",
    "deadline": "2026-12-12",
    "payout_text": "Varies",
@@ -2993,23 +3003,6 @@
    "states": [
     "Tennessee"
    ]
-  },
-  {
-   "name": "Western Union $586 Million Consumer Fraud Remission",
-   "deadline": "2026-12-31",
-   "payout_text": "Up to the amount lost in eligible Western Union transfers",
-   "payout_min": null,
-   "payout_max": null,
-   "fund_size": 586000000.0,
-   "proof_required": null,
-   "description": "People who sent money through Western Union and lost funds to fraud between 2004 and 2020 may be eligible to claim a remission payment.",
-   "category": "Consumer Protection",
-   "official_url": "",
-   "sources": {
-    "claimdepot.com": "https://www.claimdepot.com/settlements/western-union-remission-phase-3"
-   },
-   "topic": "shopping",
-   "states": []
   },
   {
    "name": "TCI of Alabama $2.6 Million Sex Discrimination Settlement",
@@ -3294,9 +3287,9 @@
    "states": []
   },
   {
-   "name": "Biogen $18.9 Million Securities Class Action Settlement",
+   "name": "Anadarko $114.5 Million Securities Class Action Settlement",
    "deadline": "2027-01-19",
-   "payout_text": "$0.41 per share before deductions / $1.36 per share before deductions",
+   "payout_text": "$0.41 per share before deductions",
    "payout_min": null,
    "payout_max": null,
    "fund_size": 18000000.0,
@@ -3305,7 +3298,7 @@
    "category": "Securities",
    "official_url": "",
    "sources": {
-    "claimdepot.com": "https://www.claimdepot.com/settlements/biogen-securities-litigation"
+    "claimdepot.com": "https://www.claimdepot.com/settlements/anadarko-securities-settlement"
    },
    "topic": "investing",
    "states": []
@@ -3402,23 +3395,6 @@
    ]
   },
   {
-   "name": "RealPage $359.93M Renters Antitrust Class Action Settlement",
-   "deadline": "2027-01-29",
-   "payout_text": "Pro rata share",
-   "payout_min": null,
-   "payout_max": null,
-   "fund_size": 359930000.0,
-   "proof_required": null,
-   "description": "Individuals who paid rent at a multifamily property using RealPage\u2019s RMS between 2018 and 2025 may qualify to claim a payment from a class action settlement.",
-   "category": "Antitrust",
-   "official_url": "",
-   "sources": {
-    "claimdepot.com": "https://www.claimdepot.com/settlements/realpage-rental-settlement"
-   },
-   "topic": "shopping",
-   "states": []
-  },
-  {
    "name": "Denny\u2019s $440,000 Unpaid Wages Class Action Settlement",
    "deadline": "2027-01-31",
    "payout_text": "Varies",
@@ -3467,23 +3443,6 @@
    "official_url": "",
    "sources": {
     "claimdepot.com": "https://www.claimdepot.com/settlements/designed-receivable-settlement"
-   },
-   "topic": "privacy",
-   "states": []
-  },
-  {
-   "name": "SportsEdTV $500,000 Privacy Class Action Settlement",
-   "deadline": "2027-02-08",
-   "payout_text": "Pro rata payment",
-   "payout_min": null,
-   "payout_max": null,
-   "fund_size": 500000.0,
-   "proof_required": null,
-   "description": "SportsEdTV subscribers who watched videos between May 9, 2023, and May 16, 2025, may be eligible to claim a cash payment from a class action settlement.",
-   "category": "Privacy",
-   "official_url": "",
-   "sources": {
-    "claimdepot.com": "https://www.claimdepot.com/settlements/sports-ed-tv-settlement"
    },
    "topic": "privacy",
    "states": []
@@ -3607,23 +3566,6 @@
     "claimdepot.com": "https://www.claimdepot.com/settlements/ag-generic-drugs-claims"
    },
    "topic": "shopping",
-   "states": []
-  },
-  {
-   "name": "JBS USA Food $200.2M Beef and Pork Worker Wage Settlement",
-   "deadline": "2027-03-26",
-   "payout_text": "Varies",
-   "payout_min": null,
-   "payout_max": null,
-   "fund_size": 200200000.0,
-   "proof_required": null,
-   "description": "Employees who worked at a beef or pork processing plant between 2000 and 2024 may be eligible to claim a cash payment from a class action settlement.",
-   "category": "Labor",
-   "official_url": "",
-   "sources": {
-    "claimdepot.com": "https://www.claimdepot.com/settlements/beef-pork-wages"
-   },
-   "topic": "jobs",
    "states": []
   },
   {
@@ -3813,142 +3755,6 @@
     "claimdepot.com": "https://www.claimdepot.com/settlements/drata-settlement"
    },
    "topic": "jobs",
-   "states": []
-  },
-  {
-   "name": "California Gambling Control Commission $43.3M Fees Settlement",
-   "deadline": null,
-   "payout_text": "Pro rata share",
-   "payout_min": null,
-   "payout_max": null,
-   "fund_size": 43300000.0,
-   "proof_required": null,
-   "description": "California cardroom or proposition player providers that paid regulatory fees may be eligible to claim a cash payment from a class action settlement.",
-   "category": "Deceptive Pricing",
-   "official_url": "",
-   "sources": {
-    "claimdepot.com": "https://www.claimdepot.com/settlements/gambling-fee-settlement"
-   },
-   "topic": "shopping",
-   "states": []
-  },
-  {
-   "name": "Drexel University $2.2M COVID Tuition Class Action Settlement",
-   "deadline": null,
-   "payout_text": "Pro rata payment",
-   "payout_min": null,
-   "payout_max": null,
-   "fund_size": 2200000.0,
-   "proof_required": null,
-   "description": "Students who paid tuition or fees for Drexel's spring 2020 term may be eligible to claim a cash payment from a class action settlement.",
-   "category": "COVID",
-   "official_url": "",
-   "sources": {
-    "claimdepot.com": "https://www.claimdepot.com/settlements/drexel-covid-settlement"
-   },
-   "topic": "shopping",
-   "states": []
-  },
-  {
-   "name": "Rolling Stone Lifetime Subscription Class Action Settlement",
-   "deadline": null,
-   "payout_text": "Print delivery for lifetime and/or two years RollingStone.com access",
-   "payout_min": null,
-   "payout_max": null,
-   "fund_size": null,
-   "proof_required": null,
-   "description": "Individuals who purchased a Rolling Stone magazine lifetime subscription may be eligible to claim print delivery or digital access from a settlement.",
-   "category": "Consumer Protection",
-   "official_url": "",
-   "sources": {
-    "claimdepot.com": "https://www.claimdepot.com/settlements/rs-subscriber-settlement"
-   },
-   "topic": "shopping",
-   "states": []
-  },
-  {
-   "name": "Walmart,Telecheck Hidden Fees Class Action Settlement",
-   "deadline": null,
-   "payout_text": "Injunctive relief only",
-   "payout_min": null,
-   "payout_max": null,
-   "fund_size": null,
-   "proof_required": null,
-   "description": "Shoppers who wrote a check at any U.S. Walmart store may benefit from a class action settlement that changes check-processing disclosures nationwide.",
-   "category": "Consumer Protection",
-   "official_url": "",
-   "sources": {
-    "claimdepot.com": "https://www.claimdepot.com/settlements/check-policy-settlement"
-   },
-   "topic": "shopping",
-   "states": []
-  },
-  {
-   "name": "Interactive Brokers $5M Securities Class Action Settlement",
-   "deadline": null,
-   "payout_text": "Varies",
-   "payout_min": null,
-   "payout_max": null,
-   "fund_size": 5000000.0,
-   "proof_required": null,
-   "description": "Customers who had a margin account with Interactive Brokers liquidated by automated software may be eligible to claim cash from a class action settlement.",
-   "category": "Securities",
-   "official_url": "",
-   "sources": {
-    "claimdepot.com": "https://www.claimdepot.com/settlements/interactive-brokers-settlement"
-   },
-   "topic": "investing",
-   "states": []
-  },
-  {
-   "name": "Walgreens Employee Paycheck $2.5M Class Action Settlement",
-   "deadline": null,
-   "payout_text": "Varies",
-   "payout_min": null,
-   "payout_max": null,
-   "fund_size": 2500000.0,
-   "proof_required": null,
-   "description": "Walgreens employees terminated between April 6, 2018, and April 6, 2021, may be eligible to receive a cash payment from a class action settlement.",
-   "category": "Labor",
-   "official_url": "",
-   "sources": {
-    "claimdepot.com": "https://www.claimdepot.com/settlements/walgreen-pharmacy-services-settlement"
-   },
-   "topic": "jobs",
-   "states": []
-  },
-  {
-   "name": "Farmers Insurance $10 Million Labor Class Action Settlement",
-   "deadline": null,
-   "payout_text": "Varies",
-   "payout_min": null,
-   "payout_max": null,
-   "fund_size": 10000000.0,
-   "proof_required": null,
-   "description": "Employees who worked as a Farmers agent outside California between March 9, 2020, and Sept. 30, 2025,  may qualify to receive a class action settlement payment.",
-   "category": "Labor",
-   "official_url": "",
-   "sources": {
-    "claimdepot.com": "https://www.claimdepot.com/settlements/ruffulo-farmers"
-   },
-   "topic": "jobs",
-   "states": []
-  },
-  {
-   "name": "Limestone Bank $1.1M Fee Class Action Settlement",
-   "deadline": null,
-   "payout_text": "Pro rata payment",
-   "payout_min": null,
-   "payout_max": null,
-   "fund_size": 1100000.0,
-   "proof_required": null,
-   "description": "Consumers whom Limestone Bank charged certain fees between 2013 and 2023 may qualify to claim a cash payment or debt forgiveness from a class action settlement.",
-   "category": "Banking",
-   "official_url": "",
-   "sources": {
-    "claimdepot.com": "https://www.claimdepot.com/settlements/cooper-overdraft-settlement"
-   },
-   "topic": "shopping",
    "states": []
   },
   {
