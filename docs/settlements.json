@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-12 04:11 UTC",
+ "generated": "2026-12-13 02:52 UTC",
  "sources": {
   "classaction.org": 174,
-  "claimdepot.com": 177,
+  "claimdepot.com": 176,
   "theclassactionlawsuit.com": 24
  },
  "settlements": [
@@ -1110,7 +1110,8 @@
    "official_url": "https://nevrocorpdataincidentsettlement.com/",
    "sources": {
     "classaction.org": "https://www.classaction.org/settlements#nevro-corp-data-breach",
-    "claimdepot.com": "https://www.claimdepot.com/settlements/nevro-corp-data-incident-settlement"
+    "claimdepot.com": "https://www.claimdepot.com/settlements/nevro-corp-data-incident-settlement",
+    "theclassactionlawsuit.com": "https://www.theclassactionlawsuit.com/settlement/nevro-data-incident-class-action-settlement"
    },
    "topic": "privacy",
    "states": []
@@ -2795,23 +2796,6 @@
     "classaction.org": "https://www.classaction.org/settlements#nyc-taxi-and-limousine-commission"
    },
    "topic": "vehicles",
-   "states": []
-  },
-  {
-   "name": "Florence Bank - Overdraft Fees",
-   "deadline": "2026-12-12",
-   "payout_text": "Varies",
-   "payout_min": null,
-   "payout_max": null,
-   "fund_size": null,
-   "proof_required": null,
-   "description": "You may be included in this settlement if you paid overdraft fees charged by Florence Bank on certain transactions between April 12, 2018 and February 12, 2024.",
-   "category": "",
-   "official_url": "https://sullivanfeessettlement.com/",
-   "sources": {
-    "classaction.org": "https://www.classaction.org/settlements#florence-bank-overdraft-fees"
-   },
-   "topic": "shopping",
    "states": []
   },
   {
