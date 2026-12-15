@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-14 02:28 UTC",
+ "generated": "2026-12-15 08:39 UTC",
  "sources": {
   "classaction.org": 174,
-  "claimdepot.com": 176,
+  "claimdepot.com": 179,
   "theclassactionlawsuit.com": 24
  },
  "settlements": [
@@ -90,7 +90,8 @@
    "official_url": "https://ffcudatasettlement.com/",
    "sources": {
     "classaction.org": "https://www.classaction.org/settlements#fairmont-federal-credit-union-data-breach",
-    "claimdepot.com": "https://www.claimdepot.com/settlements/ffcu-data-settlement"
+    "claimdepot.com": "https://www.claimdepot.com/settlements/ffcu-data-settlement",
+    "theclassactionlawsuit.com": "https://www.theclassactionlawsuit.com/settlement/fairmont-federal-credit-union-data-breach-class-action-settlement"
    },
    "topic": "privacy",
    "states": []
@@ -269,7 +270,8 @@
    "official_url": "https://trcdatasettlement.com/",
    "sources": {
     "classaction.org": "https://www.classaction.org/settlements#trc-staffing-services-data-breach",
-    "claimdepot.com": "https://www.claimdepot.com/settlements/trc-data-settlement"
+    "claimdepot.com": "https://www.claimdepot.com/settlements/trc-data-settlement",
+    "theclassactionlawsuit.com": "https://www.theclassactionlawsuit.com/settlement/trc-staffing-data-breach-class-action-settlement"
    },
    "topic": "privacy",
    "states": []
@@ -378,7 +380,7 @@
    "sources": {
     "classaction.org": "https://www.classaction.org/settlements#clay-county-public-health-center-data-privacy",
     "claimdepot.com": "https://www.claimdepot.com/settlements/etairos-health-settlement",
-    "theclassactionlawsuit.com": "https://www.theclassactionlawsuit.com/settlement/etairos-health-data-breach-class-action-settlement"
+    "theclassactionlawsuit.com": "https://www.theclassactionlawsuit.com/settlement/jefferson-blount-st-clair-data-breach-class-action-settlement"
    },
    "topic": "privacy",
    "states": []
@@ -917,36 +919,18 @@
    "states": []
   },
   {
-   "name": "United Food and Commercial Workers Union - Data Breach",
-   "deadline": "2026-12-14",
-   "payout_text": "$50 - $3,075",
-   "payout_min": 50.0,
-   "payout_max": 3075.0,
+   "name": "CNHI Data Breach Class Action Settlement",
+   "deadline": "2027-02-15",
+   "payout_text": "Up to $3,500 plus a California resident payment and credit monitoring",
+   "payout_min": 3500.0,
+   "payout_max": 3500.0,
    "fund_size": null,
-   "proof_required": false,
-   "description": "You may be able to claim a piece of this settlement if your private information was potentially involved in the December 2024 United Food and Commercial Workers Union Local No. 7 data breach.",
-   "category": "",
-   "official_url": "https://www.ufcw7datasettlement.com/",
-   "sources": {
-    "classaction.org": "https://www.classaction.org/settlements#united-food-and-commercial-workers-union-data-breach"
-   },
-   "topic": "privacy",
-   "states": []
-  },
-  {
-   "name": "UFCW Local 7 Data Breach",
-   "deadline": "2026-12-14",
-   "payout_text": "Up to $3,075 plus credit monitoring",
-   "payout_min": 3075.0,
-   "payout_max": 3075.0,
-   "fund_size": 345000.0,
    "proof_required": null,
-   "description": "Individuals whose private information the UFCW Local 7 data breach impacted may be eligible to claim up to $3,075 from a class action settlement.",
+   "description": "Individuals whom the CNHI data incident affected may be eligible to claim a cash payment and credit monitoring from a class action settlement.",
    "category": "Data Breach",
    "official_url": "",
    "sources": {
-    "claimdepot.com": "https://www.claimdepot.com/settlements/ufcw-7-data-settlement",
-    "theclassactionlawsuit.com": "https://www.theclassactionlawsuit.com/settlement/ufcw-local-7-data-breach-class-action-settlement"
+    "claimdepot.com": "https://www.claimdepot.com/settlements/cnhi-settlement"
    },
    "topic": "privacy",
    "states": []
@@ -964,7 +948,8 @@
    "official_url": "https://www.antigodatabreachsettlement.com/",
    "sources": {
     "classaction.org": "https://www.classaction.org/settlements#antigo-construction-data-breach",
-    "claimdepot.com": "https://www.claimdepot.com/settlements/antigo-data-breach-settlement"
+    "claimdepot.com": "https://www.claimdepot.com/settlements/antigo-data-breach-settlement",
+    "theclassactionlawsuit.com": "https://www.theclassactionlawsuit.com/settlement/antigo-construction-data-breach-class-action-settlement"
    },
    "topic": "privacy",
    "states": []
@@ -1460,6 +1445,25 @@
    ]
   },
   {
+   "name": "Ceva Contract Logistics $414,000 Job Posting Settlement",
+   "deadline": null,
+   "payout_text": "$1,174.13",
+   "payout_min": 1174.13,
+   "payout_max": 1174.13,
+   "fund_size": 414000.0,
+   "proof_required": null,
+   "description": "Individuals who applied for a Ceva Logistics job in Washington state between January 2023 and November 2026 may qualify to claim about $1,174 from a settlement.",
+   "category": "Labor",
+   "official_url": "",
+   "sources": {
+    "claimdepot.com": "https://www.claimdepot.com/settlements/epoa-settlement-cclui"
+   },
+   "topic": "jobs",
+   "states": [
+    "Washington"
+   ]
+  },
+  {
    "name": "Trane Technologies - Job Postings (Washington)",
    "deadline": "2027-01-05",
    "payout_text": "$1,173.55 (estimated)",
@@ -1512,26 +1516,6 @@
     "claimdepot.com": "https://www.claimdepot.com/settlements/settlement-sphi-wa"
    },
    "topic": "jobs",
-   "states": [
-    "Washington"
-   ]
-  },
-  {
-   "name": "State Farm UMPD Diminished Value",
-   "deadline": "2026-12-14",
-   "payout_text": "Estimated average $625 per claim; varies by repair cost",
-   "payout_min": 625.0,
-   "payout_max": 625.0,
-   "fund_size": 8800000.0,
-   "proof_required": null,
-   "description": "Individuals who had State Farm UMPD coverage in Washington and received a payment for auto damage may qualify to claim a cash payment from a settlement.",
-   "category": "Text Messages",
-   "official_url": "",
-   "sources": {
-    "claimdepot.com": "https://www.claimdepot.com/settlements/washington-umpd-settlement",
-    "theclassactionlawsuit.com": "https://www.theclassactionlawsuit.com/settlement/state-farm-washington-umpd-class-action-settlement"
-   },
-   "topic": "shopping",
    "states": [
     "Washington"
    ]
@@ -1627,23 +1611,6 @@
     "claimdepot.com": "https://www.claimdepot.com/settlements/connect-america-tcpa-settlement"
    },
    "topic": "shopping",
-   "states": []
-  },
-  {
-   "name": "Zumba Fitness - Data Privacy",
-   "deadline": "2026-12-14",
-   "payout_text": "$229.33",
-   "payout_min": 229.33,
-   "payout_max": 229.33,
-   "fund_size": null,
-   "proof_required": null,
-   "description": "You may be included in this settlement if you bought the ZB1 OD version from the Zumba website between October 22, 2022 and October 22, 2024.",
-   "category": "",
-   "official_url": "https://zumbavppasettlement.com/",
-   "sources": {
-    "classaction.org": "https://www.classaction.org/settlements#zumba-fitness-data-privacy"
-   },
-   "topic": "privacy",
    "states": []
   },
   {
@@ -2315,25 +2282,6 @@
    "states": []
   },
   {
-   "name": "Thinkware Systems - Dashcams",
-   "deadline": "2026-12-14",
-   "payout_text": "Pro rata payment",
-   "payout_min": null,
-   "payout_max": null,
-   "fund_size": 850000.0,
-   "proof_required": false,
-   "description": "You may be included in this settlement if you bought certain Thinkware Dashcams between January 25, 2019 and August 31, 2024.",
-   "category": "False Advertising",
-   "official_url": "https://www.twcamerasettlement.com/",
-   "sources": {
-    "classaction.org": "https://www.classaction.org/settlements#thinkware-systems-dashcams",
-    "claimdepot.com": "https://www.claimdepot.com/settlements/tw-camera-settlement",
-    "theclassactionlawsuit.com": "https://www.theclassactionlawsuit.com/settlement/thinkware-dash-cam-night-vision-class-action-settlement"
-   },
-   "topic": "shopping",
-   "states": []
-  },
-  {
    "name": "Simplilearn - Data Privacy",
    "deadline": "2026-12-15",
    "payout_text": "Pro rata payment",
@@ -2799,40 +2747,6 @@
    "states": []
   },
   {
-   "name": "Fordham University $2.5M COVID Class Action Settlement",
-   "deadline": "2026-12-14",
-   "payout_text": "Varies based on tuition and fees paid",
-   "payout_min": null,
-   "payout_max": null,
-   "fund_size": 2500000.0,
-   "proof_required": null,
-   "description": "Students enrolled in classes at Fordham University in spring 2020 who paid tuition or fees may be eligible to receive a class action settlement payment.",
-   "category": "COVID",
-   "official_url": "",
-   "sources": {
-    "claimdepot.com": "https://www.claimdepot.com/settlements/fordham-refund-lawsuit"
-   },
-   "topic": "vehicles",
-   "states": []
-  },
-  {
-   "name": "Webtoon $10 Million Securities Class Action Settlement",
-   "deadline": "2026-12-14",
-   "payout_text": "Approximately $0.45 per share (before deductions)",
-   "payout_min": null,
-   "payout_max": null,
-   "fund_size": 10000000.0,
-   "proof_required": null,
-   "description": "Investors who bought Webtoon stock in the June 2024 IPO or soon after may be eligible to claim a cash payment from a class action settlement.",
-   "category": "Securities",
-   "official_url": "",
-   "sources": {
-    "claimdepot.com": "https://www.claimdepot.com/settlements/webtoon-securities-settlement"
-   },
-   "topic": "investing",
-   "states": []
-  },
-  {
    "name": "Caliber Holdings - Retirement Plans",
    "deadline": "2026-12-15",
    "payout_text": "Varies",
@@ -2914,6 +2828,23 @@
    "official_url": "",
    "sources": {
     "theclassactionlawsuit.com": "https://www.theclassactionlawsuit.com/settlement/ecsi-data-breach-class-action-settlement"
+   },
+   "topic": "privacy",
+   "states": []
+  },
+  {
+   "name": "EFI Data Breach",
+   "deadline": "2026-12-22",
+   "payout_text": "",
+   "payout_min": null,
+   "payout_max": null,
+   "fund_size": null,
+   "proof_required": null,
+   "description": "Had personal information in the Electronics for Imaging cyberattack of September 2024",
+   "category": "",
+   "official_url": "",
+   "sources": {
+    "theclassactionlawsuit.com": "https://www.theclassactionlawsuit.com/settlement/efi-data-breach-class-action-settlement"
    },
    "topic": "privacy",
    "states": []
@@ -3396,6 +3327,23 @@
    "states": []
   },
   {
+   "name": "Montana Resources $2.73M Water Contamination Settlement",
+   "deadline": "2027-02-01",
+   "payout_text": "Varies",
+   "payout_min": null,
+   "payout_max": null,
+   "fund_size": 2730000.0,
+   "proof_required": null,
+   "description": "Individuals who lived, worked or owned property in the Butte-Silver Bow water advisory area in August 2025 may qualify for a class action settlement payment.",
+   "category": "Environmental",
+   "official_url": "",
+   "sources": {
+    "claimdepot.com": "https://www.claimdepot.com/settlements/butte-water-settlement"
+   },
+   "topic": "other",
+   "states": []
+  },
+  {
    "name": "Progressive Auto Insurance $15.24M Class Action Settlement",
    "deadline": "2027-02-05",
    "payout_text": "Varies",
@@ -3739,25 +3687,6 @@
     "claimdepot.com": "https://www.claimdepot.com/settlements/drata-settlement"
    },
    "topic": "jobs",
-   "states": []
-  },
-  {
-   "name": "Charleston Area Medical Center - Hernia Surgery",
-   "deadline": "2026-12-14",
-   "payout_text": "Varies",
-   "payout_min": null,
-   "payout_max": null,
-   "fund_size": null,
-   "proof_required": true,
-   "description": "You may be covered by this settlement if you received a hernia repair procedure while undergoing bariatric surgery from either Dr. Robert B. Shin or Dr. Samuel Rossi at Charleston Area Medical Center\u2019s facilities between April 5, 2015 and April 4, 2025.",
-   "category": "Health",
-   "official_url": "https://camcbariatricsettlement.com/",
-   "sources": {
-    "classaction.org": "https://www.classaction.org/settlements#charleston-area-medical-center-hernia-surgery",
-    "claimdepot.com": "https://www.claimdepot.com/settlements/camc-bariatric-settlement",
-    "theclassactionlawsuit.com": "https://www.theclassactionlawsuit.com/settlement/camc-hiatal-hernia-surgery-class-action-settlement"
-   },
-   "topic": "privacy",
    "states": []
   },
   {
