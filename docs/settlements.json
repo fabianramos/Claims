@@ -1,9 +1,9 @@
 {
- "generated": "2026-12-16 05:02 UTC",
+ "generated": "2026-12-16 20:16 UTC",
  "sources": {
   "classaction.org": 175,
   "claimdepot.com": 176,
-  "theclassactionlawsuit.com": 24
+  "theclassactionlawsuit.com": 0
  },
  "settlements": [
   {
@@ -79,6 +79,23 @@
    "states": []
   },
   {
+   "name": "Methodist Home Care Data Breach Class Action Settlement",
+   "deadline": "2027-02-02",
+   "payout_text": "Up to $8,500 plus credit monitoring",
+   "payout_min": 8500.0,
+   "payout_max": 8500.0,
+   "fund_size": null,
+   "proof_required": null,
+   "description": "Individuals whose private information the 2024 or 2025 Methodist Home Care data incidents exposed may qualify to claim a cash payment from a settlement.",
+   "category": "Data Breach",
+   "official_url": "",
+   "sources": {
+    "claimdepot.com": "https://www.claimdepot.com/settlements/methodist-data-settlement"
+   },
+   "topic": "privacy",
+   "states": []
+  },
+  {
    "name": "Fairmont Federal Credit Union - Data Breach",
    "deadline": "2026-12-24",
    "payout_text": "$150 - $7,640 / Up to $7,640 plus credit monitoring",
@@ -91,8 +108,7 @@
    "official_url": "https://ffcudatasettlement.com/",
    "sources": {
     "classaction.org": "https://www.classaction.org/settlements#fairmont-federal-credit-union-data-breach",
-    "claimdepot.com": "https://www.claimdepot.com/settlements/ffcu-data-settlement",
-    "theclassactionlawsuit.com": "https://www.theclassactionlawsuit.com/settlement/fairmont-federal-credit-union-data-breach-class-action-settlement"
+    "claimdepot.com": "https://www.claimdepot.com/settlements/ffcu-data-settlement"
    },
    "topic": "privacy",
    "states": []
@@ -235,8 +251,7 @@
    "official_url": "https://cbizdatabreachsettlement.com/",
    "sources": {
     "classaction.org": "https://www.classaction.org/settlements#cbiz-data-breach",
-    "claimdepot.com": "https://www.claimdepot.com/settlements/cbiz-data-breach-settlement",
-    "theclassactionlawsuit.com": "https://www.theclassactionlawsuit.com/settlement/cbiz-data-breach-class-action-settlement"
+    "claimdepot.com": "https://www.claimdepot.com/settlements/cbiz-data-breach-settlement"
    },
    "topic": "privacy",
    "states": []
@@ -272,8 +287,7 @@
    "official_url": "https://trcdatasettlement.com/",
    "sources": {
     "classaction.org": "https://www.classaction.org/settlements#trc-staffing-services-data-breach",
-    "claimdepot.com": "https://www.claimdepot.com/settlements/trc-data-settlement",
-    "theclassactionlawsuit.com": "https://www.theclassactionlawsuit.com/settlement/trc-staffing-data-breach-class-action-settlement"
+    "claimdepot.com": "https://www.claimdepot.com/settlements/trc-data-settlement"
    },
    "topic": "privacy",
    "states": []
@@ -363,8 +377,7 @@
    "official_url": "https://www.jbssettlement.com/",
    "sources": {
     "classaction.org": "https://www.classaction.org/settlements#clay-county-public-health-center-data-privacy",
-    "claimdepot.com": "https://www.claimdepot.com/settlements/etairos-health-settlement",
-    "theclassactionlawsuit.com": "https://www.theclassactionlawsuit.com/settlement/jefferson-blount-st-clair-data-breach-class-action-settlement"
+    "claimdepot.com": "https://www.claimdepot.com/settlements/etairos-health-settlement"
    },
    "topic": "privacy",
    "states": []
@@ -417,8 +430,7 @@
    "official_url": "https://benworthdatasettlement.com/",
    "sources": {
     "classaction.org": "https://www.classaction.org/settlements#benworth-capital-partners-data-breach",
-    "claimdepot.com": "https://www.claimdepot.com/settlements/benworth-data-settlement",
-    "theclassactionlawsuit.com": "https://www.theclassactionlawsuit.com/settlement/benworth-data-breach-class-action-settlement"
+    "claimdepot.com": "https://www.claimdepot.com/settlements/benworth-data-settlement"
    },
    "topic": "privacy",
    "states": []
@@ -863,8 +875,7 @@
    "official_url": "https://brandtequitiessettlement.com/",
    "sources": {
     "classaction.org": "https://www.classaction.org/settlements#brandt-equities-data-breach",
-    "claimdepot.com": "https://www.claimdepot.com/settlements/brandt-equities-settlement",
-    "theclassactionlawsuit.com": "https://www.theclassactionlawsuit.com/settlement/brandt-equities-data-breach-class-action-settlement"
+    "claimdepot.com": "https://www.claimdepot.com/settlements/brandt-equities-settlement"
    },
    "topic": "privacy",
    "states": []
@@ -952,8 +963,7 @@
    "official_url": "https://www.antigodatabreachsettlement.com/",
    "sources": {
     "classaction.org": "https://www.classaction.org/settlements#antigo-construction-data-breach",
-    "claimdepot.com": "https://www.claimdepot.com/settlements/antigo-data-breach-settlement",
-    "theclassactionlawsuit.com": "https://www.theclassactionlawsuit.com/settlement/antigo-construction-data-breach-class-action-settlement"
+    "claimdepot.com": "https://www.claimdepot.com/settlements/antigo-data-breach-settlement"
    },
    "topic": "privacy",
    "states": []
@@ -1068,7 +1078,7 @@
    ]
   },
   {
-   "name": "Asure Timeclock Biometric Privacy",
+   "name": "Asure Timeclock $644,105 BIPA Class Action Settlement",
    "deadline": "2026-12-21",
    "payout_text": "$950-$2,800 (estimated)",
    "payout_min": 950.0,
@@ -1079,8 +1089,7 @@
    "category": "BIPA",
    "official_url": "",
    "sources": {
-    "claimdepot.com": "https://www.claimdepot.com/settlements/asure-bipa-settlement",
-    "theclassactionlawsuit.com": "https://www.theclassactionlawsuit.com/settlement/asure-software-biometric-privacy-class-action-settlement"
+    "claimdepot.com": "https://www.claimdepot.com/settlements/asure-bipa-settlement"
    },
    "topic": "privacy",
    "states": [
@@ -1100,8 +1109,7 @@
    "official_url": "https://nevrocorpdataincidentsettlement.com/",
    "sources": {
     "classaction.org": "https://www.classaction.org/settlements#nevro-corp-data-breach",
-    "claimdepot.com": "https://www.claimdepot.com/settlements/nevro-corp-data-incident-settlement",
-    "theclassactionlawsuit.com": "https://www.theclassactionlawsuit.com/settlement/nevro-data-incident-class-action-settlement"
+    "claimdepot.com": "https://www.claimdepot.com/settlements/nevro-corp-data-incident-settlement"
    },
    "topic": "privacy",
    "states": []
@@ -1154,8 +1162,7 @@
    "category": "",
    "official_url": "https://bnhdatasettlement.com/",
    "sources": {
-    "classaction.org": "https://www.classaction.org/settlements#brockton-neighborhood-health-center-data-breach",
-    "theclassactionlawsuit.com": "https://www.theclassactionlawsuit.com/settlement/brockton-neighborhood-health-center-data-breach-class-action-settlement"
+    "classaction.org": "https://www.classaction.org/settlements#brockton-neighborhood-health-center-data-breach"
    },
    "topic": "privacy",
    "states": []
@@ -1173,8 +1180,7 @@
    "official_url": "https://www.hospitalespanolauxiliosettlement.com/",
    "sources": {
     "classaction.org": "https://www.classaction.org/settlements#hospital-espanol-auxilio-mutuo-de-puerto-rico",
-    "claimdepot.com": "https://www.claimdepot.com/settlements/hospital-espanola-auxilio-settlement",
-    "theclassactionlawsuit.com": "https://www.theclassactionlawsuit.com/settlement/auxilio-mutuo-data-breach-class-action-settlement"
+    "claimdepot.com": "https://www.claimdepot.com/settlements/hospital-espanola-auxilio-settlement"
    },
    "topic": "privacy",
    "states": []
@@ -1497,8 +1503,7 @@
    "official_url": "https://epoasettlementvwhi.com/",
    "sources": {
     "classaction.org": "https://www.classaction.org/settlements#the-shade-store-job-postings-washington",
-    "claimdepot.com": "https://www.claimdepot.com/settlements/epoa-settlement-tssl",
-    "theclassactionlawsuit.com": "https://www.theclassactionlawsuit.com/settlement/shade-store-pay-range-class-action-settlement"
+    "claimdepot.com": "https://www.claimdepot.com/settlements/epoa-settlement-tssl"
    },
    "topic": "jobs",
    "states": [
@@ -1563,6 +1568,25 @@
    "states": []
   },
   {
+   "name": "Gloria's Restaurant $6M Server Wage Class Action Settlement",
+   "deadline": "2027-02-05",
+   "payout_text": "At least $1,000",
+   "payout_min": 1000.0,
+   "payout_max": 1000.0,
+   "fund_size": 6000000.0,
+   "proof_required": null,
+   "description": "Gloria's Restaurant servers who worked in Texas between 2020 and 2023 may be eligible to claim at least $1,000 from a class action settlement.",
+   "category": "Labor",
+   "official_url": "",
+   "sources": {
+    "claimdepot.com": "https://www.claimdepot.com/settlements/glorias-flsa-settlement"
+   },
+   "topic": "jobs",
+   "states": [
+    "Texas"
+   ]
+  },
+  {
    "name": "Swire Coca-Cola $2 Million Labor Class Action Settlement",
    "deadline": null,
    "payout_text": "$672.54 (estimated)",
@@ -1598,6 +1622,25 @@
    "topic": "privacy",
    "states": [
     "Illinois"
+   ]
+  },
+  {
+   "name": "Genesys Cloud Services $2.5M Privacy Class Action Settlement",
+   "deadline": "2027-01-29",
+   "payout_text": "$390 (estimated)",
+   "payout_min": 390.0,
+   "payout_max": 390.0,
+   "fund_size": 2500000.0,
+   "proof_required": null,
+   "description": "Individuals who contacted the National Domestic Violence Hotline while living in California may qualify to claim a cash payment from a class action settlement.",
+   "category": "Privacy",
+   "official_url": "",
+   "sources": {
+    "claimdepot.com": "https://www.claimdepot.com/settlements/ab-privacy-settlement"
+   },
+   "topic": "privacy",
+   "states": [
+    "California"
    ]
   },
   {
@@ -1651,8 +1694,7 @@
    "official_url": "https://cdstcpasettlement.com/",
    "sources": {
     "classaction.org": "https://www.classaction.org/settlements#connectamerica-unwanted-calls",
-    "claimdepot.com": "https://www.claimdepot.com/settlements/cds-tcpa-settlement",
-    "theclassactionlawsuit.com": "https://www.theclassactionlawsuit.com/settlement/connectamerica-com-prerecorded-call-class-action-settlement"
+    "claimdepot.com": "https://www.claimdepot.com/settlements/cds-tcpa-settlement"
    },
    "topic": "shopping",
    "states": []
@@ -1777,8 +1819,7 @@
    "official_url": "https://www.smartphoneaisettlement.com/",
    "sources": {
     "classaction.org": "https://www.classaction.org/settlements#iphone-siri-apple-intelligence",
-    "claimdepot.com": "https://www.claimdepot.com/settlements/smartphone-ai-settlement",
-    "theclassactionlawsuit.com": "https://www.theclassactionlawsuit.com/settlement/apple-iphone-siri-ai-class-action-settlement"
+    "claimdepot.com": "https://www.claimdepot.com/settlements/smartphone-ai-settlement"
    },
    "topic": "shopping",
    "states": []
@@ -1796,8 +1837,7 @@
    "official_url": "https://www.tcssettlement.com/",
    "sources": {
     "classaction.org": "https://www.classaction.org/settlements#the-container-store-massachusetts",
-    "claimdepot.com": "https://www.claimdepot.com/settlements/tcs-settlement",
-    "theclassactionlawsuit.com": "https://www.theclassactionlawsuit.com/settlement/container-store-kiosk-class-action-settlement"
+    "claimdepot.com": "https://www.claimdepot.com/settlements/tcs-settlement"
    },
    "topic": "other",
    "states": [
@@ -1833,8 +1873,7 @@
    "category": "",
    "official_url": "https://www.creditexterminatorsclassaction.com/",
    "sources": {
-    "classaction.org": "https://www.classaction.org/settlements#earn-company-fees",
-    "theclassactionlawsuit.com": "https://www.theclassactionlawsuit.com/settlement/howard-and-company-data-incident-class-action-settlement"
+    "classaction.org": "https://www.classaction.org/settlements#earn-company-fees"
    },
    "topic": "shopping",
    "states": []
@@ -2339,8 +2378,7 @@
    "category": "",
    "official_url": "https://servicespotsettlement.com/",
    "sources": {
-    "classaction.org": "https://www.classaction.org/settlements#service-spot-parking-reservation-fees",
-    "theclassactionlawsuit.com": "https://www.theclassactionlawsuit.com/settlement/service-spot-class-action-settlement"
+    "classaction.org": "https://www.classaction.org/settlements#service-spot-parking-reservation-fees"
    },
    "topic": "shopping",
    "states": [
@@ -2377,27 +2415,9 @@
    "official_url": "https://www.krogersavingsclubsettlement.com/",
    "sources": {
     "classaction.org": "https://www.classaction.org/settlements#kroger-prescription-drug-prices",
-    "claimdepot.com": "https://www.claimdepot.com/settlements/kroger-savings-club-settlement",
-    "theclassactionlawsuit.com": "https://www.theclassactionlawsuit.com/settlement/kroger-savings-club-prescription-price-class-action-settlement"
+    "claimdepot.com": "https://www.claimdepot.com/settlements/kroger-savings-club-settlement"
    },
    "topic": "shopping",
-   "states": []
-  },
-  {
-   "name": "Innovative Renal Care Data Breach",
-   "deadline": "2026-12-21",
-   "payout_text": "",
-   "payout_min": null,
-   "payout_max": null,
-   "fund_size": null,
-   "proof_required": false,
-   "description": "Had data in the Innovative Renal Care breach of February and March 2024",
-   "category": "",
-   "official_url": "",
-   "sources": {
-    "theclassactionlawsuit.com": "https://www.theclassactionlawsuit.com/settlement/innovative-renal-care-data-breach-class-action-settlement"
-   },
-   "topic": "privacy",
    "states": []
   },
   {
@@ -2793,24 +2813,7 @@
    "states": []
   },
   {
-   "name": "Ardent Kronos Outage Wages",
-   "deadline": "2026-12-18",
-   "payout_text": "Varies",
-   "payout_min": null,
-   "payout_max": null,
-   "fund_size": null,
-   "proof_required": null,
-   "description": "Worked a non-exempt Ardent job tracked in Kronos Private Cloud, or that would have been, Dec. 11, 2021 to Feb. 17, 2022",
-   "category": "",
-   "official_url": "",
-   "sources": {
-    "theclassactionlawsuit.com": "https://www.theclassactionlawsuit.com/settlement/ardent-kronos-wage-class-action-settlement"
-   },
-   "topic": "jobs",
-   "states": []
-  },
-  {
-   "name": "Telmate Data Breach",
+   "name": "Telmate $4.23 Million Data Breach Class Action Settlement",
    "deadline": "2026-12-21",
    "payout_text": "Varies",
    "payout_min": null,
@@ -2821,42 +2824,7 @@
    "category": "Data Breach",
    "official_url": "",
    "sources": {
-    "claimdepot.com": "https://www.claimdepot.com/settlements/telmate-data-breach-settlement",
-    "theclassactionlawsuit.com": "https://www.theclassactionlawsuit.com/settlement/telmate-data-breach-class-action-settlement"
-   },
-   "topic": "privacy",
-   "states": []
-  },
-  {
-   "name": "ECSI Data Breach",
-   "deadline": "2026-12-21",
-   "payout_text": "",
-   "payout_min": null,
-   "payout_max": null,
-   "fund_size": null,
-   "proof_required": null,
-   "description": "Had data in the ECSI cyberattack between October 29, 2023 and February 12, 2024",
-   "category": "",
-   "official_url": "",
-   "sources": {
-    "theclassactionlawsuit.com": "https://www.theclassactionlawsuit.com/settlement/ecsi-data-breach-class-action-settlement"
-   },
-   "topic": "privacy",
-   "states": []
-  },
-  {
-   "name": "EFI Data Breach",
-   "deadline": "2026-12-22",
-   "payout_text": "",
-   "payout_min": null,
-   "payout_max": null,
-   "fund_size": null,
-   "proof_required": null,
-   "description": "Had personal information in the Electronics for Imaging cyberattack of September 2024",
-   "category": "",
-   "official_url": "",
-   "sources": {
-    "theclassactionlawsuit.com": "https://www.theclassactionlawsuit.com/settlement/efi-data-breach-class-action-settlement"
+    "claimdepot.com": "https://www.claimdepot.com/settlements/telmate-data-breach-settlement"
    },
    "topic": "privacy",
    "states": []
