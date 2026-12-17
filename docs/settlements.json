@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-16 20:16 UTC",
+ "generated": "2026-12-17 17:13 UTC",
  "sources": {
   "classaction.org": 175,
-  "claimdepot.com": 176,
+  "claimdepot.com": 178,
   "theclassactionlawsuit.com": 0
  },
  "settlements": [
@@ -295,8 +295,8 @@
   {
    "name": "Central Falls Detention Facility Corporation - Data Breach",
    "deadline": "2027-02-05",
-   "payout_text": "Up to $5,000 / Up to $5,080 plus credit monitoring",
-   "payout_min": 5000.0,
+   "payout_text": "$20 - $5,000 / Up to $5,080 plus credit monitoring",
+   "payout_min": 20.0,
    "payout_max": 5080.0,
    "fund_size": null,
    "proof_required": false,
@@ -1030,7 +1030,7 @@
    "payout_max": 3000.0,
    "fund_size": 765000.0,
    "proof_required": false,
-   "description": "If you received a prerecorded voice message from Mosquito Squad of Fairfield and Westchester County on either your cell phone or residential landline between April 1, 2019 and November 5, 2026.",
+   "description": "If you received a prerecorded voicemail regarding Mosquito Squad\u2019s services on either your cellular phone or residential landline from April 1, 2019 to November 5, 2026, you may be covered by this settlement.",
    "category": "Text Messages",
    "official_url": "https://mosquitosquadtcpasettlement.com/",
    "sources": {
@@ -1097,6 +1097,24 @@
    ]
   },
   {
+   "name": "Designed Receivable Solutions - Data Breach",
+   "deadline": "2027-02-08",
+   "payout_text": "$50 - $2,700 / Varied cash payment plus credit monitoring",
+   "payout_min": 50.0,
+   "payout_max": 2700.0,
+   "fund_size": 1200000.0,
+   "proof_required": false,
+   "description": "You may be included in this settlement if your personal information was potentially accessible in the January 2024 Designed Receivable Solutions data breach.",
+   "category": "Data Breach",
+   "official_url": "https://designedreceivablesettlement.com/",
+   "sources": {
+    "classaction.org": "https://www.classaction.org/settlements#designed-receivable-solutions-data-breach",
+    "claimdepot.com": "https://www.claimdepot.com/settlements/designed-receivable-settlement"
+   },
+   "topic": "privacy",
+   "states": []
+  },
+  {
    "name": "Nevro Corp - Data Breach",
    "deadline": "2026-12-22",
    "payout_text": "$35 - $2,560 / Up to $2,560 plus credit monitoring",
@@ -1146,23 +1164,6 @@
    "sources": {
     "classaction.org": "https://www.classaction.org/settlements#davita-data-breach",
     "claimdepot.com": "https://www.claimdepot.com/settlements/dva-cyber-attack-settlement"
-   },
-   "topic": "privacy",
-   "states": []
-  },
-  {
-   "name": "Brockton Neighborhood Health Center - Data Breach",
-   "deadline": "2026-12-16",
-   "payout_text": "$50 - $2,500",
-   "payout_min": 50.0,
-   "payout_max": 2500.0,
-   "fund_size": null,
-   "proof_required": false,
-   "description": "You may be included in this settlement if your personal information was impacted by the November 2024 Brockton Neighborhood Health Center data breach.",
-   "category": "",
-   "official_url": "https://bnhdatasettlement.com/",
-   "sources": {
-    "classaction.org": "https://www.classaction.org/settlements#brockton-neighborhood-health-center-data-breach"
    },
    "topic": "privacy",
    "states": []
@@ -1242,12 +1243,12 @@
   {
    "name": "DISA Global Solutions - Data Breach",
    "deadline": "2027-01-25",
-   "payout_text": "Up to $2,500 / Varies plus credit monitoring",
+   "payout_text": "Up to $2,500+ / Varies plus credit monitoring",
    "payout_min": 2500.0,
    "payout_max": 2500.0,
    "fund_size": 5000000.0,
    "proof_required": false,
-   "description": "This settlement covers those who were impacted by the data breach that affected DISA Global Solutions between February 9, 2024 and April 22, 2024.",
+   "description": "This settlement covers those who were potentially impacted by the data breach that affected DISA Global Solutions between February 9, 2024 and April 22, 2024.",
    "category": "Data Breach",
    "official_url": "https://www.disasettlement.com/",
    "sources": {
@@ -1307,24 +1308,6 @@
    "sources": {
     "classaction.org": "https://www.classaction.org/settlements#bigfork-valley-hospital-data-breach",
     "claimdepot.com": "https://www.claimdepot.com/settlements/big-fork-valley-data-settlement"
-   },
-   "topic": "privacy",
-   "states": []
-  },
-  {
-   "name": "Designed Receivable Solutions - Data Breach",
-   "deadline": "2027-02-08",
-   "payout_text": "$50 - $2,500 / Varied cash payment plus credit monitoring",
-   "payout_min": 50.0,
-   "payout_max": 2500.0,
-   "fund_size": 1200000.0,
-   "proof_required": false,
-   "description": "You may be included in this settlement if your personal information was potentially accessible in the January 2024 Designed Receivable Solutions data breach.",
-   "category": "Data Breach",
-   "official_url": "https://designedreceivablesettlement.com/",
-   "sources": {
-    "classaction.org": "https://www.classaction.org/settlements#designed-receivable-solutions-data-breach",
-    "claimdepot.com": "https://www.claimdepot.com/settlements/designed-receivable-settlement"
    },
    "topic": "privacy",
    "states": []
@@ -1403,7 +1386,7 @@
   {
    "name": "Providence Medical Group - Spine Surgeries (Washington)",
    "deadline": "2027-01-21",
-   "payout_text": "$2,000+",
+   "payout_text": "$2,000 - $750,000",
    "payout_min": 2000.0,
    "payout_max": 2000.0,
    "fund_size": null,
@@ -1462,8 +1445,8 @@
    "payout_min": 2000.0,
    "payout_max": 2000.0,
    "fund_size": null,
-   "proof_required": false,
-   "description": "You may be covered by this settlement if your personal information was affected by the September 2025 Baltimore Medical System data breach.",
+   "proof_required": true,
+   "description": "You may be covered by this settlement if your personal information may have been affected by the September 2025 Baltimore Medical System data breach.",
    "category": "Data Breach",
    "official_url": "https://bmsdataincidentsettlement.com/",
    "sources": {
@@ -1663,8 +1646,8 @@
   },
   {
    "name": "Consolidated Edison Company of New York - Employee Wages",
-   "deadline": "2027-01-20",
-   "payout_text": "Up to $276 / Varies based on workweeks / Varies based on weeks worked",
+   "deadline": "2027-01-25",
+   "payout_text": "Up to $276 / Varies based on workweeks",
    "payout_min": 276.0,
    "payout_max": 276.0,
    "fund_size": 615000.0,
@@ -1673,8 +1656,8 @@
    "category": "Labor",
    "official_url": "https://griffinflaggerssettlement.com/",
    "sources": {
-    "classaction.org": "https://www.classaction.org/settlements#unique-on-the-go-hertz-employee-wages",
-    "claimdepot.com": "https://www.claimdepot.com/settlements/perez-settlement"
+    "classaction.org": "https://www.classaction.org/settlements#consolidated-edison-company-of-new-york-employee-wages",
+    "claimdepot.com": "https://www.claimdepot.com/settlements/griffin-flaggers-settlement"
    },
    "topic": "jobs",
    "states": [
@@ -2045,8 +2028,8 @@
   {
    "name": "Bigelow Tea (New York)",
    "deadline": "2027-03-29",
-   "payout_text": "$10 - $20 / Up to $20",
-   "payout_min": 10.0,
+   "payout_text": "Up to $20",
+   "payout_min": 20.0,
    "payout_max": 20.0,
    "fund_size": 2500000.0,
    "proof_required": false,
@@ -2439,26 +2422,6 @@
    "states": []
   },
   {
-   "name": "Mariner Finance Loans (Tennessee)",
-   "deadline": "2026-12-30",
-   "payout_text": "Cash payment and/or debt cancellation",
-   "payout_min": null,
-   "payout_max": null,
-   "fund_size": null,
-   "proof_required": false,
-   "description": "This settlement covers Tennessee residents who held a Mariner Finance loan which originated between January 1, 2018 and December 31, 2022 and had five or more add-on products included in the loan.",
-   "category": "Deceptive Pricing",
-   "official_url": "https://www.tennesseemarinerrestitution.com/",
-   "sources": {
-    "classaction.org": "https://www.classaction.org/settlements#mariner-finance-loans-tennessee",
-    "claimdepot.com": "https://www.claimdepot.com/settlements/tennessee-mariner-restitution"
-   },
-   "topic": "shopping",
-   "states": [
-    "Tennessee"
-   ]
-  },
-  {
    "name": "John Deere - Large Agricultural Equipment Repairs",
    "deadline": "2026-12-31",
    "payout_text": "Varies based on repair hours claimed",
@@ -2608,6 +2571,24 @@
     "claimdepot.com": "https://www.claimdepot.com/settlements/rtr-tcpa-settlement"
    },
    "topic": "shopping",
+   "states": []
+  },
+  {
+   "name": "Unique on the Go, Hertz - Employee Wages",
+   "deadline": "2027-01-20",
+   "payout_text": "Varies based on weeks worked",
+   "payout_min": null,
+   "payout_max": null,
+   "fund_size": 275000.0,
+   "proof_required": false,
+   "description": "You may be included in this settlement if you worked for Hertz at its Logan Airport location through Unique on the Go between June 24, 2022 and July 29, 2026.",
+   "category": "Labor",
+   "official_url": "https://perezsettlement.com/",
+   "sources": {
+    "classaction.org": "https://www.classaction.org/settlements#unique-on-the-go-hertz-employee-wages",
+    "claimdepot.com": "https://www.claimdepot.com/settlements/perez-settlement"
+   },
+   "topic": "jobs",
    "states": []
   },
   {
@@ -2761,6 +2742,24 @@
    "states": []
   },
   {
+   "name": "MindGeek Websites",
+   "deadline": "2027-04-05",
+   "payout_text": "Pro rata payment",
+   "payout_min": null,
+   "payout_max": null,
+   "fund_size": 120000000.0,
+   "proof_required": false,
+   "description": "You may be included in this settlement if, between February 12, 2011 and December 6, 2024, you were under the age of 18 and were depicted in a video or image involving sexually explicit conduct on one or more of the MindGeek websites.",
+   "category": "Civil rights",
+   "official_url": "https://mindgeekclassactionlitigation.com/",
+   "sources": {
+    "classaction.org": "https://www.classaction.org/settlements#mindgeek-websites",
+    "claimdepot.com": "https://www.claimdepot.com/settlements/mind-geek-class-action-litigation"
+   },
+   "topic": "other",
+   "states": []
+  },
+  {
    "name": "Natera Testing",
    "deadline": "2027-05-03",
    "payout_text": "Varies",
@@ -2879,6 +2878,26 @@
    },
    "topic": "privacy",
    "states": []
+  },
+  {
+   "name": "Mariner Finance Loans (Tennessee)",
+   "deadline": "2026-12-30",
+   "payout_text": "Cash payment and/or debt cancellation",
+   "payout_min": null,
+   "payout_max": null,
+   "fund_size": null,
+   "proof_required": null,
+   "description": "This settlement covers Tennessee residents who held a Mariner Finance loan which originated between January 1, 2018 and December 31, 2022 and had five or more add-on products included in the loan.",
+   "category": "Deceptive Pricing",
+   "official_url": "https://www.tennesseemarinerrestitution.com/",
+   "sources": {
+    "classaction.org": "https://www.classaction.org/settlements#mariner-finance-loans-tennessee",
+    "claimdepot.com": "https://www.claimdepot.com/settlements/tennessee-mariner-restitution"
+   },
+   "topic": "shopping",
+   "states": [
+    "Tennessee"
+   ]
   },
   {
    "name": "TCI of Alabama $2.6 Million Sex Discrimination Settlement",
@@ -3216,6 +3235,25 @@
    "states": []
   },
   {
+   "name": "Surge Labs - Wages",
+   "deadline": "2027-01-23",
+   "payout_text": "Varies",
+   "payout_min": null,
+   "payout_max": null,
+   "fund_size": null,
+   "proof_required": null,
+   "description": "You may be included in this settlement if you worked for Surge Labs as a data annotator, were classified as an independent contractor and resided in California.",
+   "category": "",
+   "official_url": "https://cavalierdatechsettlement.com/",
+   "sources": {
+    "classaction.org": "https://www.classaction.org/settlements#surge-labs-wages"
+   },
+   "topic": "jobs",
+   "states": [
+    "California"
+   ]
+  },
+  {
    "name": "Ansys - Job Postings (Washington)",
    "deadline": "2027-01-25",
    "payout_text": "Varies",
@@ -3252,6 +3290,23 @@
    "states": [
     "New York"
    ]
+  },
+  {
+   "name": "Multi-Craft Contractors $350K Wage Class Action Settlement",
+   "deadline": "2027-01-27",
+   "payout_text": "Varies",
+   "payout_min": null,
+   "payout_max": null,
+   "fund_size": 350000.0,
+   "proof_required": null,
+   "description": "Current and former hourly employees of Multi-Craft Contractors in Springfield, Missouri, may qualify to claim a cash payment from a class action settlement.",
+   "category": "Labor",
+   "official_url": "",
+   "sources": {
+    "claimdepot.com": "https://www.claimdepot.com/settlements/multi-craft-settlement"
+   },
+   "topic": "jobs",
+   "states": []
   },
   {
    "name": "Denny\u2019s $440,000 Unpaid Wages Class Action Settlement",
@@ -3457,6 +3512,23 @@
    "official_url": "",
    "sources": {
     "claimdepot.com": "https://www.claimdepot.com/settlements/ag-generic-drugs-claims"
+   },
+   "topic": "shopping",
+   "states": []
+  },
+  {
+   "name": "Glenn Beck Cruise $800,000 Class Action Settlement",
+   "deadline": "2027-04-01",
+   "payout_text": "Varies",
+   "payout_min": null,
+   "payout_max": null,
+   "fund_size": 800000.0,
+   "proof_required": null,
+   "description": "Individuals who bought tickets for the 2020 Glenn Beck Cruise Thru History and did not receive a full refund may qualify to claim a settlement payment.",
+   "category": "Consumer Protection",
+   "official_url": "",
+   "sources": {
+    "claimdepot.com": "https://www.claimdepot.com/settlements/cruise-refund-settlement"
    },
    "topic": "shopping",
    "states": []
@@ -3743,24 +3815,6 @@
    "states": [
     "Texas"
    ]
-  },
-  {
-   "name": "MindGeek Websites",
-   "deadline": "2027-04-05",
-   "payout_text": "Pro rata payment",
-   "payout_min": null,
-   "payout_max": null,
-   "fund_size": 120000000.0,
-   "proof_required": true,
-   "description": "You may be included in this settlement if, between February 12, 2011 and December 6, 2024, you were under the age of 18 and were depicted in a video or image involving sexually explicit conduct on one or more of the MindGeek websites.",
-   "category": "Civil rights",
-   "official_url": "https://mindgeekclassactionlitigation.com/",
-   "sources": {
-    "classaction.org": "https://www.classaction.org/settlements#mindgeek-websites",
-    "claimdepot.com": "https://www.claimdepot.com/settlements/mind-geek-class-action-litigation"
-   },
-   "topic": "other",
-   "states": []
   },
   {
    "name": "Breckenridge - Duloxetine Future Refund Program",
