@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-20 16:08 UTC",
+ "generated": "2026-12-21 20:14 UTC",
  "sources": {
-  "classaction.org": 175,
+  "classaction.org": 180,
   "claimdepot.com": 185,
   "theclassactionlawsuit.com": 24
  },
@@ -62,6 +62,24 @@
    "states": []
   },
   {
+   "name": "Methodist Home Care - Data Breach",
+   "deadline": "2027-02-02",
+   "payout_text": "$50 - $3,500 / Up to $8,500 plus credit monitoring",
+   "payout_min": 50.0,
+   "payout_max": 8500.0,
+   "fund_size": null,
+   "proof_required": false,
+   "description": "You may be included in this settlement if your private information was potentially accessed in a data breach affecting Methodist Home Care in October 2024 and May 2025.",
+   "category": "Data Breach",
+   "official_url": "https://www.methodistdatasettlement.com/",
+   "sources": {
+    "classaction.org": "https://www.classaction.org/settlements#methodist-home-care-data-breach",
+    "claimdepot.com": "https://www.claimdepot.com/settlements/methodist-data-settlement"
+   },
+   "topic": "privacy",
+   "states": []
+  },
+  {
    "name": "Columbia University $16.13 Million Data Breach Settlement",
    "deadline": "2027-01-21",
    "payout_text": "Up to $8,500 plus credit monitoring",
@@ -74,23 +92,6 @@
    "official_url": "",
    "sources": {
     "claimdepot.com": "https://www.claimdepot.com/settlements/columbia-university-data-settlement"
-   },
-   "topic": "privacy",
-   "states": []
-  },
-  {
-   "name": "Methodist Home Care Data Breach Class Action Settlement",
-   "deadline": "2027-02-02",
-   "payout_text": "Up to $8,500 plus credit monitoring",
-   "payout_min": 8500.0,
-   "payout_max": 8500.0,
-   "fund_size": null,
-   "proof_required": null,
-   "description": "Individuals whose private information the 2024 or 2025 Methodist Home Care data incidents exposed may qualify to claim a cash payment from a settlement.",
-   "category": "Data Breach",
-   "official_url": "",
-   "sources": {
-    "claimdepot.com": "https://www.claimdepot.com/settlements/methodist-data-settlement"
    },
    "topic": "privacy",
    "states": []
@@ -369,8 +370,8 @@
   },
   {
    "name": "Jefferson-Blount-St. Clair Mental Health - Data Breach",
-   "deadline": "2026-12-20",
-   "payout_text": "$100 - $5,000 / $75 - $4,500 / $150 - $300 / Up to $5,000 plus credit monitoring / Up to $4,500 and/or credit monitoring",
+   "deadline": "2026-12-21",
+   "payout_text": "$100 - $5,000 / $75 - $4,500 / Up to $5,000 plus credit monitoring / Up to $4,500 and/or credit monitoring",
    "payout_min": 75.0,
    "payout_max": 5000.0,
    "fund_size": 700000.0,
@@ -379,7 +380,7 @@
    "category": "Data Breach",
    "official_url": "https://www.jbssettlement.com/",
    "sources": {
-    "classaction.org": "https://www.classaction.org/settlements#clay-county-public-health-center-data-privacy",
+    "classaction.org": "https://www.classaction.org/settlements#etairos-health-data-breach",
     "claimdepot.com": "https://www.claimdepot.com/settlements/etairos-health-settlement",
     "theclassactionlawsuit.com": "https://www.theclassactionlawsuit.com/settlement/jefferson-blount-st-clair-data-breach-class-action-settlement"
    },
@@ -441,24 +442,6 @@
    "states": []
   },
   {
-   "name": "Chimienti & Associates - Data Breach",
-   "deadline": "2026-12-28",
-   "payout_text": "$100 - $5,000 / Up to $5,000 plus credit monitoring",
-   "payout_min": 100.0,
-   "payout_max": 5000.0,
-   "fund_size": 1250000.0,
-   "proof_required": false,
-   "description": "If your private information was compromised in the March 2024 Chimienti & Associates data breach, you may be able to claim a piece of this settlement.",
-   "category": "Data Breach",
-   "official_url": "https://chimientidatasettlement.com/",
-   "sources": {
-    "classaction.org": "https://www.classaction.org/settlements#chimienti-and-associates-data-breach",
-    "claimdepot.com": "https://www.claimdepot.com/settlements/chimienti-data-settlement"
-   },
-   "topic": "privacy",
-   "states": []
-  },
-  {
    "name": "Grayback Forestry - Data Breach",
    "deadline": "2026-12-28",
    "payout_text": "$65 - $5,000 / Up to $5,000 plus credit monitoring",
@@ -472,6 +455,24 @@
    "sources": {
     "classaction.org": "https://www.classaction.org/settlements#grayback-forestry-data-breach",
     "claimdepot.com": "https://www.claimdepot.com/settlements/grayback-forestry-data-settlement"
+   },
+   "topic": "privacy",
+   "states": []
+  },
+  {
+   "name": "Chimienti & Associates - Data Breach",
+   "deadline": "2026-12-28",
+   "payout_text": "$100 - $5,000 / Up to $5,000 plus credit monitoring",
+   "payout_min": 100.0,
+   "payout_max": 5000.0,
+   "fund_size": 1250000.0,
+   "proof_required": false,
+   "description": "If your private information was compromised in the March 2024 Chimienti & Associates data breach, you may be able to claim a piece of this settlement.",
+   "category": "Data Breach",
+   "official_url": "https://chimientidatasettlement.com/",
+   "sources": {
+    "classaction.org": "https://www.classaction.org/settlements#chimienti-and-associates-data-breach",
+    "claimdepot.com": "https://www.claimdepot.com/settlements/chimienti-data-settlement"
    },
    "topic": "privacy",
    "states": []
@@ -813,6 +814,24 @@
    "states": []
   },
   {
+   "name": "Yuma Regional Medical Center - Data Breach",
+   "deadline": "2027-02-01",
+   "payout_text": "Up to $4,000 / Varies plus credit monitoring",
+   "payout_min": 4000.0,
+   "payout_max": 4000.0,
+   "fund_size": 1980000.0,
+   "proof_required": false,
+   "description": "If your personal information was possibly affected by the April 2022 Yuma Regional Medical Center data breach, you may be able to claim a piece of this settlement.",
+   "category": "Data Breach",
+   "official_url": "https://www.yumasettlement.com/",
+   "sources": {
+    "classaction.org": "https://www.classaction.org/settlements#yuma-regional-medical-center-data-breach",
+    "claimdepot.com": "https://www.claimdepot.com/settlements/yuma-settlement"
+   },
+   "topic": "privacy",
+   "states": []
+  },
+  {
    "name": "The Visiting Nurse Association of Texas - Data Breach",
    "deadline": "2027-02-01",
    "payout_text": "$50 - $4,000 / Up to $4,000 plus credit monitoring",
@@ -831,24 +850,6 @@
    "states": [
     "Texas"
    ]
-  },
-  {
-   "name": "Yuma Regional Medical Center - Data Breach",
-   "deadline": "2027-02-01",
-   "payout_text": "Up to $4,000 / Varies plus credit monitoring",
-   "payout_min": 4000.0,
-   "payout_max": 4000.0,
-   "fund_size": 1980000.0,
-   "proof_required": false,
-   "description": "If your personal information was possibly affected by the April 2022 Yuma Regional Medical Center data breach, you may be able to claim a piece of this settlement.",
-   "category": "Data Breach",
-   "official_url": "https://www.yumasettlement.com/",
-   "sources": {
-    "classaction.org": "https://www.classaction.org/settlements#yuma-regional-medical-center-data-breach",
-    "claimdepot.com": "https://www.claimdepot.com/settlements/yuma-settlement"
-   },
-   "topic": "privacy",
-   "states": []
   },
   {
    "name": "Intelliloan Data Incident Class Action Settlement",
@@ -904,6 +905,24 @@
    "states": []
   },
   {
+   "name": "CNHI - Data Breach",
+   "deadline": "2027-02-15",
+   "payout_text": "$60 - $3,500 / Up to $3,500 plus a California resident payment and credit monitoring",
+   "payout_min": 60.0,
+   "payout_max": 3500.0,
+   "fund_size": null,
+   "proof_required": false,
+   "description": "You may be included in this settlement if your personal information was exposed in the data breach that affected CNHI between April 27, 2025 and May 17, 2025.",
+   "category": "Data Breach",
+   "official_url": "https://cnhisettlement.com/",
+   "sources": {
+    "classaction.org": "https://www.classaction.org/settlements#cnhi-data-breach",
+    "claimdepot.com": "https://www.claimdepot.com/settlements/cnhi-settlement"
+   },
+   "topic": "privacy",
+   "states": []
+  },
+  {
    "name": "Howard and Co. Data Breach Class Action Settlement",
    "deadline": "2026-12-28",
    "payout_text": "Up to $3,500",
@@ -916,23 +935,6 @@
    "official_url": "",
    "sources": {
     "claimdepot.com": "https://www.claimdepot.com/settlements/howard-and-co-data-incident"
-   },
-   "topic": "privacy",
-   "states": []
-  },
-  {
-   "name": "CNHI Data Breach Class Action Settlement",
-   "deadline": "2027-02-15",
-   "payout_text": "Up to $3,500 plus a California resident payment and credit monitoring",
-   "payout_min": 3500.0,
-   "payout_max": 3500.0,
-   "fund_size": null,
-   "proof_required": null,
-   "description": "Individuals whom the CNHI data incident affected may be eligible to claim a cash payment and credit monitoring from a class action settlement.",
-   "category": "Data Breach",
-   "official_url": "",
-   "sources": {
-    "claimdepot.com": "https://www.claimdepot.com/settlements/cnhi-settlement"
    },
    "topic": "privacy",
    "states": []
@@ -1305,34 +1307,36 @@
    "states": []
   },
   {
-   "name": "Fried, Frank, Harris, Shriver & Jacobson $2.45M Settlement",
+   "name": "Fried, Frank, Harris, Shriver & Jacobson - Data Breach",
    "deadline": "2027-02-10",
-   "payout_text": "Up to $2,500 plus credit monitoring",
+   "payout_text": "Up to $2,500 / Up to $2,500 plus credit monitoring",
    "payout_min": 2500.0,
    "payout_max": 2500.0,
    "fund_size": 2450000.0,
-   "proof_required": null,
-   "description": "Individuals whose private data the October 2025 Fried Frank cyberattack impacted may be eligible to claim a cash payment from a class action settlement.",
+   "proof_required": false,
+   "description": "You may be included in this settlement if your private information was exposed in the Fried, Frank, Harris, Shriver & Jacobson data breach.",
    "category": "Data Breach",
-   "official_url": "",
+   "official_url": "https://www.ffhsjsettlement.com/",
    "sources": {
+    "classaction.org": "https://www.classaction.org/settlements#fried-frank-harris-shriver-and-jacobson-data-breach",
     "claimdepot.com": "https://www.claimdepot.com/settlements/ffhsj-settlement"
    },
    "topic": "privacy",
    "states": []
   },
   {
-   "name": "Greater Mental Health of New York Data Breach Settlement",
+   "name": "Greater Mental Health of New York - Data Breach",
    "deadline": "2027-02-15",
-   "payout_text": "Up to $2,500 plus credit monitoring",
-   "payout_min": 2500.0,
+   "payout_text": "$65 - $2,500 / Up to $2,500 plus credit monitoring",
+   "payout_min": 65.0,
    "payout_max": 2500.0,
    "fund_size": null,
-   "proof_required": null,
-   "description": "Individuals whose information the 2025 Greater Mental Health of New York data breach impacted may qualify for a cash payment from a class action settlement.",
+   "proof_required": false,
+   "description": "You may be included in this settlement if your private information was exposed in the October 2025 Greater Mental Health of New York data breach.",
    "category": "Data Breach",
-   "official_url": "",
+   "official_url": "https://gmhnydatasettlement.com/",
    "sources": {
+    "classaction.org": "https://www.classaction.org/settlements#greater-mental-health-of-new-york-data-breach",
     "claimdepot.com": "https://www.claimdepot.com/settlements/gmhny-data-settlement"
    },
    "topic": "privacy",
@@ -1502,17 +1506,18 @@
    "states": []
   },
   {
-   "name": "Aecon $2.49M Washington Job Postings Class Action Settlement",
+   "name": "Aecon Group - Job Postings (Washington)",
    "deadline": "2027-02-16",
-   "payout_text": "$1,693.04 (estimated)",
-   "payout_min": 1693.04,
+   "payout_text": "$1,693 / $1,693.04 (estimated)",
+   "payout_min": 1693.0,
    "payout_max": 1693.04,
    "fund_size": 2490000.0,
-   "proof_required": null,
-   "description": "Individuals who applied for an Aecon job in Washington state between January 2023 and July 2025 may qualify for a cash payment from a class action settlement.",
+   "proof_required": false,
+   "description": "You may be included in this settlement if you applied for a job opening with Aecon Group in Washington between January 1, 2023 and July 26, 2025.",
    "category": "Labor",
-   "official_url": "",
+   "official_url": "https://aeconepoasettlement.com/",
    "sources": {
+    "classaction.org": "https://www.classaction.org/settlements#aecon-group-job-postings-washington",
     "claimdepot.com": "https://www.claimdepot.com/settlements/aecon-epoa-settlement"
    },
    "topic": "jobs",
@@ -1540,17 +1545,18 @@
    ]
   },
   {
-   "name": "Ceva Contract Logistics $414,000 Job Posting Settlement",
-   "deadline": null,
-   "payout_text": "$1,174.13",
-   "payout_min": 1174.13,
+   "name": "Ceva Contract Logistics - Job Postings (Washington)",
+   "deadline": "2027-01-25",
+   "payout_text": "$1,174 / $1,174.13",
+   "payout_min": 1174.0,
    "payout_max": 1174.13,
    "fund_size": 414000.0,
    "proof_required": null,
-   "description": "Individuals who applied for a Ceva Logistics job in Washington state between January 2023 and November 2026 may qualify to claim about $1,174 from a settlement.",
+   "description": "You may be included in this settlement if you applied for a job opening with Ceva Contract Logistics in Washington between January 1, 2023 and November 2, 2026.",
    "category": "Labor",
-   "official_url": "",
+   "official_url": "https://epoasettlementcclui.com/",
    "sources": {
+    "classaction.org": "https://www.classaction.org/settlements#ansys-job-postings-washington",
     "claimdepot.com": "https://www.claimdepot.com/settlements/epoa-settlement-cclui"
    },
    "topic": "jobs",
@@ -1598,17 +1604,18 @@
    "states": []
   },
   {
-   "name": "Gloria's Restaurant $6M Server Wage Class Action Settlement",
+   "name": "Gloria\u2019s Restaurant - Employee Wages (Texas)",
    "deadline": "2027-02-05",
    "payout_text": "At least $1,000",
    "payout_min": 1000.0,
    "payout_max": 1000.0,
    "fund_size": 6000000.0,
    "proof_required": null,
-   "description": "Gloria's Restaurant servers who worked in Texas between 2020 and 2023 may be eligible to claim at least $1,000 from a class action settlement.",
+   "description": "You may be included in this settlement if you worked as a server at one or more Gloria\u2019s restaurant location in Texas and were paid a direct cash wage of less than the federal minimum wage between July 14, 2020 and December 31, 2023.",
    "category": "Labor",
-   "official_url": "",
+   "official_url": "https://www.gloriasflsasettlement.com/",
    "sources": {
+    "classaction.org": "https://www.classaction.org/settlements#glorias-restaurant-employee-wages-texas",
     "claimdepot.com": "https://www.claimdepot.com/settlements/glorias-flsa-settlement"
    },
    "topic": "jobs",
@@ -1782,6 +1789,41 @@
    "states": []
   },
   {
+   "name": "Student Loan Solutions",
+   "deadline": "2027-02-02",
+   "payout_text": "$250 / Pro rata payment",
+   "payout_min": 250.0,
+   "payout_max": 250.0,
+   "fund_size": 645000.0,
+   "proof_required": null,
+   "description": "You may be covered by this settlement if your private student loans were purchased by Student Loan Solutions and it sent a letter stating that the entire balance was due.",
+   "category": "Consumer Protection",
+   "official_url": "https://www.studentloansolutionsnysettlement.com/",
+   "sources": {
+    "classaction.org": "https://www.classaction.org/settlements#student-loan-solutions",
+    "claimdepot.com": "https://www.claimdepot.com/settlements/student-loan-solutions-ny-settlement"
+   },
+   "topic": "shopping",
+   "states": []
+  },
+  {
+   "name": "PragerU $600,000 Video Privacy Class Action Settlement",
+   "deadline": "2027-03-30",
+   "payout_text": "$250 (estimated)",
+   "payout_min": 250.0,
+   "payout_max": 250.0,
+   "fund_size": 600000.0,
+   "proof_required": null,
+   "description": "Individuals who created a PragerU account and watched a video from May 5, 2023, to May 5, 2025, may qualify to claim about $250 from a class action settlement.",
+   "category": "Privacy",
+   "official_url": "",
+   "sources": {
+    "claimdepot.com": "https://www.claimdepot.com/settlements/prageru-vppa-settlement"
+   },
+   "topic": "privacy",
+   "states": []
+  },
+  {
    "name": "Bank of America $4.28M Unpaid Vacation Time Settlement",
    "deadline": "2027-01-07",
    "payout_text": "Minimum $200",
@@ -1891,27 +1933,6 @@
    "states": []
   },
   {
-   "name": "The Container Store (Massachusetts)",
-   "deadline": "2026-12-20",
-   "payout_text": "$75 per purchase / $75 per qualifying purchase",
-   "payout_min": 75.0,
-   "payout_max": 75.0,
-   "fund_size": 780000.0,
-   "proof_required": false,
-   "description": "You may be able to claim a piece of this settlement if you made a purchase at The Container Store in Massachusetts at any point between July 20, 2011 and August 12, 2026, are legally blind, and attempted to credit a purchase to the store's loyalty program.",
-   "category": "Civil rights",
-   "official_url": "https://www.tcssettlement.com/",
-   "sources": {
-    "classaction.org": "https://www.classaction.org/settlements#the-container-store-massachusetts",
-    "claimdepot.com": "https://www.claimdepot.com/settlements/tcs-settlement",
-    "theclassactionlawsuit.com": "https://www.theclassactionlawsuit.com/settlement/container-store-kiosk-class-action-settlement"
-   },
-   "topic": "other",
-   "states": [
-    "Massachusetts"
-   ]
-  },
-  {
    "name": "Tofurky $4.6M False Advertising Class Action Settlement",
    "deadline": "2027-03-12",
    "payout_text": "Up to $65",
@@ -1942,6 +1963,24 @@
    "sources": {
     "classaction.org": "https://www.classaction.org/settlements#earn-company-fees",
     "theclassactionlawsuit.com": "https://www.theclassactionlawsuit.com/settlement/howard-and-company-data-incident-class-action-settlement"
+   },
+   "topic": "shopping",
+   "states": []
+  },
+  {
+   "name": "Krave Kratom",
+   "deadline": "2027-02-12",
+   "payout_text": "$50 / Pro rata cash payment or reimbursement",
+   "payout_min": 50.0,
+   "payout_max": 50.0,
+   "fund_size": 13150000.0,
+   "proof_required": false,
+   "description": "You may be able to claim a piece of this settlement if you bought one or more Krave Kratom or 7-OH products between February 16, 2020 and November 13, 2026.",
+   "category": "Product Liability",
+   "official_url": "https://www.kravekratomsettlement.com/",
+   "sources": {
+    "classaction.org": "https://www.classaction.org/settlements#krave-kratom",
+    "claimdepot.com": "https://www.claimdepot.com/settlements/krave-kratom-settlement"
    },
    "topic": "shopping",
    "states": []
@@ -2074,23 +2113,6 @@
    ]
   },
   {
-   "name": "Prime Healthcare - Data Privacy",
-   "deadline": "2026-12-21",
-   "payout_text": "$20",
-   "payout_min": 20.0,
-   "payout_max": 20.0,
-   "fund_size": null,
-   "proof_required": false,
-   "description": "You may be able to claim a piece of this settlement if you were a patient of Prime Healthcare and accessed one of Prime Healthcare's websites between November 1, 2019 and October 18, 2023.",
-   "category": "",
-   "official_url": "https://phsettlement.com/",
-   "sources": {
-    "classaction.org": "https://www.classaction.org/settlements#prime-healthcare-data-privacy"
-   },
-   "topic": "privacy",
-   "states": []
-  },
-  {
    "name": "Missouri Delta Medical Center - Data Privacy",
    "deadline": "2026-12-28",
    "payout_text": "$20",
@@ -2103,12 +2125,31 @@
    "official_url": "https://www.mdmcpixelsettlement.com/",
    "sources": {
     "classaction.org": "https://www.classaction.org/settlements#missouri-delta-medical-center-data-privacy",
-    "claimdepot.com": "https://www.claimdepot.com/settlements/mdmc-pixel-settlement"
+    "claimdepot.com": "https://www.claimdepot.com/settlements/mdmc-pixel-settlement",
+    "theclassactionlawsuit.com": "https://www.theclassactionlawsuit.com/settlement/missouri-delta-medical-center-portal-class-action-settlement"
    },
    "topic": "privacy",
    "states": [
     "Missouri"
    ]
+  },
+  {
+   "name": "Prime Healthcare - Data Privacy",
+   "deadline": "2026-12-28",
+   "payout_text": "$20 / $20 and/or one year of CyEx Medical Shield Pro",
+   "payout_min": 20.0,
+   "payout_max": 20.0,
+   "fund_size": 2000000.0,
+   "proof_required": false,
+   "description": "You may be able to claim a piece of this settlement if you were a patient of Prime Healthcare and accessed one of Prime Healthcare's websites between November 1, 2019 and October 18, 2023.",
+   "category": "Privacy",
+   "official_url": "https://phsettlement.com/",
+   "sources": {
+    "classaction.org": "https://www.classaction.org/settlements#prime-healthcare-data-privacy",
+    "claimdepot.com": "https://www.claimdepot.com/settlements/ph-settlement"
+   },
+   "topic": "privacy",
+   "states": []
   },
   {
    "name": "Bigelow Tea (New York)",
@@ -2129,23 +2170,6 @@
    "states": [
     "New York"
    ]
-  },
-  {
-   "name": "Prime Healthcare $2M Patient Privacy Class Action Settlement",
-   "deadline": "2026-12-28",
-   "payout_text": "$20 and/or one year of CyEx Medical Shield Pro",
-   "payout_min": 20.0,
-   "payout_max": 20.0,
-   "fund_size": 2000000.0,
-   "proof_required": null,
-   "description": "Prime Healthcare patients who accessed the company's websites may be eligible to claim $20 and/or free identity protection from a class action settlement.",
-   "category": "Privacy",
-   "official_url": "",
-   "sources": {
-    "claimdepot.com": "https://www.claimdepot.com/settlements/ph-settlement"
-   },
-   "topic": "privacy",
-   "states": []
   },
   {
    "name": "Washington Nationals - Discount Tickets",
@@ -2249,6 +2273,25 @@
    "sources": {
     "classaction.org": "https://www.classaction.org/settlements#mixbook-discounts",
     "claimdepot.com": "https://www.claimdepot.com/settlements/mb-pricing-settlement"
+   },
+   "topic": "shopping",
+   "states": [
+    "California"
+   ]
+  },
+  {
+   "name": "Dovenmuehle Mortgage - Fees (California)",
+   "deadline": "2027-03-25",
+   "payout_text": "$12",
+   "payout_min": 12.0,
+   "payout_max": 12.0,
+   "fund_size": null,
+   "proof_required": null,
+   "description": "You may be covered by this settlement if you paid a fee to Dovenmuehle Mortgage for making your California mortgage payment by phone between December 23, 2021 and November 1, 2026.",
+   "category": "",
+   "official_url": "https://www.dmiphonefeesettlement.com/",
+   "sources": {
+    "classaction.org": "https://www.classaction.org/settlements#dovenmuehle-mortgage-fees-california"
    },
    "topic": "shopping",
    "states": [
@@ -2698,6 +2741,45 @@
    "states": []
   },
   {
+   "name": "National Domestic Violence Hotline (California)",
+   "deadline": "2027-01-29",
+   "payout_text": "Varies",
+   "payout_min": null,
+   "payout_max": null,
+   "fund_size": null,
+   "proof_required": false,
+   "description": "You may be able to claim a piece of this settlement if you communicated with the National Domestic Violence Hotline through any channel while residing in California between April 11, 2023 and January 29, 2027.",
+   "category": "",
+   "official_url": "https://www.abprivacysettlement.com/",
+   "sources": {
+    "classaction.org": "https://www.classaction.org/settlements#national-domestic-violence-hotline-california"
+   },
+   "topic": "other",
+   "states": [
+    "California"
+   ]
+  },
+  {
+   "name": "Butte-Silver Bow - Water Supply (Montana)",
+   "deadline": "2027-02-01",
+   "payout_text": "Varies",
+   "payout_min": null,
+   "payout_max": null,
+   "fund_size": 2730000.0,
+   "proof_required": false,
+   "description": "If you were impacted by the cross connection between Montana Resources\u2019 process water system and the Butte-Silver Bow County municipal water supply on or around August 13, 2025, you may be able to claim a piece of this settlement.",
+   "category": "Environmental",
+   "official_url": "https://buttewatersettlement.com/",
+   "sources": {
+    "classaction.org": "https://www.classaction.org/settlements#butte-silver-bow-water-supply-montana",
+    "claimdepot.com": "https://www.claimdepot.com/settlements/butte-water-settlement"
+   },
+   "topic": "other",
+   "states": [
+    "Montana"
+   ]
+  },
+  {
    "name": "Spokeo Name Search",
    "deadline": "2027-02-01",
    "payout_text": "Varies by state",
@@ -2751,6 +2833,23 @@
     "claimdepot.com": "https://www.claimdepot.com/settlements/adams-auto-settlement"
    },
    "topic": "vehicles",
+   "states": []
+  },
+  {
+   "name": "OceanFirst Bank - Overdraft Fees",
+   "deadline": "2027-02-12",
+   "payout_text": "Varies",
+   "payout_min": null,
+   "payout_max": null,
+   "fund_size": null,
+   "proof_required": false,
+   "description": "You may be able to claim a piece of this settlement if you opened a checking account with OceanFirst Bank before February 10, 2014 and were charged an overdraft fee between June 1, 2018 and February 10, 2026.",
+   "category": "",
+   "official_url": "https://herbertfeessettlement.com/",
+   "sources": {
+    "classaction.org": "https://www.classaction.org/settlements#oceanfirst-bank-overdraft-fees"
+   },
+   "topic": "shopping",
    "states": []
   },
   {
@@ -2861,6 +2960,25 @@
    },
    "topic": "vehicles",
    "states": []
+  },
+  {
+   "name": "Vera Whole Health - Job Postings (Washington)",
+   "deadline": "2026-12-21",
+   "payout_text": "Varies",
+   "payout_min": null,
+   "payout_max": null,
+   "fund_size": null,
+   "proof_required": null,
+   "description": "You may be included in this settlement if you applied for a job with Vera Whole Health in Washington between January 1, 2023 and October 22, 2026.",
+   "category": "",
+   "official_url": "https://epoasettlementvwhi.com/",
+   "sources": {
+    "classaction.org": "https://www.classaction.org/settlements#vera-whole-health-job-postings-washington"
+   },
+   "topic": "jobs",
+   "states": [
+    "Washington"
+   ]
   },
   {
    "name": "Telmate Data Breach",
@@ -3235,6 +3353,23 @@
    ]
   },
   {
+   "name": "Waste Management $7 Million Landfill Class Action Settlement",
+   "deadline": "2027-01-13",
+   "payout_text": "Pro rata payment",
+   "payout_min": null,
+   "payout_max": null,
+   "fund_size": 7000000.0,
+   "proof_required": null,
+   "description": "Individuals who lived in a home near Grand Central Sanitary Landfill between 2017 and 2019 may qualify to claim a cash payout from a class action settlement.",
+   "category": "Environmental",
+   "official_url": "",
+   "sources": {
+    "claimdepot.com": "https://www.claimdepot.com/settlements/grand-central-landfill-class-action"
+   },
+   "topic": "other",
+   "states": []
+  },
+  {
    "name": "San Francisco - Civil Service Discrimination Claims",
    "deadline": "2027-01-14",
    "payout_text": "Varies",
@@ -3358,25 +3493,6 @@
    ]
   },
   {
-   "name": "Ansys - Job Postings (Washington)",
-   "deadline": "2027-01-25",
-   "payout_text": "Varies",
-   "payout_min": null,
-   "payout_max": null,
-   "fund_size": null,
-   "proof_required": null,
-   "description": "You may be included in this settlement if you applied for a job with Ansys in Washington between January 1, 2023 and July 26, 2025.",
-   "category": "",
-   "official_url": "https://www.epoasettlementainc.com/",
-   "sources": {
-    "classaction.org": "https://www.classaction.org/settlements#ansys-job-postings-washington"
-   },
-   "topic": "jobs",
-   "states": [
-    "Washington"
-   ]
-  },
-  {
    "name": "DoorDash Delivery Workers (NYC)",
    "deadline": "2027-01-27",
    "payout_text": "Varies",
@@ -3396,17 +3512,18 @@
    ]
   },
   {
-   "name": "Multi-Craft Contractors $350K Wage Class Action Settlement",
+   "name": "Multi-Craft Contractors - Employee Wages",
    "deadline": "2027-01-27",
    "payout_text": "Varies",
    "payout_min": null,
    "payout_max": null,
    "fund_size": 350000.0,
    "proof_required": null,
-   "description": "Current and former hourly employees of Multi-Craft Contractors in Springfield, Missouri, may qualify to claim a cash payment from a class action settlement.",
+   "description": "You may be included in this settlement if you were a Multi-Craft employee in the Springfield Electrical or Mechanical division between August 5, 2022 and March 1, 2026.",
    "category": "Labor",
-   "official_url": "",
+   "official_url": "https://multicraftsettlement.com/",
    "sources": {
+    "classaction.org": "https://www.classaction.org/settlements#multi-craft-contractors-employee-wages",
     "claimdepot.com": "https://www.claimdepot.com/settlements/multi-craft-settlement"
    },
    "topic": "jobs",
@@ -3427,40 +3544,6 @@
     "claimdepot.com": "https://www.claimdepot.com/settlements/ny-dennys-settlement"
    },
    "topic": "jobs",
-   "states": []
-  },
-  {
-   "name": "Montana Resources $2.73M Water Contamination Settlement",
-   "deadline": "2027-02-01",
-   "payout_text": "Varies",
-   "payout_min": null,
-   "payout_max": null,
-   "fund_size": 2730000.0,
-   "proof_required": null,
-   "description": "Individuals who lived, worked or owned property in the Butte-Silver Bow water advisory area in August 2025 may qualify for a class action settlement payment.",
-   "category": "Environmental",
-   "official_url": "",
-   "sources": {
-    "claimdepot.com": "https://www.claimdepot.com/settlements/butte-water-settlement"
-   },
-   "topic": "other",
-   "states": []
-  },
-  {
-   "name": "Student Loan Solutions $645,000 Class Action Settlement",
-   "deadline": "2027-02-02",
-   "payout_text": "Pro rata payment",
-   "payout_min": null,
-   "payout_max": null,
-   "fund_size": 645000.0,
-   "proof_required": null,
-   "description": "Borrowers who faced a New York lawsuit from Student Loan Solutions over a private loan may be eligible to claim a cash payment from a class action settlement.",
-   "category": "Consumer Protection",
-   "official_url": "",
-   "sources": {
-    "claimdepot.com": "https://www.claimdepot.com/settlements/student-loan-solutions-ny-settlement"
-   },
-   "topic": "shopping",
    "states": []
   },
   {
@@ -3531,23 +3614,6 @@
     "claimdepot.com": "https://www.claimdepot.com/settlements/essex-settlement"
    },
    "topic": "housing",
-   "states": []
-  },
-  {
-   "name": "Krave & 7-OH Kratom $13.15 Million Class Action Settlement",
-   "deadline": "2027-02-12",
-   "payout_text": "Pro rata cash payment or reimbursement",
-   "payout_min": null,
-   "payout_max": null,
-   "fund_size": 13150000.0,
-   "proof_required": null,
-   "description": "Individuals who purchased Krave kratom, Se7en or Krave Hydroxy 7-OH products may qualify to claim a cash payment from a class action settlement.",
-   "category": "Product Liability",
-   "official_url": "",
-   "sources": {
-    "claimdepot.com": "https://www.claimdepot.com/settlements/krave-kratom-settlement"
-   },
-   "topic": "shopping",
    "states": []
   },
   {
@@ -3655,23 +3721,6 @@
    "states": []
   },
   {
-   "name": "Glenn Beck Cruise $800,000 Class Action Settlement",
-   "deadline": "2027-04-01",
-   "payout_text": "Varies",
-   "payout_min": null,
-   "payout_max": null,
-   "fund_size": 800000.0,
-   "proof_required": null,
-   "description": "Individuals who bought tickets for the 2020 Glenn Beck Cruise Thru History and did not receive a full refund may qualify to claim a settlement payment.",
-   "category": "Consumer Protection",
-   "official_url": "",
-   "sources": {
-    "claimdepot.com": "https://www.claimdepot.com/settlements/cruise-refund-settlement"
-   },
-   "topic": "shopping",
-   "states": []
-  },
-  {
    "name": "iHeartMedia $750,000 Data Breach Class Action Settlement",
    "deadline": "2027-04-06",
    "payout_text": "Varies plus credit monitoring",
@@ -3703,6 +3752,23 @@
     "claimdepot.com": "https://www.claimdepot.com/settlements/honda-fuel-pump"
    },
    "topic": "vehicles",
+   "states": []
+  },
+  {
+   "name": "Amazon Prime - DC Subscriptions",
+   "deadline": "2027-05-20",
+   "payout_text": "Varies",
+   "payout_min": null,
+   "payout_max": null,
+   "fund_size": null,
+   "proof_required": null,
+   "description": "You may be included in this settlement if you were a paid Amazon Prime member with a default delivery address in DC ZIP Code 20019 or 20020 between June 9, 2022 and April 5, 2026.",
+   "category": "",
+   "official_url": "https://www.dcsubscriptionsettlement.com/",
+   "sources": {
+    "classaction.org": "https://www.classaction.org/settlements#amazon-prime-dc-subscriptions"
+   },
+   "topic": "other",
    "states": []
   },
   {
@@ -3740,18 +3806,18 @@
    "states": []
   },
   {
-   "name": "FirstCash - Military Lending Act",
+   "name": "Lincoln University - COVID Tuition",
    "deadline": null,
    "payout_text": "Varies",
    "payout_min": null,
    "payout_max": null,
    "fund_size": null,
    "proof_required": null,
-   "description": "You may be able to claim a piece of this settlement if you took out a pawn loan with FirstCash between October 3, 2016 and six months after July 11, 2025.",
+   "description": "If you were a student enrolled at Lincoln University for the Spring 2020 semester, did not withdraw by March 12, 2020 and were not fully refunded for tuition or fees, you may be included in this settlement.",
    "category": "",
-   "official_url": "https://www.firstcashsettlement.com/",
+   "official_url": "https://lincolncovidsettlement.com/",
    "sources": {
-    "classaction.org": "https://www.classaction.org/settlements#firstcash-military-lending-act"
+    "classaction.org": "https://www.classaction.org/settlements#lincoln-university-covid-tuition"
    },
    "topic": "shopping",
    "states": []
@@ -3774,18 +3840,18 @@
    "states": []
   },
   {
-   "name": "Lincoln University - COVID Tuition",
+   "name": "FirstCash - Military Lending Act",
    "deadline": null,
    "payout_text": "Varies",
    "payout_min": null,
    "payout_max": null,
    "fund_size": null,
    "proof_required": null,
-   "description": "If you were a student enrolled at Lincoln University for the Spring 2020 semester, did not withdraw by March 12, 2020 and were not fully refunded for tuition or fees, you may be included in this settlement.",
+   "description": "You may be able to claim a piece of this settlement if you took out a pawn loan with FirstCash between October 3, 2016 and six months after July 11, 2025.",
    "category": "",
-   "official_url": "https://lincolncovidsettlement.com/",
+   "official_url": "https://www.firstcashsettlement.com/",
    "sources": {
-    "classaction.org": "https://www.classaction.org/settlements#lincoln-university-covid-tuition"
+    "classaction.org": "https://www.classaction.org/settlements#firstcash-military-lending-act"
    },
    "topic": "shopping",
    "states": []
@@ -3878,23 +3944,6 @@
    "states": []
   },
   {
-   "name": "RealPage - Rent Price-Fixing",
-   "deadline": "2027-01-29",
-   "payout_text": "Varies",
-   "payout_min": null,
-   "payout_max": null,
-   "fund_size": null,
-   "proof_required": true,
-   "description": "This settlement covers those who paid rent on a lease for at least one multifamily property subject to a license for certain RealPage software between October 18, 2018 and November 21, 2025.",
-   "category": "",
-   "official_url": "https://www.realpagerentalsettlement.com/",
-   "sources": {
-    "classaction.org": "https://www.classaction.org/settlements#realpage-rent-price-fixing"
-   },
-   "topic": "shopping",
-   "states": []
-  },
-  {
    "name": "Allstate Insurance - Structural Damage (Arizona)",
    "deadline": "2027-01-29",
    "payout_text": "Varies",
@@ -3913,6 +3962,23 @@
    "states": [
     "Arizona"
    ]
+  },
+  {
+   "name": "RealPage - Rent Price-Fixing",
+   "deadline": "2027-01-29",
+   "payout_text": "Varies",
+   "payout_min": null,
+   "payout_max": null,
+   "fund_size": null,
+   "proof_required": true,
+   "description": "This settlement covers those who paid rent on a lease for at least one multifamily property subject to a license for certain RealPage software between October 18, 2018 and November 21, 2025.",
+   "category": "",
+   "official_url": "https://www.realpagerentalsettlement.com/",
+   "sources": {
+    "classaction.org": "https://www.classaction.org/settlements#realpage-rent-price-fixing"
+   },
+   "topic": "shopping",
+   "states": []
   },
   {
    "name": "Progressive Direct - Total Loss Payments (Colorado)",
@@ -3972,6 +4038,24 @@
    ]
   },
   {
+   "name": "Glenn Beck Cruise Thru History",
+   "deadline": "2027-04-01",
+   "payout_text": "Varies",
+   "payout_min": null,
+   "payout_max": null,
+   "fund_size": 800000.0,
+   "proof_required": true,
+   "description": "You may be able to claim a piece of this settlement if you bought tickets for the Glenn Beck Cruise Thru History scheduled to depart March 24, 2020 and didn't receive a full refund.",
+   "category": "Consumer Protection",
+   "official_url": "https://www.cruiserefundsettlement.com/",
+   "sources": {
+    "classaction.org": "https://www.classaction.org/settlements#glenn-beck-cruise-thru-history",
+    "claimdepot.com": "https://www.claimdepot.com/settlements/cruise-refund-settlement"
+   },
+   "topic": "shopping",
+   "states": []
+  },
+  {
    "name": "Breckenridge - Duloxetine Future Refund Program",
    "deadline": "2028-01-01",
    "payout_text": "Varies",
@@ -4021,6 +4105,42 @@
    },
    "topic": "vehicles",
    "states": []
+  },
+  {
+   "name": "CertainTeed Organic Shingles",
+   "deadline": null,
+   "payout_text": "Varies",
+   "payout_min": null,
+   "payout_max": null,
+   "fund_size": null,
+   "proof_required": true,
+   "description": "Class members are defined as owners of buildings with CertainTeed Organic Shingles manufactured after July 1, 1987. The settlement provides compensation for the cost of replacing the roof, dependent upon damage.",
+   "category": "",
+   "official_url": "http://www.certainteedshinglesettlement.com/index.cfm",
+   "sources": {
+    "classaction.org": "https://www.classaction.org/settlements#teedsh"
+   },
+   "topic": "shopping",
+   "states": []
+  },
+  {
+   "name": "Kaiser Permanente - Out-of-Network Claims (California)",
+   "deadline": null,
+   "payout_text": "Varies",
+   "payout_min": null,
+   "payout_max": null,
+   "fund_size": null,
+   "proof_required": true,
+   "description": "You may be included in this settlement if you were a Kaiser Permanente member and paid for out-of-network mental health/substance use disorder care because you attempted but couldn\u2019t access in-network care after January 1, 2021.",
+   "category": "",
+   "official_url": "https://www.outofnetworkhealthclaims.com/home",
+   "sources": {
+    "classaction.org": "https://www.classaction.org/settlements#kaiser-permanente-out-of-network-claims"
+   },
+   "topic": "other",
+   "states": [
+    "California"
+   ]
   },
   {
    "name": "NIBCO",
@@ -4088,59 +4208,6 @@
     "classaction.org": "https://www.classaction.org/settlements#my-little-steamer"
    },
    "topic": "other",
-   "states": []
-  },
-  {
-   "name": "Kaiser Permanente - Out-of-Network Claims (California)",
-   "deadline": null,
-   "payout_text": "Varies",
-   "payout_min": null,
-   "payout_max": null,
-   "fund_size": null,
-   "proof_required": true,
-   "description": "You may be included in this settlement if you were a Kaiser Permanente member and paid for out-of-network mental health/substance use disorder care because you attempted but couldn\u2019t access in-network care after January 1, 2021.",
-   "category": "",
-   "official_url": "https://www.outofnetworkhealthclaims.com/home",
-   "sources": {
-    "classaction.org": "https://www.classaction.org/settlements#kaiser-permanente-out-of-network-claims"
-   },
-   "topic": "other",
-   "states": [
-    "California"
-   ]
-  },
-  {
-   "name": "Honda, Acura - Fuel Pumps",
-   "deadline": null,
-   "payout_text": "Varies",
-   "payout_min": null,
-   "payout_max": null,
-   "fund_size": null,
-   "proof_required": true,
-   "description": "You may be covered by this settlement if you owned or leased certain Honda or Acura vehicles equipped with low-pressure Denso fuel pumps.",
-   "category": "",
-   "official_url": "https://www.settlement-claims.com/hondafuelpump/index.aspx",
-   "sources": {
-    "classaction.org": "https://www.classaction.org/settlements#honda-acura-fuel-pumps"
-   },
-   "topic": "vehicles",
-   "states": []
-  },
-  {
-   "name": "CertainTeed Organic Shingles",
-   "deadline": null,
-   "payout_text": "Varies",
-   "payout_min": null,
-   "payout_max": null,
-   "fund_size": null,
-   "proof_required": true,
-   "description": "Class members are defined as owners of buildings with CertainTeed Organic Shingles manufactured after July 1, 1987. The settlement provides compensation for the cost of replacing the roof, dependent upon damage.",
-   "category": "",
-   "official_url": "http://www.certainteedshinglesettlement.com/index.cfm",
-   "sources": {
-    "classaction.org": "https://www.classaction.org/settlements#teedsh"
-   },
-   "topic": "shopping",
    "states": []
   },
   {
@@ -4245,6 +4312,23 @@
    "official_url": "https://www.dodgeslidingdoorlatchsettlement.com/",
    "sources": {
     "classaction.org": "https://www.classaction.org/settlements#dodge-grand-caravan-sliding-doors"
+   },
+   "topic": "vehicles",
+   "states": []
+  },
+  {
+   "name": "Honda, Acura - Fuel Pumps",
+   "deadline": null,
+   "payout_text": "Varies",
+   "payout_min": null,
+   "payout_max": null,
+   "fund_size": null,
+   "proof_required": true,
+   "description": "You may be covered by this settlement if you owned or leased certain Honda or Acura vehicles equipped with low-pressure Denso fuel pumps.",
+   "category": "",
+   "official_url": "https://www.settlement-claims.com/hondafuelpump/index.aspx",
+   "sources": {
+    "classaction.org": "https://www.classaction.org/settlements#honda-acura-fuel-pumps"
    },
    "topic": "vehicles",
    "states": []
