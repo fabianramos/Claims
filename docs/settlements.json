@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-21 20:14 UTC",
+ "generated": "2026-12-22 17:58 UTC",
  "sources": {
   "classaction.org": 180,
-  "claimdepot.com": 185,
+  "claimdepot.com": 175,
   "theclassactionlawsuit.com": 24
  },
  "settlements": [
@@ -163,7 +163,8 @@
    "official_url": "https://bauersecurityincident.com/",
    "sources": {
     "classaction.org": "https://www.classaction.org/settlements#bauer-built-data-breach",
-    "claimdepot.com": "https://www.claimdepot.com/settlements/bauer-security-incident"
+    "claimdepot.com": "https://www.claimdepot.com/settlements/bauer-security-incident",
+    "theclassactionlawsuit.com": "https://www.theclassactionlawsuit.com/settlement/bauer-built-data-breach-class-action-settlement"
    },
    "topic": "privacy",
    "states": []
@@ -218,24 +219,6 @@
    "sources": {
     "classaction.org": "https://www.classaction.org/settlements#electronics-for-imaging-data-breach",
     "claimdepot.com": "https://www.claimdepot.com/settlements/efi-data-settlement"
-   },
-   "topic": "privacy",
-   "states": []
-  },
-  {
-   "name": "American Renal Management - Data Breach",
-   "deadline": "2026-12-21",
-   "payout_text": "$100 - $5,100",
-   "payout_min": 100.0,
-   "payout_max": 5100.0,
-   "fund_size": 900000.0,
-   "proof_required": false,
-   "description": "You may be covered by this settlement if your private information was potentially impacted by the American Renal Management data breach that took place between February 21, 2024 and March 1, 2024.",
-   "category": "Data Breach",
-   "official_url": "https://www.ircsettlement.com/",
-   "sources": {
-    "classaction.org": "https://www.classaction.org/settlements#american-renal-management-data-breach",
-    "claimdepot.com": "https://www.claimdepot.com/settlements/irc-settlement"
    },
    "topic": "privacy",
    "states": []
@@ -363,80 +346,8 @@
    "official_url": "https://roselandsettlement.com/",
    "sources": {
     "classaction.org": "https://www.classaction.org/settlements#roseland-community-hospital-association-data-breach",
-    "claimdepot.com": "https://www.claimdepot.com/settlements/roseland-data-settlement"
-   },
-   "topic": "privacy",
-   "states": []
-  },
-  {
-   "name": "Jefferson-Blount-St. Clair Mental Health - Data Breach",
-   "deadline": "2026-12-21",
-   "payout_text": "$100 - $5,000 / $75 - $4,500 / Up to $5,000 plus credit monitoring / Up to $4,500 and/or credit monitoring",
-   "payout_min": 75.0,
-   "payout_max": 5000.0,
-   "fund_size": 700000.0,
-   "proof_required": false,
-   "description": "If your private information was potentially involved in the November 2025 Jefferson-Blount-St. Clair Mental Health Authority data breach, you may be able to claim a piece of this settlement.",
-   "category": "Data Breach",
-   "official_url": "https://www.jbssettlement.com/",
-   "sources": {
-    "classaction.org": "https://www.classaction.org/settlements#etairos-health-data-breach",
-    "claimdepot.com": "https://www.claimdepot.com/settlements/etairos-health-settlement",
-    "theclassactionlawsuit.com": "https://www.theclassactionlawsuit.com/settlement/jefferson-blount-st-clair-data-breach-class-action-settlement"
-   },
-   "topic": "privacy",
-   "states": []
-  },
-  {
-   "name": "Educational Computer Systems - Data Breach",
-   "deadline": "2026-12-21",
-   "payout_text": "$100 - $5,000 / Up to $5,000",
-   "payout_min": 100.0,
-   "payout_max": 5000.0,
-   "fund_size": 6500000.0,
-   "proof_required": false,
-   "description": "You may be included in this settlement if your private information was exposed in the Educational Computer Systems data breach that occurred between October 29, 2023 and February 12, 2024.",
-   "category": "Data Breach",
-   "official_url": "https://www.datasettlementecsi.com/",
-   "sources": {
-    "classaction.org": "https://www.classaction.org/settlements#educational-computer-systems-data-breach",
-    "claimdepot.com": "https://www.claimdepot.com/settlements/data-settlement-ecsi"
-   },
-   "topic": "privacy",
-   "states": []
-  },
-  {
-   "name": "Viapath Technologies - Data Breach",
-   "deadline": "2026-12-21",
-   "payout_text": "Up to $5,000",
-   "payout_min": 5000.0,
-   "payout_max": 5000.0,
-   "fund_size": null,
-   "proof_required": false,
-   "description": "This settlement covers those who were affected by the August 2020 Viapath Technologies data breach.",
-   "category": "",
-   "official_url": "https://www.telmatedatabreachsettlement.com/",
-   "sources": {
-    "classaction.org": "https://www.classaction.org/settlements#viapath-technologies-data-breach"
-   },
-   "topic": "privacy",
-   "states": []
-  },
-  {
-   "name": "Benworth Capital Partners - Data Breach",
-   "deadline": "2026-12-21",
-   "payout_text": "$50 - $5,000 / Up to $5,000 plus credit monitoring",
-   "payout_min": 50.0,
-   "payout_max": 5000.0,
-   "fund_size": null,
-   "proof_required": false,
-   "description": "You may be included in this settlement if your private information was impacted by the May 2025 data breach involving Benworth Capital Partners.",
-   "category": "Data Breach",
-   "official_url": "https://benworthdatasettlement.com/",
-   "sources": {
-    "classaction.org": "https://www.classaction.org/settlements#benworth-capital-partners-data-breach",
-    "claimdepot.com": "https://www.claimdepot.com/settlements/benworth-data-settlement",
-    "theclassactionlawsuit.com": "https://www.theclassactionlawsuit.com/settlement/benworth-data-breach-class-action-settlement"
+    "claimdepot.com": "https://www.claimdepot.com/settlements/roseland-data-settlement",
+    "theclassactionlawsuit.com": "https://www.theclassactionlawsuit.com/settlement/roseland-community-hospital-data-incident-class-action-settlement"
    },
    "topic": "privacy",
    "states": []
@@ -454,7 +365,8 @@
    "official_url": "https://graybackforestrydatasettlement.com/",
    "sources": {
     "classaction.org": "https://www.classaction.org/settlements#grayback-forestry-data-breach",
-    "claimdepot.com": "https://www.claimdepot.com/settlements/grayback-forestry-data-settlement"
+    "claimdepot.com": "https://www.claimdepot.com/settlements/grayback-forestry-data-settlement",
+    "theclassactionlawsuit.com": "https://www.theclassactionlawsuit.com/settlement/grayback-forestry-data-breach-class-action-settlement"
    },
    "topic": "privacy",
    "states": []
@@ -472,14 +384,15 @@
    "official_url": "https://chimientidatasettlement.com/",
    "sources": {
     "classaction.org": "https://www.classaction.org/settlements#chimienti-and-associates-data-breach",
-    "claimdepot.com": "https://www.claimdepot.com/settlements/chimienti-data-settlement"
+    "claimdepot.com": "https://www.claimdepot.com/settlements/chimienti-data-settlement",
+    "theclassactionlawsuit.com": "https://www.theclassactionlawsuit.com/settlement/chimienti-data-breach-class-action-settlement"
    },
    "topic": "privacy",
    "states": []
   },
   {
    "name": "Covenant Health - Data Breach",
-   "deadline": "2026-12-30",
+   "deadline": "2026-12-29",
    "payout_text": "$75 - $5,000",
    "payout_min": 75.0,
    "payout_max": 5000.0,
@@ -489,7 +402,8 @@
    "category": "",
    "official_url": "https://covenanthealthdatasettlement.com/",
    "sources": {
-    "classaction.org": "https://www.classaction.org/settlements#covenant-health-data-breach"
+    "classaction.org": "https://www.classaction.org/settlements#covenant-health-data-breach",
+    "theclassactionlawsuit.com": "https://www.theclassactionlawsuit.com/settlement/goodrx-32m-data-privacy-class-action-settlement"
    },
    "topic": "privacy",
    "states": []
@@ -737,7 +651,8 @@
    "official_url": "https://sirvadatasettlement.com/",
    "sources": {
     "classaction.org": "https://www.classaction.org/settlements#sirva-relocation-data-breach",
-    "claimdepot.com": "https://www.claimdepot.com/settlements/sirva-data-settlement"
+    "claimdepot.com": "https://www.claimdepot.com/settlements/sirva-data-settlement",
+    "theclassactionlawsuit.com": "https://www.theclassactionlawsuit.com/settlement/sirva-data-breach-class-action-settlement"
    },
    "topic": "privacy",
    "states": []
@@ -1049,45 +964,6 @@
    "states": []
   },
   {
-   "name": "Packer Station Service Facility - Biometric Privacy (Illinois)",
-   "deadline": "2026-12-21",
-   "payout_text": "$950 - $2,800",
-   "payout_min": 950.0,
-   "payout_max": 2800.0,
-   "fund_size": null,
-   "proof_required": false,
-   "description": "If you used an Asure timeclock while working at a Packer Station Service Facility in Illinois between January 25, 2017 and September 17, 2026, you may be covered by this settlement.",
-   "category": "",
-   "official_url": "https://asurebipasettlement.com/",
-   "sources": {
-    "classaction.org": "https://www.classaction.org/settlements#packer-station-service-facility-biometric-privacy-illinois"
-   },
-   "topic": "privacy",
-   "states": [
-    "Illinois"
-   ]
-  },
-  {
-   "name": "Asure Timeclock Biometric Privacy",
-   "deadline": "2026-12-21",
-   "payout_text": "$950-$2,800 (estimated)",
-   "payout_min": 950.0,
-   "payout_max": 2800.0,
-   "fund_size": 644105.0,
-   "proof_required": null,
-   "description": "Individuals who used an Asure time clock at a Packers Sanitation Service facility in Illinois may qualify to claim a cash payment from a class action settlement.",
-   "category": "BIPA",
-   "official_url": "",
-   "sources": {
-    "claimdepot.com": "https://www.claimdepot.com/settlements/asure-bipa-settlement",
-    "theclassactionlawsuit.com": "https://www.theclassactionlawsuit.com/settlement/asure-software-biometric-privacy-class-action-settlement"
-   },
-   "topic": "privacy",
-   "states": [
-    "Illinois"
-   ]
-  },
-  {
    "name": "Designed Receivable Solutions - Data Breach",
    "deadline": "2027-02-08",
    "payout_text": "$50 - $2,700 / Varied cash payment plus credit monitoring",
@@ -1157,25 +1033,6 @@
    "sources": {
     "classaction.org": "https://www.classaction.org/settlements#davita-data-breach",
     "claimdepot.com": "https://www.claimdepot.com/settlements/dva-cyber-attack-settlement"
-   },
-   "topic": "privacy",
-   "states": []
-  },
-  {
-   "name": "Hospital Espa\u00f1ol Auxilio Mutuo de Puerto Rico",
-   "deadline": "2026-12-21",
-   "payout_text": "$25 - $2,500 / Up to $2,500 plus credit monitoring",
-   "payout_min": 25.0,
-   "payout_max": 2500.0,
-   "fund_size": 500000.0,
-   "proof_required": false,
-   "description": "You may be included in this settlement if your personal information was exposed in the September 2023 Hospital Espa\u00f1ol Auxilio Mutuo de Puerto Rico data breach.",
-   "category": "Data Breach",
-   "official_url": "https://www.hospitalespanolauxiliosettlement.com/",
-   "sources": {
-    "classaction.org": "https://www.classaction.org/settlements#hospital-espanol-auxilio-mutuo-de-puerto-rico",
-    "claimdepot.com": "https://www.claimdepot.com/settlements/hospital-espanola-auxilio-settlement",
-    "theclassactionlawsuit.com": "https://www.theclassactionlawsuit.com/settlement/auxilio-mutuo-data-breach-class-action-settlement"
    },
    "topic": "privacy",
    "states": []
@@ -1710,7 +1567,8 @@
    "official_url": "https://equifaxfaircreditreportingsettlement.com/",
    "sources": {
     "classaction.org": "https://www.classaction.org/settlements#equifax-credit-report",
-    "claimdepot.com": "https://www.claimdepot.com/settlements/equifax-fair-credit-reporting-settlement"
+    "claimdepot.com": "https://www.claimdepot.com/settlements/equifax-fair-credit-reporting-settlement",
+    "theclassactionlawsuit.com": "https://www.theclassactionlawsuit.com/settlement/equifax-credit-score-coding-error-class-action-settlement"
    },
    "topic": "shopping",
    "states": []
@@ -1734,42 +1592,6 @@
    "states": [
     "New York"
    ]
-  },
-  {
-   "name": "Coast Dental Services - Unwanted Texts, Calls",
-   "deadline": "2026-12-21",
-   "payout_text": "$59 Cash or $99 Voucher / $275 / Up to $59 in cash OR up to $99 in a voucher",
-   "payout_min": 59.0,
-   "payout_max": 275.0,
-   "fund_size": 3840000.0,
-   "proof_required": false,
-   "description": "You may be included in this settlement if you received one or more text messages or phone calls from Coast Dental Services within any 12-month period.",
-   "category": "Text Messages",
-   "official_url": "https://cdstcpasettlement.com/",
-   "sources": {
-    "classaction.org": "https://www.classaction.org/settlements#connectamerica-unwanted-calls",
-    "claimdepot.com": "https://www.claimdepot.com/settlements/cds-tcpa-settlement",
-    "theclassactionlawsuit.com": "https://www.theclassactionlawsuit.com/settlement/connectamerica-com-prerecorded-call-class-action-settlement"
-   },
-   "topic": "shopping",
-   "states": []
-  },
-  {
-   "name": "ConnectAmerica.com $4 Million TCPA Class Action Settlement",
-   "deadline": "2026-12-21",
-   "payout_text": "Up to $275 (estimated)",
-   "payout_min": 275.0,
-   "payout_max": 275.0,
-   "fund_size": 4000000.0,
-   "proof_required": null,
-   "description": "Individuals who received a prerecorded call from ConnectAmerica.com without consent may be eligible to claim an estimated $275 from a class action settlement.",
-   "category": "Text Messages",
-   "official_url": "",
-   "sources": {
-    "claimdepot.com": "https://www.claimdepot.com/settlements/connect-america-tcpa-settlement"
-   },
-   "topic": "shopping",
-   "states": []
   },
   {
    "name": "JDM Washington Street $1.74M Rent Overcharge Settlement",
@@ -1909,25 +1731,6 @@
    "official_url": "",
    "sources": {
     "claimdepot.com": "https://www.claimdepot.com/settlements/amex-telephone-settlement"
-   },
-   "topic": "shopping",
-   "states": []
-  },
-  {
-   "name": "iPhone - Siri Apple Intelligence",
-   "deadline": "2026-12-21",
-   "payout_text": "Up to $95 / $25-$95 (estimated)",
-   "payout_min": 25.0,
-   "payout_max": 95.0,
-   "fund_size": 250000000.0,
-   "proof_required": false,
-   "description": "You may be included in this settlement if you bought an iPhone 15 Pro, iPhone 15 Pro Max, or any iPhone 16 model between June 10, 2024 and March 29, 2025.",
-   "category": "False Advertising",
-   "official_url": "https://www.smartphoneaisettlement.com/",
-   "sources": {
-    "classaction.org": "https://www.classaction.org/settlements#iphone-siri-apple-intelligence",
-    "claimdepot.com": "https://www.claimdepot.com/settlements/smartphone-ai-settlement",
-    "theclassactionlawsuit.com": "https://www.theclassactionlawsuit.com/settlement/apple-iphone-siri-ai-class-action-settlement"
    },
    "topic": "shopping",
    "states": []
@@ -2087,7 +1890,8 @@
    "official_url": "https://azlaborforcesettlement.com/",
    "sources": {
     "classaction.org": "https://www.classaction.org/settlements#arizona-labor-force-data-breach",
-    "claimdepot.com": "https://www.claimdepot.com/settlements/az-labor-force-settlement"
+    "claimdepot.com": "https://www.claimdepot.com/settlements/az-labor-force-settlement",
+    "theclassactionlawsuit.com": "https://www.theclassactionlawsuit.com/settlement/arizona-labor-force-data-breach-class-action-settlement"
    },
    "topic": "privacy",
    "states": []
@@ -2146,7 +1950,8 @@
    "official_url": "https://phsettlement.com/",
    "sources": {
     "classaction.org": "https://www.classaction.org/settlements#prime-healthcare-data-privacy",
-    "claimdepot.com": "https://www.claimdepot.com/settlements/ph-settlement"
+    "claimdepot.com": "https://www.claimdepot.com/settlements/ph-settlement",
+    "theclassactionlawsuit.com": "https://www.theclassactionlawsuit.com/settlement/prime-healthcare-pixel-class-action-settlement"
    },
    "topic": "privacy",
    "states": []
@@ -2479,42 +2284,6 @@
    "states": []
   },
   {
-   "name": "Kroger - Prescription Drug Prices",
-   "deadline": "2026-12-21",
-   "payout_text": "Pro rata based on purchases",
-   "payout_min": null,
-   "payout_max": null,
-   "fund_size": 17000000.0,
-   "proof_required": false,
-   "description": "You may be included in this settlement if you paid for prescription drugs from Kroger using your insurance between December 9, 2018 and August 23, 2026.",
-   "category": "Antitrust",
-   "official_url": "https://www.krogersavingsclubsettlement.com/",
-   "sources": {
-    "classaction.org": "https://www.classaction.org/settlements#kroger-prescription-drug-prices",
-    "claimdepot.com": "https://www.claimdepot.com/settlements/kroger-savings-club-settlement",
-    "theclassactionlawsuit.com": "https://www.theclassactionlawsuit.com/settlement/kroger-savings-club-prescription-price-class-action-settlement"
-   },
-   "topic": "shopping",
-   "states": []
-  },
-  {
-   "name": "Innovative Renal Care Data Breach",
-   "deadline": "2026-12-21",
-   "payout_text": "",
-   "payout_min": null,
-   "payout_max": null,
-   "fund_size": null,
-   "proof_required": false,
-   "description": "Had data in the Innovative Renal Care breach of February and March 2024",
-   "category": "",
-   "official_url": "",
-   "sources": {
-    "theclassactionlawsuit.com": "https://www.theclassactionlawsuit.com/settlement/innovative-renal-care-data-breach-class-action-settlement"
-   },
-   "topic": "privacy",
-   "states": []
-  },
-  {
    "name": "GoodRx - Data Privacy",
    "deadline": "2026-12-29",
    "payout_text": "Pro rata payment",
@@ -2545,7 +2314,8 @@
    "official_url": "https://www.deererepairsettlement.com/",
    "sources": {
     "classaction.org": "https://www.classaction.org/settlements#john-deere-large-agricultural-equipment-repairs",
-    "claimdepot.com": "https://www.claimdepot.com/settlements/deere-repair-settlement"
+    "claimdepot.com": "https://www.claimdepot.com/settlements/deere-repair-settlement",
+    "theclassactionlawsuit.com": "https://www.theclassactionlawsuit.com/settlement/john-deere-repair-class-action-settlement"
    },
    "topic": "jobs",
    "states": []
@@ -2959,60 +2729,6 @@
     "classaction.org": "https://www.classaction.org/settlements#nyc-taxi-and-limousine-commission"
    },
    "topic": "vehicles",
-   "states": []
-  },
-  {
-   "name": "Vera Whole Health - Job Postings (Washington)",
-   "deadline": "2026-12-21",
-   "payout_text": "Varies",
-   "payout_min": null,
-   "payout_max": null,
-   "fund_size": null,
-   "proof_required": null,
-   "description": "You may be included in this settlement if you applied for a job with Vera Whole Health in Washington between January 1, 2023 and October 22, 2026.",
-   "category": "",
-   "official_url": "https://epoasettlementvwhi.com/",
-   "sources": {
-    "classaction.org": "https://www.classaction.org/settlements#vera-whole-health-job-postings-washington"
-   },
-   "topic": "jobs",
-   "states": [
-    "Washington"
-   ]
-  },
-  {
-   "name": "Telmate Data Breach",
-   "deadline": "2026-12-21",
-   "payout_text": "Varies",
-   "payout_min": null,
-   "payout_max": null,
-   "fund_size": 4230000.0,
-   "proof_required": null,
-   "description": "Individuals whose personal information the 2020 Telmate data breach impacted may be eligible to claim a cash payment from a class action settlement.",
-   "category": "Data Breach",
-   "official_url": "",
-   "sources": {
-    "claimdepot.com": "https://www.claimdepot.com/settlements/telmate-data-breach-settlement",
-    "theclassactionlawsuit.com": "https://www.theclassactionlawsuit.com/settlement/telmate-data-breach-class-action-settlement"
-   },
-   "topic": "privacy",
-   "states": []
-  },
-  {
-   "name": "ECSI Data Breach",
-   "deadline": "2026-12-21",
-   "payout_text": "",
-   "payout_min": null,
-   "payout_max": null,
-   "fund_size": null,
-   "proof_required": null,
-   "description": "Had data in the ECSI cyberattack between October 29, 2023 and February 12, 2024",
-   "category": "",
-   "official_url": "",
-   "sources": {
-    "theclassactionlawsuit.com": "https://www.theclassactionlawsuit.com/settlement/ecsi-data-breach-class-action-settlement"
-   },
-   "topic": "privacy",
    "states": []
   },
   {
