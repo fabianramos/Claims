@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23 17:54 UTC",
+ "generated": "2026-12-24 17:42 UTC",
  "sources": {
   "classaction.org": 180,
   "claimdepot.com": 173,
@@ -764,6 +764,23 @@
    "states": []
   },
   {
+   "name": "Wear Howell Data Breach Class Action Settlement",
+   "deadline": "2027-02-24",
+   "payout_text": "Up to $4,000 plus data monitoring",
+   "payout_min": 4000.0,
+   "payout_max": 4000.0,
+   "fund_size": null,
+   "proof_required": null,
+   "description": "Individuals who received notice the 2025 Wear Howell data breach impacted their private data may qualify to claim a cash payment from a class action settlement.",
+   "category": "Data Breach",
+   "official_url": "",
+   "sources": {
+    "claimdepot.com": "https://www.claimdepot.com/settlements/whsq-settlement"
+   },
+   "topic": "privacy",
+   "states": []
+  },
+  {
    "name": "Vida Y Salud-Health Systems - Data Breach",
    "deadline": "2027-01-18",
    "payout_text": "$50 - $3,580 / Up to $3,580",
@@ -1514,23 +1531,6 @@
    "states": [
     "Illinois"
    ]
-  },
-  {
-   "name": "Kia Window Regulator Defect Class Action Settlement",
-   "deadline": "2026-12-23",
-   "payout_text": "$40 or up to $400 per repair",
-   "payout_min": 40.0,
-   "payout_max": 400.0,
-   "fund_size": null,
-   "proof_required": null,
-   "description": "Individuals who owned or leased a 2016-2017 Kia Optima or 2017 Kia Sportage may qualify to claim up to $400 per repair from a class action settlement.",
-   "category": "Automotive",
-   "official_url": "",
-   "sources": {
-    "claimdepot.com": "https://www.claimdepot.com/settlements/kia-window-regulator-settlement"
-   },
-   "topic": "vehicles",
-   "states": []
   },
   {
    "name": "National Domestic Violence Hotline (California)",
@@ -2411,7 +2411,8 @@
    "official_url": "https://rtrtcpasettlement.com/",
    "sources": {
     "classaction.org": "https://www.classaction.org/settlements#rtr-financial-services-unwanted-calls",
-    "claimdepot.com": "https://www.claimdepot.com/settlements/rtr-tcpa-settlement"
+    "claimdepot.com": "https://www.claimdepot.com/settlements/rtr-tcpa-settlement",
+    "theclassactionlawsuit.com": "https://www.theclassactionlawsuit.com/settlement/rtr-financial-services-tcpa-class-action-settlement"
    },
    "topic": "shopping",
    "states": []
@@ -2653,23 +2654,6 @@
     "classaction.org": "https://www.classaction.org/settlements#nyc-taxi-and-limousine-commission"
    },
    "topic": "vehicles",
-   "states": []
-  },
-  {
-   "name": "Brighthouse Life Insurance Company",
-   "deadline": "2026-12-23",
-   "payout_text": "Varies",
-   "payout_min": null,
-   "payout_max": null,
-   "fund_size": null,
-   "proof_required": null,
-   "description": "You may be included in this settlement if you own or owned a universal life insurance policy administered by Brighthouse Life Insurance Company.",
-   "category": "",
-   "official_url": "https://brighthouseinsurancecase.com/",
-   "sources": {
-    "classaction.org": "https://www.classaction.org/settlements#brighthouse-life-insurance-company"
-   },
-   "topic": "insurance",
    "states": []
   },
   {
@@ -3373,6 +3357,23 @@
    "official_url": "",
    "sources": {
     "claimdepot.com": "https://www.claimdepot.com/settlements/ihm-data-settlement"
+   },
+   "topic": "privacy",
+   "states": []
+  },
+  {
+   "name": "Chesapeake Health Care $200,000 Class Action Settlement",
+   "deadline": "2027-04-14",
+   "payout_text": "Pro rata payment",
+   "payout_min": null,
+   "payout_max": null,
+   "fund_size": 200000.0,
+   "proof_required": null,
+   "description": "Chesapeake Health Care patients whose private data the company shared with third parties may qualify to claim a cash payment from a class action settlement.",
+   "category": "Privacy",
+   "official_url": "",
+   "sources": {
+    "claimdepot.com": "https://www.claimdepot.com/settlements/chesapeake-health-pixel-settlement"
    },
    "topic": "privacy",
    "states": []
