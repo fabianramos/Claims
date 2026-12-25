@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-24 17:42 UTC",
+ "generated": "2026-12-25 17:44 UTC",
  "sources": {
   "classaction.org": 180,
-  "claimdepot.com": 173,
+  "claimdepot.com": 171,
   "theclassactionlawsuit.com": 24
  },
  "settlements": [
@@ -114,25 +114,6 @@
    "states": []
   },
   {
-   "name": "Fairmont Federal Credit Union - Data Breach",
-   "deadline": "2026-12-24",
-   "payout_text": "$150 - $7,640 / Up to $7,640 plus credit monitoring",
-   "payout_min": 150.0,
-   "payout_max": 7640.0,
-   "fund_size": 1780000.0,
-   "proof_required": false,
-   "description": "If your private information was impacted by a data breach at Fairmont Federal Credit Union between September 20, 2023 and October 18, 2023, this settlement may have you covered.",
-   "category": "Data Breach",
-   "official_url": "https://ffcudatasettlement.com/",
-   "sources": {
-    "classaction.org": "https://www.classaction.org/settlements#fairmont-federal-credit-union-data-breach",
-    "claimdepot.com": "https://www.claimdepot.com/settlements/ffcu-data-settlement",
-    "theclassactionlawsuit.com": "https://www.theclassactionlawsuit.com/settlement/fairmont-federal-credit-union-data-breach-class-action-settlement"
-   },
-   "topic": "privacy",
-   "states": []
-  },
-  {
    "name": "Branford Manor",
    "deadline": null,
    "payout_text": "Up to $6,000",
@@ -218,25 +199,6 @@
    "sources": {
     "classaction.org": "https://www.classaction.org/settlements#lowe-engineers-data-breach",
     "claimdepot.com": "https://www.claimdepot.com/settlements/lowe-data-incident"
-   },
-   "topic": "privacy",
-   "states": []
-  },
-  {
-   "name": "CBIZ - Data Breach",
-   "deadline": "2026-12-24",
-   "payout_text": "$100 - $5,100",
-   "payout_min": 100.0,
-   "payout_max": 5100.0,
-   "fund_size": 485000.0,
-   "proof_required": false,
-   "description": "If your personal information was exposed in the 2024 CBIZ data breach, you may be able to claim a piece of this settlement.",
-   "category": "Data Breach",
-   "official_url": "https://cbizdatabreachsettlement.com/",
-   "sources": {
-    "classaction.org": "https://www.classaction.org/settlements#cbiz-data-breach",
-    "claimdepot.com": "https://www.claimdepot.com/settlements/cbiz-data-breach-settlement",
-    "theclassactionlawsuit.com": "https://www.theclassactionlawsuit.com/settlement/cbiz-data-breach-class-action-settlement"
    },
    "topic": "privacy",
    "states": []
@@ -852,20 +814,18 @@
    "states": []
   },
   {
-   "name": "Antigo Construction - Data Breach",
-   "deadline": "2026-12-24",
-   "payout_text": "$100 - $3,000 / Up to $3,000 plus credit monitoring",
-   "payout_min": 100.0,
-   "payout_max": 3000.0,
+   "name": "Restaurant Management Co. of Wichita Data Breach Settlement",
+   "deadline": "2027-02-25",
+   "payout_text": "Up to $3,500 plus credit monitoring",
+   "payout_min": 3500.0,
+   "payout_max": 3500.0,
    "fund_size": null,
-   "proof_required": false,
-   "description": "You may be included in this settlement if your private information was potentially accessed in the June 2025 Antigo Construction data breach.",
+   "proof_required": null,
+   "description": "Individuals who received a notice about the Restaurant Management Co. of Wichita data breach may qualify to claim a cash payment from a class action settlement.",
    "category": "Data Breach",
-   "official_url": "https://www.antigodatabreachsettlement.com/",
+   "official_url": "",
    "sources": {
-    "classaction.org": "https://www.classaction.org/settlements#antigo-construction-data-breach",
-    "claimdepot.com": "https://www.claimdepot.com/settlements/antigo-data-breach-settlement",
-    "theclassactionlawsuit.com": "https://www.theclassactionlawsuit.com/settlement/antigo-construction-data-breach-class-action-settlement"
+    "claimdepot.com": "https://www.claimdepot.com/settlements/rmcw-data-incident"
    },
    "topic": "privacy",
    "states": []
@@ -1065,7 +1025,8 @@
    "official_url": "https://www.coaldatasettlement.com/",
    "sources": {
     "classaction.org": "https://www.classaction.org/settlements#warrior-met-coal-data-breach",
-    "claimdepot.com": "https://www.claimdepot.com/settlements/coal-data-settlement"
+    "claimdepot.com": "https://www.claimdepot.com/settlements/coal-data-settlement",
+    "theclassactionlawsuit.com": "https://www.theclassactionlawsuit.com/settlement/warrior-met-coal-data-incident-class-action-settlement"
    },
    "topic": "privacy",
    "states": []
@@ -1693,10 +1654,30 @@
    "official_url": "https://www.7tabzsettlement.com/",
    "sources": {
     "classaction.org": "https://www.classaction.org/settlements#7tabz",
-    "claimdepot.com": "https://www.claimdepot.com/settlements/7-tabz-settlement"
+    "claimdepot.com": "https://www.claimdepot.com/settlements/7-tabz-settlement",
+    "theclassactionlawsuit.com": "https://www.theclassactionlawsuit.com/settlement/7tabz-class-action-settlement"
    },
    "topic": "shopping",
    "states": []
+  },
+  {
+   "name": "Puffy Mattress Deceptive Pricing Class Action Settlement",
+   "deadline": "2027-01-05",
+   "payout_text": "$110",
+   "payout_min": 110.0,
+   "payout_max": 110.0,
+   "fund_size": null,
+   "proof_required": null,
+   "description": "Individuals who bought a discounted Puffy mattress in California from July 29, 2021, to Aug. 28, 2026, may qualify to claim $110 from a class action settlement.",
+   "category": "Deceptive Pricing",
+   "official_url": "",
+   "sources": {
+    "claimdepot.com": "https://www.claimdepot.com/settlements/california-mattress-pricing-settlement"
+   },
+   "topic": "shopping",
+   "states": [
+    "California"
+   ]
   },
   {
    "name": "Colibri Group - Data Privacy",
@@ -2448,7 +2429,8 @@
    "official_url": "https://marbrisasettlement.com/",
    "sources": {
     "classaction.org": "https://www.classaction.org/settlements#marbrisa-hotel-fees",
-    "claimdepot.com": "https://www.claimdepot.com/settlements/mar-brisa-settlement"
+    "claimdepot.com": "https://www.claimdepot.com/settlements/mar-brisa-settlement",
+    "theclassactionlawsuit.com": "https://www.theclassactionlawsuit.com/settlement/marbrisa-carlsbad-class-action-settlement"
    },
    "topic": "shopping",
    "states": [
