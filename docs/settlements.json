@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-25 17:44 UTC",
+ "generated": "2026-12-26 16:51 UTC",
  "sources": {
   "classaction.org": 180,
-  "claimdepot.com": 171,
+  "claimdepot.com": 172,
   "theclassactionlawsuit.com": 24
  },
  "settlements": [
@@ -1025,8 +1025,7 @@
    "official_url": "https://www.coaldatasettlement.com/",
    "sources": {
     "classaction.org": "https://www.classaction.org/settlements#warrior-met-coal-data-breach",
-    "claimdepot.com": "https://www.claimdepot.com/settlements/coal-data-settlement",
-    "theclassactionlawsuit.com": "https://www.theclassactionlawsuit.com/settlement/warrior-met-coal-data-incident-class-action-settlement"
+    "claimdepot.com": "https://www.claimdepot.com/settlements/coal-data-settlement"
    },
    "topic": "privacy",
    "states": []
@@ -1494,6 +1493,25 @@
    ]
   },
   {
+   "name": "Liberty Mutual and Safeco Texas Class Action Settlement",
+   "deadline": "2027-03-17",
+   "payout_text": "$25-$500 or 51.5% of unpaid nonmaterial depreciation plus 4.875% interest",
+   "payout_min": 25.0,
+   "payout_max": 500.0,
+   "fund_size": null,
+   "proof_required": null,
+   "description": "Policyholders who made a Liberty Mutual or Safeco structural loss claim in Texas from 2020 to 2025 may qualify to claim a cash settlement payment.",
+   "category": "Insurance",
+   "official_url": "",
+   "sources": {
+    "claimdepot.com": "https://www.claimdepot.com/settlements/cortinas-depreciation-settlement"
+   },
+   "topic": "insurance",
+   "states": [
+    "Texas"
+   ]
+  },
+  {
    "name": "National Domestic Violence Hotline (California)",
    "deadline": "2027-01-29",
    "payout_text": "$390 (est.)",
@@ -1654,8 +1672,7 @@
    "official_url": "https://www.7tabzsettlement.com/",
    "sources": {
     "classaction.org": "https://www.classaction.org/settlements#7tabz",
-    "claimdepot.com": "https://www.claimdepot.com/settlements/7-tabz-settlement",
-    "theclassactionlawsuit.com": "https://www.theclassactionlawsuit.com/settlement/7tabz-class-action-settlement"
+    "claimdepot.com": "https://www.claimdepot.com/settlements/7-tabz-settlement"
    },
    "topic": "shopping",
    "states": []
@@ -2313,7 +2330,8 @@
    "official_url": "https://seatgeekticketfeessettlement.com/",
    "sources": {
     "classaction.org": "https://www.classaction.org/settlements#seatgeek-ticket-fees-nevada",
-    "claimdepot.com": "https://www.claimdepot.com/settlements/seatgeek-ticket-fees-settlement"
+    "claimdepot.com": "https://www.claimdepot.com/settlements/seatgeek-ticket-fees-settlement",
+    "theclassactionlawsuit.com": "https://www.theclassactionlawsuit.com/settlement/seatgeek-ticket-fee-class-action-settlement"
    },
    "topic": "shopping",
    "states": [
@@ -2636,23 +2654,6 @@
     "classaction.org": "https://www.classaction.org/settlements#nyc-taxi-and-limousine-commission"
    },
    "topic": "vehicles",
-   "states": []
-  },
-  {
-   "name": "Long Island Community Hospital - Retirement Plan",
-   "deadline": "2026-12-25",
-   "payout_text": "Varies",
-   "payout_min": null,
-   "payout_max": null,
-   "fund_size": null,
-   "proof_required": null,
-   "description": "You may be included in this settlement if you participated in the Brookhaven Memorial Hospital Medical Center d/b/a Long Island Community Hospital retirement savings plan between January 18, 2018 and September 24, 2026.",
-   "category": "",
-   "official_url": "https://www.licherisasettlement.com/index.html",
-   "sources": {
-    "classaction.org": "https://www.classaction.org/settlements#long-island-community-hospital-retirement-plan"
-   },
-   "topic": "jobs",
    "states": []
   },
   {
@@ -3011,7 +3012,7 @@
    "states": []
   },
   {
-   "name": "Retina Consultants of America $4.5M class action settlement",
+   "name": "Retina Consultants Website Tracking",
    "deadline": "2027-01-15",
    "payout_text": "Pro rata payment plus credit monitoring",
    "payout_min": null,
@@ -3022,7 +3023,8 @@
    "category": "Privacy",
    "official_url": "",
    "sources": {
-    "claimdepot.com": "https://www.claimdepot.com/settlements/retina-settlement"
+    "claimdepot.com": "https://www.claimdepot.com/settlements/retina-settlement",
+    "theclassactionlawsuit.com": "https://www.theclassactionlawsuit.com/settlement/retina-consultants-of-america-class-action-settlement"
    },
    "topic": "privacy",
    "states": []
