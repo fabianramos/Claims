@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26 16:51 UTC",
+ "generated": "2026-12-27 17:23 UTC",
  "sources": {
   "classaction.org": 180,
   "claimdepot.com": 172,
@@ -188,7 +188,7 @@
   {
    "name": "Lowe Engineers - Data Breach",
    "deadline": "2027-01-13",
-   "payout_text": "$50 - $5,500 / Up to $5,500 plus credit monitoring",
+   "payout_text": "$50 - $5,500 / Up to $5,500 plus credit monitoring / $50 \u2013 $5,000",
    "payout_min": 50.0,
    "payout_max": 5500.0,
    "fund_size": null,
@@ -198,7 +198,8 @@
    "official_url": "https://lowedataincident.com/",
    "sources": {
     "classaction.org": "https://www.classaction.org/settlements#lowe-engineers-data-breach",
-    "claimdepot.com": "https://www.claimdepot.com/settlements/lowe-data-incident"
+    "claimdepot.com": "https://www.claimdepot.com/settlements/lowe-data-incident",
+    "theclassactionlawsuit.com": "https://www.theclassactionlawsuit.com/settlement/lowe-engineers-data-breach-class-action-settlement"
    },
    "topic": "privacy",
    "states": []
@@ -252,7 +253,8 @@
    "official_url": "https://www.lpdataincident.com/",
    "sources": {
     "classaction.org": "https://www.classaction.org/settlements#legacy-professionals-data-breach",
-    "claimdepot.com": "https://www.claimdepot.com/settlements/lp-data-incident"
+    "claimdepot.com": "https://www.claimdepot.com/settlements/lp-data-incident",
+    "theclassactionlawsuit.com": "https://www.theclassactionlawsuit.com/settlement/legacy-professionals-data-breach-class-action-settlement"
    },
    "topic": "privacy",
    "states": []
@@ -852,7 +854,7 @@
   {
    "name": "Blue Ridge Rural Water Company - Data Breach",
    "deadline": "2027-01-14",
-   "payout_text": "$50 - $3,000 / Up to $3,000 plus credit monitoring",
+   "payout_text": "$50 - $3,000 / Up to $3,000 plus credit monitoring / $50 \u2013 $2,500",
    "payout_min": 50.0,
    "payout_max": 3000.0,
    "fund_size": null,
@@ -862,7 +864,8 @@
    "official_url": "https://blueridgedatasettlement.com/",
    "sources": {
     "classaction.org": "https://www.classaction.org/settlements#blue-ridge-rural-water-company-data-breach",
-    "claimdepot.com": "https://www.claimdepot.com/settlements/blue-ridge-data-settlement"
+    "claimdepot.com": "https://www.claimdepot.com/settlements/blue-ridge-data-settlement",
+    "theclassactionlawsuit.com": "https://www.theclassactionlawsuit.com/settlement/blue-ridge-rural-water-data-breach-class-action-settlement"
    },
    "topic": "privacy",
    "states": []
@@ -1767,24 +1770,6 @@
    "states": []
   },
   {
-   "name": "Earn Company - Fees",
-   "deadline": "2026-12-26",
-   "payout_text": "$60",
-   "payout_min": 60.0,
-   "payout_max": 60.0,
-   "fund_size": null,
-   "proof_required": null,
-   "description": "You may be included in this settlement if you entered into a credit repair services agreement with Earn Company, Earn Finance Company or Credit Exterminators on or after February 10, 2016.",
-   "category": "",
-   "official_url": "https://www.creditexterminatorsclassaction.com/",
-   "sources": {
-    "classaction.org": "https://www.classaction.org/settlements#earn-company-fees",
-    "theclassactionlawsuit.com": "https://www.theclassactionlawsuit.com/settlement/howard-and-company-data-incident-class-action-settlement"
-   },
-   "topic": "shopping",
-   "states": []
-  },
-  {
    "name": "Turtle Island Foods - Tofurky",
    "deadline": "2027-03-12",
    "payout_text": "Up to $50",
@@ -2410,8 +2395,7 @@
    "official_url": "https://rtrtcpasettlement.com/",
    "sources": {
     "classaction.org": "https://www.classaction.org/settlements#rtr-financial-services-unwanted-calls",
-    "claimdepot.com": "https://www.claimdepot.com/settlements/rtr-tcpa-settlement",
-    "theclassactionlawsuit.com": "https://www.theclassactionlawsuit.com/settlement/rtr-financial-services-tcpa-class-action-settlement"
+    "claimdepot.com": "https://www.claimdepot.com/settlements/rtr-tcpa-settlement"
    },
    "topic": "shopping",
    "states": []
@@ -2447,8 +2431,7 @@
    "official_url": "https://marbrisasettlement.com/",
    "sources": {
     "classaction.org": "https://www.classaction.org/settlements#marbrisa-hotel-fees",
-    "claimdepot.com": "https://www.claimdepot.com/settlements/mar-brisa-settlement",
-    "theclassactionlawsuit.com": "https://www.theclassactionlawsuit.com/settlement/marbrisa-carlsbad-class-action-settlement"
+    "claimdepot.com": "https://www.claimdepot.com/settlements/mar-brisa-settlement"
    },
    "topic": "shopping",
    "states": [
@@ -3012,7 +2995,7 @@
    "states": []
   },
   {
-   "name": "Retina Consultants Website Tracking",
+   "name": "Retina Consultants of America $4.5M class action settlement",
    "deadline": "2027-01-15",
    "payout_text": "Pro rata payment plus credit monitoring",
    "payout_min": null,
@@ -3023,8 +3006,7 @@
    "category": "Privacy",
    "official_url": "",
    "sources": {
-    "claimdepot.com": "https://www.claimdepot.com/settlements/retina-settlement",
-    "theclassactionlawsuit.com": "https://www.theclassactionlawsuit.com/settlement/retina-consultants-of-america-class-action-settlement"
+    "claimdepot.com": "https://www.claimdepot.com/settlements/retina-settlement"
    },
    "topic": "privacy",
    "states": []
