@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-29 18:50 UTC",
+ "generated": "2026-12-30 23:23 UTC",
  "sources": {
   "classaction.org": 180,
-  "claimdepot.com": 165,
+  "claimdepot.com": 155,
   "theclassactionlawsuit.com": 24
  },
  "settlements": [
@@ -316,7 +316,7 @@
   },
   {
    "name": "Covenant Health - Data Breach",
-   "deadline": "2026-12-29",
+   "deadline": "2026-12-30",
    "payout_text": "$75 - $5,000",
    "payout_min": 75.0,
    "payout_max": 5000.0,
@@ -326,8 +326,7 @@
    "category": "",
    "official_url": "https://covenanthealthdatasettlement.com/",
    "sources": {
-    "classaction.org": "https://www.classaction.org/settlements#covenant-health-data-breach",
-    "theclassactionlawsuit.com": "https://www.theclassactionlawsuit.com/settlement/goodrx-32m-data-privacy-class-action-settlement"
+    "classaction.org": "https://www.classaction.org/settlements#covenant-health-data-breach"
    },
    "topic": "privacy",
    "states": []
@@ -578,25 +577,6 @@
     "classaction.org": "https://www.classaction.org/settlements#nissan-cvt-transmissions"
    },
    "topic": "vehicles",
-   "states": []
-  },
-  {
-   "name": "Sirva Relocation - Data Breach",
-   "deadline": "2026-12-29",
-   "payout_text": "$10 - $4,500",
-   "payout_min": 10.0,
-   "payout_max": 4500.0,
-   "fund_size": null,
-   "proof_required": false,
-   "description": "You may be included in this settlement if your personal information was potentially exposed in the September 2023 Sirva Relocation data breach.",
-   "category": "Data Breach",
-   "official_url": "https://sirvadatasettlement.com/",
-   "sources": {
-    "classaction.org": "https://www.classaction.org/settlements#sirva-relocation-data-breach",
-    "claimdepot.com": "https://www.claimdepot.com/settlements/sirva-data-settlement",
-    "theclassactionlawsuit.com": "https://www.theclassactionlawsuit.com/settlement/sirva-data-breach-class-action-settlement"
-   },
-   "topic": "privacy",
    "states": []
   },
   {
@@ -1629,7 +1609,7 @@
   {
    "name": "7Tabz",
    "deadline": "2027-01-22",
-   "payout_text": "$40 - $185 / Up to $185",
+   "payout_text": "$40 - $185 / Up to $185 / $40 or $100",
    "payout_min": 40.0,
    "payout_max": 185.0,
    "fund_size": null,
@@ -1639,7 +1619,8 @@
    "official_url": "https://www.7tabzsettlement.com/",
    "sources": {
     "classaction.org": "https://www.classaction.org/settlements#7tabz",
-    "claimdepot.com": "https://www.claimdepot.com/settlements/7-tabz-settlement"
+    "claimdepot.com": "https://www.claimdepot.com/settlements/7-tabz-settlement",
+    "theclassactionlawsuit.com": "https://www.theclassactionlawsuit.com/settlement/7tabz-class-action-settlement"
    },
    "topic": "shopping",
    "states": []
@@ -1882,7 +1863,7 @@
    "states": []
   },
   {
-   "name": "Upgrade $5.25 Million Privacy Class Action Settlement",
+   "name": "Upgrade Website Tracking",
    "deadline": "2027-01-22",
    "payout_text": "Up to $15",
    "payout_min": 15.0,
@@ -1893,26 +1874,10 @@
    "category": "Privacy",
    "official_url": "",
    "sources": {
-    "claimdepot.com": "https://www.claimdepot.com/settlements/upgrade-website-settlement"
+    "claimdepot.com": "https://www.claimdepot.com/settlements/upgrade-website-settlement",
+    "theclassactionlawsuit.com": "https://www.theclassactionlawsuit.com/settlement/upgrade-website-tracking-class-action-settlement"
    },
    "topic": "privacy",
-   "states": []
-  },
-  {
-   "name": "Rapid Investments, Axiom Bank $4.2M Release Card Settlement",
-   "deadline": "2027-01-31",
-   "payout_text": "$15 plus three times the fees incurred on release card(s)",
-   "payout_min": 15.0,
-   "payout_max": 15.0,
-   "fund_size": 4200000.0,
-   "proof_required": null,
-   "description": "Individuals who received a release card between Jan. 16, 2024, and June 30, 2026, may be eligible to claim $15 plus other benefits from a class action.",
-   "category": "Civil rights",
-   "official_url": "",
-   "sources": {
-    "claimdepot.com": "https://www.claimdepot.com/settlements/hall-release-card-settlement"
-   },
-   "topic": "other",
    "states": []
   },
   {
@@ -2079,40 +2044,21 @@
    "states": []
   },
   {
-   "name": "GoodRx - Data Privacy",
-   "deadline": "2026-12-29",
-   "payout_text": "Pro rata payment",
-   "payout_min": null,
-   "payout_max": null,
-   "fund_size": 32000000.0,
-   "proof_required": false,
-   "description": "You may be included in this settlement if you used a GoodRx website, app or service prior to April 20, 2024.",
-   "category": "Privacy",
-   "official_url": "https://goodrxprivacysettlement.com/home",
-   "sources": {
-    "classaction.org": "https://www.classaction.org/settlements#goodrx-data-privacy",
-    "claimdepot.com": "https://www.claimdepot.com/settlements/goodrx-privacy-settlement"
-   },
-   "topic": "privacy",
-   "states": []
-  },
-  {
    "name": "John Deere - Large Agricultural Equipment Repairs",
    "deadline": "2026-12-31",
-   "payout_text": "Varies based on repair hours claimed",
+   "payout_text": "Varies",
    "payout_min": null,
    "payout_max": null,
-   "fund_size": 99000000.0,
+   "fund_size": null,
    "proof_required": false,
    "description": "You may be covered by this settlement if you paid for repair services for John Deere large agricultural equipment from John Deere or a Deere authorized dealer between January 10, 2018 and May 18, 2026.",
-   "category": "ERISA",
+   "category": "",
    "official_url": "https://www.deererepairsettlement.com/",
    "sources": {
     "classaction.org": "https://www.classaction.org/settlements#john-deere-large-agricultural-equipment-repairs",
-    "claimdepot.com": "https://www.claimdepot.com/settlements/deere-repair-settlement",
     "theclassactionlawsuit.com": "https://www.theclassactionlawsuit.com/settlement/john-deere-repair-class-action-settlement"
    },
-   "topic": "jobs",
+   "topic": "other",
    "states": []
   },
   {
@@ -2601,25 +2547,6 @@
    "states": []
   },
   {
-   "name": "High 5 Casino Virtual Coin Purchase Class Action Settlement",
-   "deadline": "2027-01-04",
-   "payout_text": "Varies",
-   "payout_min": null,
-   "payout_max": null,
-   "fund_size": null,
-   "proof_required": null,
-   "description": "Players who purchased virtual coins in High 5 Casino or High 5 Vegas in Washington state may be eligible to claim a cash payment from a class action settlement.",
-   "category": "Consumer Protection",
-   "official_url": "",
-   "sources": {
-    "claimdepot.com": "https://www.claimdepot.com/settlements/high-5-lawsuit"
-   },
-   "topic": "shopping",
-   "states": [
-    "Washington"
-   ]
-  },
-  {
    "name": "Wilcac Life Insurance $10.25 Million Class Action Settlement",
    "deadline": "2027-01-06",
    "payout_text": "Policy reinstatement or pro rata cash payment",
@@ -2921,23 +2848,6 @@
    ]
   },
   {
-   "name": "Denny\u2019s $440,000 Unpaid Wages Class Action Settlement",
-   "deadline": "2027-01-31",
-   "payout_text": "Varies",
-   "payout_min": null,
-   "payout_max": null,
-   "fund_size": 440000.0,
-   "proof_required": null,
-   "description": "Individuals who worked at a New York Denny\u2019s between January 2019 and April 2026 may be eligible to claim a cash payment from a class action settlement.",
-   "category": "Labor",
-   "official_url": "",
-   "sources": {
-    "claimdepot.com": "https://www.claimdepot.com/settlements/ny-dennys-settlement"
-   },
-   "topic": "jobs",
-   "states": []
-  },
-  {
    "name": "Progressive Auto Insurance $15.24M Class Action Settlement",
    "deadline": "2027-02-05",
    "payout_text": "Varies",
@@ -2971,23 +2881,6 @@
     "claimdepot.com": "https://www.claimdepot.com/settlements/amgen-securities-settlement"
    },
    "topic": "investing",
-   "states": []
-  },
-  {
-   "name": "$167.5 Million Nonbank ATM Surcharge Class Action Settlement",
-   "deadline": "2027-02-10",
-   "payout_text": "Pro rata share of net settlement fund based on number of qualifying transactions",
-   "payout_min": null,
-   "payout_max": null,
-   "fund_size": 167500000.0,
-   "proof_required": null,
-   "description": "Consumers who paid a surcharge at a nonbank ATM in the United States from 2007-2026 may be eligible to claim a cash payment from a class action settlement.",
-   "category": "Consumer Protection",
-   "official_url": "",
-   "sources": {
-    "claimdepot.com": "https://www.claimdepot.com/settlements/non-bank-atm-surcharge-settlement-2"
-   },
-   "topic": "shopping",
    "states": []
   },
   {
@@ -3231,23 +3124,6 @@
    "states": []
   },
   {
-   "name": "ACCT Holdings $8.75 Million ESOP Class Action Settlement",
-   "deadline": "2027-06-01",
-   "payout_text": "Varies",
-   "payout_min": null,
-   "payout_max": null,
-   "fund_size": 8750000.0,
-   "proof_required": null,
-   "description": "Vested participants in the ACCT Holdings ESOP from Dec. 22, 2021, to Dec. 31, 2025, may qualify to receove a share of a class action settlement.",
-   "category": "ERISA",
-   "official_url": "",
-   "sources": {
-    "claimdepot.com": "https://www.claimdepot.com/settlements/acct-esop-settlement"
-   },
-   "topic": "jobs",
-   "states": []
-  },
-  {
    "name": "Toyota Hybrid Vehicle Defect Class Action Settlement",
    "deadline": "2028-03-27",
    "payout_text": "Actual repair and related costs",
@@ -3383,23 +3259,6 @@
     "claimdepot.com": "https://www.claimdepot.com/settlements/concord-security-settlement"
    },
    "topic": "housing",
-   "states": []
-  },
-  {
-   "name": "Drata Inc. $1.3M Sales Development Rep Class Action Lawsuit",
-   "deadline": null,
-   "payout_text": "Varies by compensation and weeks worked",
-   "payout_min": null,
-   "payout_max": null,
-   "fund_size": 1300000.0,
-   "proof_required": null,
-   "description": "Employees who worked as sales development representatives for Drata Inc. may be eligible to claim a cash payment from a class action settlement.",
-   "category": "Labor",
-   "official_url": "",
-   "sources": {
-    "claimdepot.com": "https://www.claimdepot.com/settlements/drata-settlement"
-   },
-   "topic": "jobs",
    "states": []
   },
   {
