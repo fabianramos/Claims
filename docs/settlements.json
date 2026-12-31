@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30 23:23 UTC",
+ "generated": "2026-12-31 18:43 UTC",
  "sources": {
   "classaction.org": 180,
   "claimdepot.com": 155,
@@ -310,23 +310,6 @@
     "classaction.org": "https://www.classaction.org/settlements#roseland-community-hospital-association-data-breach",
     "claimdepot.com": "https://www.claimdepot.com/settlements/roseland-data-settlement",
     "theclassactionlawsuit.com": "https://www.theclassactionlawsuit.com/settlement/roseland-community-hospital-data-incident-class-action-settlement"
-   },
-   "topic": "privacy",
-   "states": []
-  },
-  {
-   "name": "Covenant Health - Data Breach",
-   "deadline": "2026-12-30",
-   "payout_text": "$75 - $5,000",
-   "payout_min": 75.0,
-   "payout_max": 5000.0,
-   "fund_size": null,
-   "proof_required": false,
-   "description": "If your personal information was affected by the May 2025 Covenant Health data breach, you may be able to claim a piece of this settlement.",
-   "category": "",
-   "official_url": "https://covenanthealthdatasettlement.com/",
-   "sources": {
-    "classaction.org": "https://www.classaction.org/settlements#covenant-health-data-breach"
    },
    "topic": "privacy",
    "states": []
@@ -2010,14 +1993,14 @@
    ]
   },
   {
-   "name": "United Natural Foods $39M Securities Class Action Settlement",
-   "deadline": "2027-03-16",
-   "payout_text": "$1.88 per security (before deductions)",
+   "name": "Avalara $89.5 Million Securities Class Action Settlement",
+   "deadline": "2027-03-15",
+   "payout_text": "$1.04 per share before deductions / $1.88 per security (before deductions)",
    "payout_min": 1.88,
    "payout_max": 1.88,
-   "fund_size": 39000000.0,
+   "fund_size": 89500000.0,
    "proof_required": null,
-   "description": "Investors who bought UNFI stock or options between Dec. 8, 2021, and Sept. 25, 2023, may be eligible to claim a cash payment from a class action settlement.",
+   "description": "Investors who held Avalara stock and received $93.50 per share in the 2022 Vista buyout may qualify for a cash payment from a class action settlement.",
    "category": "Securities",
    "official_url": "",
    "sources": {
@@ -2436,26 +2419,6 @@
    },
    "topic": "vehicles",
    "states": []
-  },
-  {
-   "name": "Mariner Finance Loans (Tennessee)",
-   "deadline": "2026-12-30",
-   "payout_text": "Cash payment and/or debt cancellation",
-   "payout_min": null,
-   "payout_max": null,
-   "fund_size": null,
-   "proof_required": null,
-   "description": "This settlement covers Tennessee residents who held a Mariner Finance loan which originated between January 1, 2018 and December 31, 2022 and had five or more add-on products included in the loan.",
-   "category": "Deceptive Pricing",
-   "official_url": "https://www.tennesseemarinerrestitution.com/",
-   "sources": {
-    "classaction.org": "https://www.classaction.org/settlements#mariner-finance-loans-tennessee",
-    "claimdepot.com": "https://www.claimdepot.com/settlements/tennessee-mariner-restitution"
-   },
-   "topic": "shopping",
-   "states": [
-    "Tennessee"
-   ]
   },
   {
    "name": "TCI of Alabama $2.6 Million Sex Discrimination Settlement",
